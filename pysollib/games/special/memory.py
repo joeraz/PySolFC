@@ -177,6 +177,8 @@ class Memory24(Game):
         else:
             if self.score >= self.WIN_SCORE:
                 t = _("WON\n\n")
+            elif self.closed_cards == 0:
+                t = _("LOST\n\n")
             t = t + _("Total: %d") % self.score
         self.texts.score.config(text=t)
 
