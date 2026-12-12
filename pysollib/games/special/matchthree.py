@@ -294,6 +294,18 @@ class AbstractMatchThreeGame(Game):
     def isGameWon(self):
         return self.score >= self.WIN_SCORE and self.moves_left >= 0
 
+    def updateStats(self, demo=0):
+        result = Game.updateStats(self, demo=demo)
+        self.updateText()
+        return result
+
+    def playOneDemoMove(self, demo):
+        if self.moves_left <= 0:
+            return 1
+
+        finished = Game.playOneDemoMove(self, demo)
+        return finished or self.moves_left <= 0
+
     def getAutoStacks(self, event=None):
         return ((), (), ())
 
@@ -327,9 +339,24 @@ class AbstractMatchThreeGame(Game):
     def updateText(self):
         if self.preview > 1 or not self.texts.score:
             return
-        t = _("Points: %d") % self.score + "\n"
-        t += _("Goal: %d") % self.WIN_SCORE + "\n"
-        t += _("Moves left: %d") % max(0, self.moves_left)
+
+        result = self.gstats.updated
+        won = result in (self.U_WON, self.U_PERFECT)
+        if result >= 0:
+            won = self.getWinStatus()[1] > 0
+
+        if won:
+            t = _("WON\n\n")
+        elif result == self.U_LOST or self.moves_left <= 0:
+            t = _("LOST\n\n")
+        else:
+            t = _("Points: %d") % self.score + "\n"
+            t += _("Goal: %d") % self.WIN_SCORE + "\n"
+            t += _("Moves left: %d") % self.moves_left
+            self.texts.score.config(text=t)
+            return
+
+        t += _("Points: %d") % self.score + "\n"
         self.texts.score.config(text=t)
 
     def parseGameInfo(self):
