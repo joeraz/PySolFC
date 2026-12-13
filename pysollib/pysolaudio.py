@@ -89,7 +89,8 @@ class AbstractAudioClient:
 
     def playSample(self, name, priority=0, loop=0, volume=-1):
         # print 'AbstractAudioClient.playSample', name
-        if self.audiodev is None or not self.app or not self.app.opt.sound:
+        if self.audiodev is None or not self.app or not self.app.opt.sound \
+                or not self.app.opt.samples:
             return 0
         if priority <= self.sample_priority and self.sample_loop:
             return 0
@@ -247,7 +248,8 @@ class PysolSoundServerModuleClient(AbstractAudioClient):
             return
         s, m = 0, 0
         if self.app.opt.sound:
-            s = self.app.opt.sound_sample_volume
+            if self.app.opt.samples:
+                s = self.app.opt.sound_sample_volume
             if self.app.opt.music:
                 m = self.app.opt.sound_music_volume
         try:

@@ -51,11 +51,13 @@ class SoundOptionsDialog(MfxDialog):
         self.sound_mode.set(app.opt.sound_mode != 0)
         self.sample_volume = tkinter.IntVar()
         self.sample_volume.set(app.opt.sound_sample_volume)
+        self.samples = tkinter.BooleanVar()
+        self.samples.set(app.opt.samples != 0)
         self.music = tkinter.BooleanVar()
         self.music.set(app.opt.music != 0)
         self.music_volume = tkinter.IntVar()
         self.music_volume.set(app.opt.sound_music_volume)
-        self.samples = [
+        self.sound_samples = [
             ('areyousure',    _('Are You Sure'),   tkinter.BooleanVar()),
 
             ('deal',          _('Deal'),           tkinter.BooleanVar()),
@@ -89,6 +91,10 @@ class SoundOptionsDialog(MfxDialog):
             ('extra',         _('Other'),          tkinter.BooleanVar()),
             ]
 
+        self.sound_widgets = []
+        self.sample_widgets = []
+        self.music_widgets = []
+
         #
         frame = ttk.Frame(top_frame)
         frame.pack(expand=True, fill='both', padx=5, pady=5)
@@ -96,7 +102,8 @@ class SoundOptionsDialog(MfxDialog):
         #
         row = 0
         w = PysolCheckbutton(frame, variable=self.sound,
-                             text=_("Sound enabled"))
+                             text=_("Sound enabled"),
+                             command=self._updateEnabledStates)
         w.grid(row=row, column=0, columnspan=2, sticky='ew')
         #
         if os.name == "nt" and pysolsoundserver:
@@ -105,7 +112,16 @@ class SoundOptionsDialog(MfxDialog):
                                  text=_("Use DirectX for sound playing"),
                                  command=self.mOptSoundDirectX)
             w.grid(row=row, column=0, columnspan=2, sticky='ew')
+            self.sound_widgets.append(w)
         #
+        row += 1
+        frame = ttk.LabelFrame(top_frame, text=_('Setup and volume'))
+        frame.pack(expand=True, fill='both', padx=5, pady=5)
+        w = PysolCheckbutton(frame, variable=self.samples,
+                             text=_("Samples enabled"),
+                             command=self._updateEnabledStates)
+        self.sound_widgets.append(w)
+        w.grid(row=row, column=0, columnspan=2, sticky='ew')
         if app.audio.CAN_PLAY_MUSIC:  # and app.startup_opt.sound_mode > 0:
             row += 1
             ttk.Label(frame, text=_('Sample volume:'), anchor='w'
@@ -114,10 +130,13 @@ class SoundOptionsDialog(MfxDialog):
                            orient='horizontal',
                            length="3i", fieldname=_('Sample volume'),
                            variable=self.sample_volume)
+            self.sample_widgets.append(w)
             w.grid(row=row, column=1, sticky='w', padx=5)
             row += 1
             w = PysolCheckbutton(frame, variable=self.music,
-                                 text=_("Music enabled"))
+                                 text=_("Music enabled"),
+                                 command=self._updateEnabledStates)
+            self.sound_widgets.append(w)
             w.grid(row=row, column=0, columnspan=2, sticky='ew')
 
             row += 1
@@ -127,6 +146,7 @@ class SoundOptionsDialog(MfxDialog):
                            orient='horizontal',
                            length="3i", fieldname=_('Music volume'),
                            variable=self.music_volume)
+            self.music_widgets.append(w)
             w.grid(row=row, column=1, sticky='w', padx=5)
 
         else:
@@ -140,10 +160,11 @@ class SoundOptionsDialog(MfxDialog):
         #
         row = 0
         col = 0
-        for n, t, v in self.samples:
+        for n, t, v in self.sound_samples:
             v.set(app.opt.sound_samples[n])
             w = PysolCheckbutton(frame, prefixtext=_('Enable samples'),
                                  text=t, variable=v)
+            self.sample_widgets.append(w)
             w.grid(row=row, column=col, sticky='ew', padx=3, pady=1)
             if col == 1:
                 col = 0
@@ -153,6 +174,7 @@ class SoundOptionsDialog(MfxDialog):
         #
         top_frame.columnconfigure(1, weight=1)
         #
+        self._updateEnabledStates()
         focus = self.createButtons(bottom_frame, kw)
         self.mainloop(focus, kw.timeout)
 
@@ -190,14 +212,27 @@ settings again.
             default=0,
         )
 
+    def _updateEnabledStates(self):
+        sound_enabled = self.sound.get()
+        groups = (
+            (self.sound_widgets, sound_enabled),
+            (self.sample_widgets, sound_enabled and self.samples.get()),
+            (self.music_widgets, sound_enabled and self.music.get()),
+        )
+        for widgets, enabled in groups:
+            for widget in widgets:
+                widget.configure(
+                    state='normal' if enabled else 'disabled')
+
     def mDone(self, button):
         if button == 0 or button == 1:
             self.app.opt.sound = self.sound.get()
             self.app.opt.sound_mode = int(self.sound_mode.get())
             self.app.opt.sound_sample_volume = self.sample_volume.get()
             self.app.opt.sound_music_volume = self.music_volume.get()
+            self.app.opt.samples = self.samples.get()
             self.app.opt.music = self.music.get()
-            for n, t, v in self.samples:
+            for n, t, v in self.sound_samples:
                 self.app.opt.sound_samples[n] = v.get()
         elif button == 2:
             self.app.opt = self.saved_opt
