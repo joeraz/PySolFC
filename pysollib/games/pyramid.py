@@ -453,7 +453,8 @@ class Thirteens(Pyramid):
         x, y = layout.XM, self.height-layout.YS
         s.talon = self.Talon_Class(x, y, self)
         if self.EXTRA_PILE:
-            s.reserves.append(self.RowStack_Class(x + layout.XS, y, self))
+            s.reserves.append(self.RowStack_Class(x + layout.XS, y, self,
+                                                  max_accept=1))
         layout.createText(s.talon, 'n')
         x, y = self.width-layout.XS, self.height-layout.YS
         s.foundations.append(self.Foundation_Class(x, y, self,
