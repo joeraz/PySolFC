@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PySol 0.0.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-08 01:48+0100\n"
+"POT-Creation-Date: 2026-12-16 04:15+0100\n"
 "PO-Revision-Date: 2026-11-26 17:48+0000\n"
 "Last-Translator: \"Joe R.\" <joeraz@users.noreply.hosted.weblate.org>\n"
 "Language-Team: German <https://hosted.weblate.org/projects/pysolfc/pysolfc-"
@@ -258,17 +258,17 @@ msgstr "Tableau groß: "
 msgid "Sound settings"
 msgstr "Ton Einstellungen"
 
-#: data/pysolfc.glade:4212 pysollib/tile/soundoptionsdialog.py:99
+#: data/pysolfc.glade:4212 pysollib/tile/soundoptionsdialog.py:105
 #: pysollib/tk/soundoptionsdialog.py:99
 msgid "Sound enabled"
 msgstr "Ton aktiviert"
 
-#: data/pysolfc.glade:4233 pysollib/tile/soundoptionsdialog.py:111
+#: data/pysolfc.glade:4233 pysollib/tile/soundoptionsdialog.py:127
 #: pysollib/tk/soundoptionsdialog.py:111
 msgid "Sample volume:"
 msgstr "Tonlautstärke:"
 
-#: data/pysolfc.glade:4257 pysollib/tile/soundoptionsdialog.py:124
+#: data/pysolfc.glade:4257 pysollib/tile/soundoptionsdialog.py:143
 #: pysollib/tk/soundoptionsdialog.py:119
 msgid "Music volume:"
 msgstr "Musik Lautstärke:"
@@ -324,9 +324,9 @@ msgstr ""
 #: pysollib/tile/fontsdialog.py:152 pysollib/tile/fontsdialog.py:216
 #: pysollib/tile/playeroptionsdialog.py:90 pysollib/tile/selectcardset.py:1033
 #: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:727
-#: pysollib/tile/soundoptionsdialog.py:160
-#: pysollib/tile/soundoptionsdialog.py:189
-#: pysollib/tile/soundoptionsdialog.py:238 pysollib/tile/timeoutsdialog.py:93
+#: pysollib/tile/soundoptionsdialog.py:182
+#: pysollib/tile/soundoptionsdialog.py:211
+#: pysollib/tile/soundoptionsdialog.py:273 pysollib/tile/timeoutsdialog.py:93
 #: pysollib/tile/tkstats.py:104 pysollib/tile/tkstats.py:612
 #: pysollib/tile/tkstats.py:726 pysollib/tile/tkstats.py:814
 #: pysollib/tile/tkwidget.py:149 pysollib/tile/tkwidget.py:394
@@ -363,7 +363,7 @@ msgstr "&Nächste Nummer"
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectcardset.py:1033
 #: pysollib/tile/selectgame.py:317 pysollib/tile/selectgame.py:513
 #: pysollib/tile/selectgame.py:1335 pysollib/tile/selecttile.py:389
-#: pysollib/tile/selecttile.py:727 pysollib/tile/soundoptionsdialog.py:160
+#: pysollib/tile/selecttile.py:727 pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tile/timeoutsdialog.py:93 pysollib/tile/tkwidget.py:394
 #: pysollib/tile/wizarddialog.py:146 pysollib/tk/fontsdialog.py:133
 #: pysollib/tk/fontsdialog.py:199 pysollib/tk/menubar.py:98
@@ -631,7 +631,7 @@ msgstr "S&chließen"
 msgid "&Quit"
 msgstr "&Beenden"
 
-#: pysollib/app.py:665 pysollib/tile/soundoptionsdialog.py:160
+#: pysollib/app.py:665 pysollib/tile/soundoptionsdialog.py:182
 #: pysollib/tk/soundoptionsdialog.py:155
 msgid "&Apply"
 msgstr "&Anwenden"
@@ -789,7 +789,7 @@ msgstr ""
 msgid "Ishido"
 msgstr ""
 
-#: pysollib/app.py:1050 pysollib/options.py:358
+#: pysollib/app.py:1050 pysollib/options.py:360
 msgid "Unknown"
 msgstr "Unbekannt"
 
@@ -938,7 +938,7 @@ msgstr ""
 
 #: pysollib/game/__init__.py:2488 pysollib/game/__init__.py:2504
 #: pysollib/kivy/tkwidget.py:177 pysollib/pysolgtk/soundoptionsdialog.py:73
-#: pysollib/tile/soundoptionsdialog.py:86 pysollib/tk/soundoptionsdialog.py:86
+#: pysollib/tile/soundoptionsdialog.py:88 pysollib/tk/soundoptionsdialog.py:86
 msgid "Game won"
 msgstr "Spiel gewonnen"
 
@@ -948,7 +948,7 @@ msgstr "Gratulation, Du hast es geschafft!"
 
 #: pysollib/game/__init__.py:2512 pysollib/game/__init__.py:2530
 #: pysollib/kivy/tkwidget.py:180 pysollib/pysolgtk/soundoptionsdialog.py:71
-#: pysollib/tile/soundoptionsdialog.py:84 pysollib/tk/soundoptionsdialog.py:84
+#: pysollib/tile/soundoptionsdialog.py:86 pysollib/tk/soundoptionsdialog.py:84
 msgid "Game finished"
 msgstr "Spiel beendet"
 
@@ -1977,8 +1977,9 @@ msgid "Health: %d"
 msgstr "Total: %d"
 
 #: pysollib/games/special/cribbage.py:173
-#: pysollib/games/special/cribbage.py:545 pysollib/games/special/memory.py:179
-#: pysollib/games/special/poker.py:205
+#: pysollib/games/special/cribbage.py:545
+#: pysollib/games/special/matchthree.py:349
+#: pysollib/games/special/memory.py:179 pysollib/games/special/poker.py:205
 msgid ""
 "WON\n"
 "\n"
@@ -1989,16 +1990,17 @@ msgstr ""
 #: pysollib/games/special/cribbage.py:175
 #: pysollib/games/special/cribbage.py:181 pysollib/games/special/ishido.py:275
 #: pysollib/games/special/ishido.py:281
-#: pysollib/games/special/matchthree.py:330
-#: pysollib/games/special/matchthree.py:336
-#: pysollib/games/special/memory.py:176 pysollib/games/special/memory.py:184
+#: pysollib/games/special/matchthree.py:353
+#: pysollib/games/special/matchthree.py:359
+#: pysollib/games/special/matchthree.py:363
+#: pysollib/games/special/memory.py:176 pysollib/games/special/memory.py:186
 #: pysollib/games/special/poker.py:207 pysollib/games/special/poker.py:213
 #, python-format
 msgid "Points: %d"
 msgstr "Punkte: %d"
 
 #: pysollib/games/special/cribbage.py:177
-#: pysollib/games/special/cribbage.py:546 pysollib/games/special/memory.py:180
+#: pysollib/games/special/cribbage.py:546 pysollib/games/special/memory.py:182
 #: pysollib/games/special/poker.py:209
 #, python-format
 msgid "Total: %d"
@@ -2311,12 +2313,19 @@ msgstr "&Start"
 msgid "Face-up"
 msgstr "Automatisch aufdecken"
 
-#: pysollib/games/special/matchthree.py:331
+#: pysollib/games/special/matchthree.py:351
+#: pysollib/games/special/memory.py:181
+msgid ""
+"LOST\n"
+"\n"
+msgstr ""
+
+#: pysollib/games/special/matchthree.py:354
 #, fuzzy, python-format
 msgid "Goal: %d"
 msgstr "Total: %d"
 
-#: pysollib/games/special/matchthree.py:332
+#: pysollib/games/special/matchthree.py:355
 #, fuzzy, python-format
 msgid "Moves left: %d"
 msgstr "Bewegungen: "
@@ -2709,14 +2718,14 @@ msgstr "Beenden"
 
 #: pysollib/kivy/menubar.py:412 pysollib/kivy/toolbar.py:244
 #: pysollib/pysolgtk/soundoptionsdialog.py:63
-#: pysollib/tile/soundoptionsdialog.py:76 pysollib/tile/toolbar.py:182
+#: pysollib/tile/soundoptionsdialog.py:78 pysollib/tile/toolbar.py:182
 #: pysollib/tk/soundoptionsdialog.py:76 pysollib/tk/toolbar.py:191
 msgid "Undo"
 msgstr "Zurück"
 
 #: pysollib/kivy/menubar.py:414 pysollib/kivy/toolbar.py:245
 #: pysollib/pysolgtk/soundoptionsdialog.py:64
-#: pysollib/tile/soundoptionsdialog.py:77 pysollib/tile/toolbar.py:183
+#: pysollib/tile/soundoptionsdialog.py:79 pysollib/tile/toolbar.py:183
 #: pysollib/tk/soundoptionsdialog.py:77 pysollib/tk/toolbar.py:192
 msgid "Redo"
 msgstr "Vorwärts"
@@ -2727,7 +2736,7 @@ msgstr "Vorwärts alle"
 
 #: pysollib/kivy/menubar.py:419 pysollib/kivy/menubar.py:608
 #: pysollib/pysolgtk/soundoptionsdialog.py:56
-#: pysollib/tile/soundoptionsdialog.py:69 pysollib/tk/soundoptionsdialog.py:69
+#: pysollib/tile/soundoptionsdialog.py:71 pysollib/tk/soundoptionsdialog.py:69
 msgid "Auto drop"
 msgstr "Automatisch ablegen"
 
@@ -2998,7 +3007,7 @@ msgid "game won"
 msgstr "Spiel gewonnen"
 
 #: pysollib/kivy/menubar.py:880 pysollib/pysolgtk/soundoptionsdialog.py:76
-#: pysollib/tile/soundoptionsdialog.py:89 pysollib/tk/soundoptionsdialog.py:89
+#: pysollib/tile/soundoptionsdialog.py:91 pysollib/tk/soundoptionsdialog.py:89
 msgid "Other"
 msgstr ""
 
@@ -4023,82 +4032,82 @@ msgid "Select table color"
 msgstr "Hintergrundfarbe wählen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:46
-#: pysollib/tile/soundoptionsdialog.py:59 pysollib/tk/soundoptionsdialog.py:59
+#: pysollib/tile/soundoptionsdialog.py:61 pysollib/tk/soundoptionsdialog.py:59
 msgid "Are You Sure"
 msgstr "Sind Sie sicher?"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:48
-#: pysollib/tile/soundoptionsdialog.py:61 pysollib/tk/soundoptionsdialog.py:61
+#: pysollib/tile/soundoptionsdialog.py:63 pysollib/tk/soundoptionsdialog.py:61
 msgid "Deal"
 msgstr "Aufnahmen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:49
-#: pysollib/tile/soundoptionsdialog.py:62 pysollib/tk/soundoptionsdialog.py:62
+#: pysollib/tile/soundoptionsdialog.py:64 pysollib/tk/soundoptionsdialog.py:62
 msgid "Deal waste"
 msgstr "Zwischentalon aufheben"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:51
-#: pysollib/tile/soundoptionsdialog.py:64 pysollib/tk/soundoptionsdialog.py:64
+#: pysollib/tile/soundoptionsdialog.py:66 pysollib/tk/soundoptionsdialog.py:64
 msgid "Turn waste"
 msgstr "Zwischentalon umlegen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:52
-#: pysollib/tile/soundoptionsdialog.py:65 pysollib/tk/soundoptionsdialog.py:65
+#: pysollib/tile/soundoptionsdialog.py:67 pysollib/tk/soundoptionsdialog.py:65
 msgid "Start drag"
 msgstr "Start ziehen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:54
-#: pysollib/tile/soundoptionsdialog.py:67 pysollib/tk/soundoptionsdialog.py:67
+#: pysollib/tile/soundoptionsdialog.py:69 pysollib/tk/soundoptionsdialog.py:67
 msgid "Drop"
 msgstr "Fallen lassen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:55
-#: pysollib/tile/soundoptionsdialog.py:68 pysollib/tk/soundoptionsdialog.py:68
+#: pysollib/tile/soundoptionsdialog.py:70 pysollib/tk/soundoptionsdialog.py:68
 msgid "Drop pair"
 msgstr "Paar fallen lassen"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:58
-#: pysollib/tile/soundoptionsdialog.py:71 pysollib/tk/soundoptionsdialog.py:71
+#: pysollib/tile/soundoptionsdialog.py:73 pysollib/tk/soundoptionsdialog.py:71
 msgid "Flip"
 msgstr "Flip"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:59
-#: pysollib/tile/soundoptionsdialog.py:72 pysollib/tk/soundoptionsdialog.py:72
+#: pysollib/tile/soundoptionsdialog.py:74 pysollib/tk/soundoptionsdialog.py:72
 msgid "Auto flip"
 msgstr "Auto-Flip"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:60
-#: pysollib/tile/soundoptionsdialog.py:73 pysollib/tk/soundoptionsdialog.py:73
+#: pysollib/tile/soundoptionsdialog.py:75 pysollib/tk/soundoptionsdialog.py:73
 msgid "Move"
 msgstr "Bewegung"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:61
-#: pysollib/tile/soundoptionsdialog.py:74 pysollib/tk/soundoptionsdialog.py:74
+#: pysollib/tile/soundoptionsdialog.py:76 pysollib/tk/soundoptionsdialog.py:74
 msgid "No move"
 msgstr "Kein Zug"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:66
-#: pysollib/tile/soundoptionsdialog.py:79 pysollib/tk/soundoptionsdialog.py:79
+#: pysollib/tile/soundoptionsdialog.py:81 pysollib/tk/soundoptionsdialog.py:79
 msgid "Autopilot lost"
 msgstr "Autopilot verliert"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:67
-#: pysollib/tile/soundoptionsdialog.py:80 pysollib/tk/soundoptionsdialog.py:80
+#: pysollib/tile/soundoptionsdialog.py:82 pysollib/tk/soundoptionsdialog.py:80
 msgid "Autopilot won"
 msgstr "Autopilot gewinnt"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:69
-#: pysollib/tile/soundoptionsdialog.py:82 pysollib/tk/soundoptionsdialog.py:82
+#: pysollib/tile/soundoptionsdialog.py:84 pysollib/tk/soundoptionsdialog.py:82
 msgid "Edge of layout"
 msgstr ""
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:72
-#: pysollib/tile/soundoptionsdialog.py:85 pysollib/tk/soundoptionsdialog.py:85
+#: pysollib/tile/soundoptionsdialog.py:87 pysollib/tk/soundoptionsdialog.py:85
 msgid "Game lost"
 msgstr "Spiel verloren"
 
 #: pysollib/pysolgtk/soundoptionsdialog.py:74
-#: pysollib/tile/soundoptionsdialog.py:87 pysollib/tk/soundoptionsdialog.py:87
+#: pysollib/tile/soundoptionsdialog.py:89 pysollib/tk/soundoptionsdialog.py:87
 msgid "Perfect game"
 msgstr "Perfektes Spiel"
 
@@ -5371,34 +5380,46 @@ msgstr ""
 msgid "Show progress"
 msgstr "Fortschritt anzeigen"
 
-#: pysollib/tile/soundoptionsdialog.py:105
+#: pysollib/tile/soundoptionsdialog.py:112
 #: pysollib/tk/soundoptionsdialog.py:105
 msgid "Use DirectX for sound playing"
 msgstr "Benutzt DirectX für Tonausgabe"
 
-#: pysollib/tile/soundoptionsdialog.py:115
+#: pysollib/tile/soundoptionsdialog.py:118
+#, fuzzy
+#| msgid "Sample volume"
+msgid "Setup and volume"
+msgstr "Tonlautstärke"
+
+#: pysollib/tile/soundoptionsdialog.py:121
+#, fuzzy
+#| msgid "Sound enabled"
+msgid "Samples enabled"
+msgstr "Ton aktiviert"
+
+#: pysollib/tile/soundoptionsdialog.py:131
 msgid "Sample volume"
 msgstr "Tonlautstärke"
 
-#: pysollib/tile/soundoptionsdialog.py:120
+#: pysollib/tile/soundoptionsdialog.py:137
 msgid "Music enabled"
 msgstr ""
 
-#: pysollib/tile/soundoptionsdialog.py:128
+#: pysollib/tile/soundoptionsdialog.py:147
 msgid "Music volume"
 msgstr "Musik Lautstärke"
 
-#: pysollib/tile/soundoptionsdialog.py:136
-#: pysollib/tile/soundoptionsdialog.py:145
+#: pysollib/tile/soundoptionsdialog.py:156
+#: pysollib/tile/soundoptionsdialog.py:165
 msgid "Enable samples"
 msgstr "Sound aktivieren"
 
-#: pysollib/tile/soundoptionsdialog.py:177
+#: pysollib/tile/soundoptionsdialog.py:199
 #, fuzzy
 msgid "No music found"
 msgstr "Kein Zug"
 
-#: pysollib/tile/soundoptionsdialog.py:179
+#: pysollib/tile/soundoptionsdialog.py:201
 #, python-format
 msgid ""
 "No music files were found, so background music cannot play.\n"
@@ -5411,12 +5432,12 @@ msgid ""
 "settings again.\n"
 msgstr ""
 
-#: pysollib/tile/soundoptionsdialog.py:233
+#: pysollib/tile/soundoptionsdialog.py:268
 #: pysollib/tk/soundoptionsdialog.py:191
 msgid "Sound preferences info"
 msgstr "Ton Präferenzen Info"
 
-#: pysollib/tile/soundoptionsdialog.py:234
+#: pysollib/tile/soundoptionsdialog.py:269
 #: pysollib/tk/soundoptionsdialog.py:192
 msgid ""
 "Changing DirectX settings will take effect\n"
