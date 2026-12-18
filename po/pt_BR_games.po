@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PySol 0.0.1\n"
-"POT-Creation-Date: Thu Jun 11 22:36:57 2026\n"
+"POT-Creation-Date: Thu Dec 17 21:30:21 2026\n"
 "PO-Revision-Date: 2025-06-14 19:08-0400\n"
 "Last-Translator: \n"
 "Language-Team: Universidade Federal do Espirito Santo, Brazil\n"
@@ -34,6 +34,9 @@ msgid "Abstract"
 msgstr ""
 
 msgid "Accordion"
+msgstr ""
+
+msgid "Accordion (2 Decks)"
 msgstr ""
 
 msgid "Accordion's Revenge"
@@ -91,6 +94,9 @@ msgid "Affinity"
 msgstr ""
 
 msgid "Aglet"
+msgstr ""
+
+msgid "Agnes"
 msgstr ""
 
 msgid "Agnes Bernauer"
@@ -567,6 +573,9 @@ msgstr ""
 msgid "Bug"
 msgstr ""
 
+msgid "Bullfrog"
+msgstr ""
+
 msgid "Busy Aces"
 msgstr ""
 
@@ -985,6 +994,9 @@ msgid "Deuces and Queens"
 msgstr ""
 
 msgid "Devil's Grip"
+msgstr ""
+
+msgid "Devil's Six"
 msgstr ""
 
 msgid "Devil's Solitaire"
@@ -2313,6 +2325,9 @@ msgstr ""
 msgid "Klondike"
 msgstr ""
 
+msgid "Klondike (Always Solvable)"
+msgstr ""
+
 msgid "Klondike (Draw 3)"
 msgstr ""
 
@@ -2389,6 +2404,9 @@ msgid "Kyodai 42"
 msgstr ""
 
 msgid "La Belle Lucie"
+msgstr ""
+
+msgid "La Belle Lucie With a Draw"
 msgstr ""
 
 msgid "La Chatelaine"
@@ -2490,6 +2508,9 @@ msgstr ""
 msgid "Lesser Queue"
 msgstr ""
 
+msgid "Letter S"
+msgstr ""
+
 msgid "Lexington Harp"
 msgstr ""
 
@@ -2527,6 +2548,9 @@ msgid "Limited"
 msgstr ""
 
 msgid "Limpopo"
+msgstr ""
+
+msgid "Line Up"
 msgstr ""
 
 msgid "Lion 1"
@@ -3432,6 +3456,9 @@ msgstr ""
 msgid "Mod-3"
 msgstr ""
 
+msgid "Monaco"
+msgstr ""
+
 msgid "Monkey"
 msgstr ""
 
@@ -3484,6 +3511,9 @@ msgid "Munger"
 msgstr ""
 
 msgid "Musical Patience"
+msgstr ""
+
+msgid "Mutual Acquaintance"
 msgstr ""
 
 msgid "Mystique"
@@ -4131,6 +4161,9 @@ msgstr ""
 msgid "Rectangle"
 msgstr ""
 
+msgid "Rectangular Rovers"
+msgstr ""
+
 msgid "Red Moon"
 msgstr ""
 
@@ -4269,6 +4302,9 @@ msgstr ""
 msgid "Rouge et Noir"
 msgstr ""
 
+msgid "Round Dance"
+msgstr ""
+
 msgid "Round Dozen"
 msgstr ""
 
@@ -4315,6 +4351,9 @@ msgid "Russian Aces"
 msgstr ""
 
 msgid "Russian Cell"
+msgstr ""
+
+msgid "Russian Imperial"
 msgstr ""
 
 msgid "Russian Patience"
@@ -4417,6 +4456,9 @@ msgid "Scorpion Towers"
 msgstr ""
 
 msgid "Scotch Patience"
+msgstr ""
+
+msgid "Scoundrel"
 msgstr ""
 
 msgid "Screw Up"
@@ -4800,6 +4842,18 @@ msgstr ""
 msgid "Succession"
 msgstr ""
 
+msgid "Sudoku (Level 1)"
+msgstr ""
+
+msgid "Sudoku (Level 2)"
+msgstr ""
+
+msgid "Sudoku (Level 3)"
+msgstr ""
+
+msgid "Sudoku (Level 4)"
+msgstr ""
+
 msgid "Suit Elevens"
 msgstr ""
 
@@ -4954,6 +5008,9 @@ msgid "The Magic Seven"
 msgstr ""
 
 msgid "The Plot"
+msgstr ""
+
+msgid "The Queen and Her Lad"
 msgstr ""
 
 msgid "The Red and the Black"
@@ -5302,6 +5359,9 @@ msgid "Up and Down"
 msgstr ""
 
 msgid "Up and Up"
+msgstr ""
+
+msgid "Upside-Down Pyramid"
 msgstr ""
 
 msgid "Usk"

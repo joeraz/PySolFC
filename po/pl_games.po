@@ -4,7 +4,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PySol 0.0.1\n"
-"POT-Creation-Date: Thu Jun 11 22:36:57 2026\n"
+"POT-Creation-Date: Thu Dec 17 21:30:21 2026\n"
 "PO-Revision-Date: 2025-06-14 19:08-0400\n"
 "Last-Translator: Jerzy Trzeciak <artusek@wp.pl>\n"
 "Language-Team: Polish <pl@li.org>\n"
@@ -39,6 +39,9 @@ msgstr ""
 
 msgid "Accordion"
 msgstr "Akordeon"
+
+msgid "Accordion (2 Decks)"
+msgstr "Akordeon (2 talie)"
 
 msgid "Accordion's Revenge"
 msgstr ""
@@ -97,6 +100,10 @@ msgstr ""
 #, fuzzy
 msgid "Aglet"
 msgstr "Altar"
+
+#, fuzzy
+msgid "Agnes"
+msgstr "Agnes Sorel"
 
 msgid "Agnes Bernauer"
 msgstr "Agnes Bernauer"
@@ -575,6 +582,9 @@ msgstr "Buffalo Bill"
 msgid "Bug"
 msgstr ""
 
+msgid "Bullfrog"
+msgstr ""
+
 msgid "Busy Aces"
 msgstr ""
 
@@ -995,6 +1005,10 @@ msgstr ""
 
 msgid "Devil's Grip"
 msgstr ""
+
+#, fuzzy
+msgid "Devil's Six"
+msgstr "Diabelski Solitaire"
 
 msgid "Devil's Solitaire"
 msgstr "Diabelski Solitaire"
@@ -2325,6 +2339,9 @@ msgstr "Kingsley"
 msgid "Klondike"
 msgstr "Klondike"
 
+msgid "Klondike (Always Solvable)"
+msgstr ""
+
 msgid "Klondike (Draw 3)"
 msgstr ""
 
@@ -2401,6 +2418,10 @@ msgid "Kyodai 42"
 msgstr "Kyodai 42"
 
 msgid "La Belle Lucie"
+msgstr "La Belle Lucie"
+
+#, fuzzy
+msgid "La Belle Lucie With a Draw"
 msgstr "La Belle Lucie"
 
 msgid "La Chatelaine"
@@ -2502,6 +2523,9 @@ msgstr "Les Quatre Coins"
 msgid "Lesser Queue"
 msgstr "Lesser Queue"
 
+msgid "Letter S"
+msgstr ""
+
 msgid "Lexington Harp"
 msgstr "Lexington Harp"
 
@@ -2540,6 +2564,9 @@ msgstr ""
 
 msgid "Limpopo"
 msgstr "Limpopo"
+
+msgid "Line Up"
+msgstr ""
 
 msgid "Lion 1"
 msgstr ""
@@ -3446,6 +3473,9 @@ msgstr ""
 msgid "Mod-3"
 msgstr ""
 
+msgid "Monaco"
+msgstr ""
+
 msgid "Monkey"
 msgstr ""
 
@@ -3498,6 +3528,9 @@ msgid "Munger"
 msgstr ""
 
 msgid "Musical Patience"
+msgstr ""
+
+msgid "Mutual Acquaintance"
 msgstr ""
 
 msgid "Mystique"
@@ -4145,6 +4178,9 @@ msgstr ""
 msgid "Rectangle"
 msgstr ""
 
+msgid "Rectangular Rovers"
+msgstr ""
+
 msgid "Red Moon"
 msgstr ""
 
@@ -4284,6 +4320,9 @@ msgstr ""
 msgid "Rouge et Noir"
 msgstr "Rouge et Noir"
 
+msgid "Round Dance"
+msgstr ""
+
 msgid "Round Dozen"
 msgstr ""
 
@@ -4330,6 +4369,9 @@ msgid "Russian Aces"
 msgstr ""
 
 msgid "Russian Cell"
+msgstr ""
+
+msgid "Russian Imperial"
 msgstr ""
 
 msgid "Russian Patience"
@@ -4432,6 +4474,9 @@ msgid "Scorpion Towers"
 msgstr ""
 
 msgid "Scotch Patience"
+msgstr ""
+
+msgid "Scoundrel"
 msgstr ""
 
 msgid "Screw Up"
@@ -4817,6 +4862,18 @@ msgstr ""
 msgid "Succession"
 msgstr ""
 
+msgid "Sudoku (Level 1)"
+msgstr ""
+
+msgid "Sudoku (Level 2)"
+msgstr ""
+
+msgid "Sudoku (Level 3)"
+msgstr ""
+
+msgid "Sudoku (Level 4)"
+msgstr ""
+
 msgid "Suit Elevens"
 msgstr ""
 
@@ -4972,6 +5029,10 @@ msgstr ""
 
 msgid "The Plot"
 msgstr ""
+
+#, fuzzy
+msgid "The Queen and Her Lad"
+msgstr "Czerwone i Czarne"
 
 msgid "The Red and the Black"
 msgstr "Czerwone i Czarne"
@@ -5320,6 +5381,10 @@ msgstr ""
 
 msgid "Up and Up"
 msgstr ""
+
+#, fuzzy
+msgid "Upside-Down Pyramid"
+msgstr "Piramida"
 
 msgid "Usk"
 msgstr ""

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: https://github.com/shlomif/PySolFC/issues\n"
-"POT-Creation-Date: Sun Nov 15 08:40:30 2026\n"
+"POT-Creation-Date: Thu Dec 17 21:30:21 2026\n"
 "PO-Revision-Date: 2026-11-15 08:57+0200\n"
 "Last-Translator: Jonatan Nyberg\n"
 "Language-Team: Swedish\n"
@@ -3463,6 +3463,9 @@ msgstr "Mixtures"
 
 msgid "Mod-3"
 msgstr "Mod-3"
+
+msgid "Monaco"
+msgstr ""
 
 msgid "Monkey"
 msgstr "Apa"
