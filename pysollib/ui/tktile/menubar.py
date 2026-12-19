@@ -157,10 +157,14 @@ def createOtherGraphicsMenu(menubar, menu):
                 value=f, command=menubar.mOptTreeIconStyle)
 
 
+# Tk substitutes the label for an empty radiobutton value.
+SYSTEM_LANGUAGE = '__system__'
+
+
 def createLanguageMenu(menubar, menu):
     menu.add_radiobutton(label=n_("Default (System)"),
                          variable=menubar.tkopt.language,
-                         value='', command=menubar.mOptLanguage)
+                         value=SYSTEM_LANGUAGE, command=menubar.mOptLanguage)
     menu.add_separator()
 
     for code, display_name in list_languages():
@@ -402,7 +406,7 @@ class PysolMenubarTkCommon:
         tkopt.match_three_cascade.set(opt.match_three_cascade)
         tkopt.accordion_deal_all.set(opt.accordion_deal_all)
         tkopt.pegged_auto_remove.set(opt.pegged_auto_remove)
-        tkopt.language.set(opt.language)
+        tkopt.language.set(opt.language or SYSTEM_LANGUAGE)
         tkopt.sound.set(opt.sound)
         tkopt.auto_scale.set(opt.auto_scale)
         tkopt.preview_scale.set(opt.preview_scale)
@@ -1970,6 +1974,8 @@ Unsupported game for import.
         if self._cancelDrag(break_pause=False):
             return
         language = self.tkopt.language.get()
+        if language == SYSTEM_LANGUAGE:
+            language = ''
         if language == self.app.opt.language:
             return
         self.app.opt.language = language

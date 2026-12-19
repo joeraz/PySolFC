@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
+"Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 04:15+0100\n"
 "PO-Revision-Date: 2026-12-19 11:57+0000\n"
@@ -17,6 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-PySol-Language-Name: 繁體中文\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/pysolfc.glade:7
