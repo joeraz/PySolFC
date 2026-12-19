@@ -1,0 +1,5623 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PySol 0.0.1\n"
+"POT-Creation-Date: Thu Dec 17 21:30:21 2026\n"
+"PO-Revision-Date: 2026-12-19 11:57+0000\n"
+"Last-Translator: GENJYU CHIN <p200632978@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
+"projects/pysolfc/pysolfc-games/zh_Hant/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: scripts/all_games.py 0.1\n"
+"Language: zh_Hant\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "1-2-3-4"
+msgstr "一二三四（1-2-3-4）"
+
+msgid "10 x 8"
+msgstr "十乘八（10 x 8）"
+
+msgid "23 Skidoo"
+msgstr "二十三・快走（23 Skidoo）"
+
+msgid "8 x 8"
+msgstr "八乘八（8 x 8）"
+
+msgid "Abacus"
+msgstr "算盤（Abacus）"
+
+msgid "Abandon Hope"
+msgstr "放棄希望（Abandon Hope）"
+
+msgid "Abstract"
+msgstr "抽象（Abstract）"
+
+msgid "Accordion"
+msgstr "手風琴（Accordion）"
+
+msgid "Accordion (2 Decks)"
+msgstr "手風琴・2副牌（Accordion (2 Decks)）"
+
+msgid "Accordion's Revenge"
+msgstr "手風琴的復仇（Accordion's Revenge）"
+
+msgid "Ace Through King"
+msgstr "A到K（Ace Through King）"
+
+msgid "Ace of Hearts"
+msgstr "紅心A（Ace of Hearts）"
+
+msgid "Aces High"
+msgstr "A居高位（Aces High）"
+
+msgid "Aces Square"
+msgstr "A方陣（Aces Square）"
+
+msgid "Aces Up"
+msgstr "A向上（Aces Up）"
+
+msgid "Aces Up 5"
+msgstr "A向上 5（Aces Up 5）"
+
+msgid "Aces and Kings"
+msgstr "A與K（Aces and Kings）"
+
+msgid "Acey and Kingsley"
+msgstr "艾西與金斯利（Acey and Kingsley）"
+
+msgid "Acht Karten"
+msgstr "八張牌（Acht Karten）"
+
+msgid "Achtmal Acht"
+msgstr "八個八（Achtmal Acht）"
+
+msgid "Acme"
+msgstr "巔峰（Acme）"
+
+msgid "Acquaintance"
+msgstr "相識（Acquaintance）"
+
+msgid "Add Up Tens"
+msgstr "湊十（Add Up Tens）"
+
+msgid "Addiction"
+msgstr "成癮（Addiction）"
+
+msgid "Adela"
+msgstr "阿德拉（Adela）"
+
+msgid "Admiral's Patience"
+msgstr "上將接龍（Admiral's Patience）"
+
+msgid "Affinity"
+msgstr "親和（Affinity）"
+
+msgid "Aglet"
+msgstr "鞋帶頭（Aglet）"
+
+msgid "Agnes"
+msgstr "阿格尼絲（Agnes）"
+
+msgid "Agnes Bernauer"
+msgstr "阿格尼絲・貝爾瑙爾（Agnes Bernauer）"
+
+msgid "Agnes Sorel"
+msgstr "阿格尼絲・索雷爾（Agnes Sorel）"
+
+msgid "Agnes Two"
+msgstr "阿格尼絲 2（Agnes Two）"
+
+msgid "Akbar's Conquest"
+msgstr "阿克巴的征服（Akbar's Conquest）"
+
+msgid "Akbar's Triumph"
+msgstr "阿克巴的凱旋（Akbar's Triumph）"
+
+msgid "Alaska"
+msgstr "阿拉斯加（Alaska）"
+
+msgid "Alexander the Great"
+msgstr "亞歷山大大帝（Alexander the Great）"
+
+msgid "Algerian Patience"
+msgstr "阿爾及利亞接龍（Algerian Patience）"
+
+msgid "Algerian Patience (3 Decks)"
+msgstr "阿爾及利亞接龍・3副牌（Algerian Patience (3 Decks)）"
+
+msgid "Alhambra"
+msgstr "阿爾罕布拉（Alhambra）"
+
+msgid "Ali Baba"
+msgstr "阿里巴巴（Ali Baba）"
+
+msgid "All in a Row"
+msgstr "排成一列（All in a Row）"
+
+msgid "All in a Row II"
+msgstr "排成一列 II（All in a Row II）"
+
+msgid "Altar"
+msgstr "祭壇（Altar）"
+
+msgid "Alternation"
+msgstr "交替（Alternation）"
+
+msgid "Amazons"
+msgstr "亞馬遜女戰士（Amazons）"
+
+msgid "American Canister"
+msgstr "美國罐子（American Canister）"
+
+msgid "American Patience"
+msgstr "美國接龍（American Patience）"
+
+msgid "American Toad"
+msgstr "美國蟾蜍（American Toad）"
+
+msgid "Amphibian"
+msgstr "兩棲動物（Amphibian）"
+
+msgid "Anno Domini"
+msgstr "西元紀年（Anno Domini）"
+
+msgid "Another Round"
+msgstr "再來一輪（Another Round）"
+
+msgid "Antares"
+msgstr "心宿二（Antares）"
+
+msgid "Ants"
+msgstr "螞蟻（Ants）"
+
+msgid "Apophis"
+msgstr "阿波菲斯（Apophis）"
+
+msgid "Appachan's Waterfall"
+msgstr "阿帕昌的瀑布（Appachan's Waterfall）"
+
+msgid "Applegate"
+msgstr "阿普爾蓋特（Applegate）"
+
+msgid "Appreciate"
+msgstr "賞識（Appreciate）"
+
+msgid "Aqab's"
+msgstr "阿卡布的（Aqab's）"
+
+msgid "Arabella"
+msgstr "阿拉貝拉（Arabella）"
+
+msgid "Arachnida"
+msgstr "蛛形綱（Arachnida）"
+
+msgid "Archway"
+msgstr "拱門通道（Archway）"
+
+msgid "Arena 1"
+msgstr "競技場 1（Arena 1）"
+
+msgid "Arena 2"
+msgstr "競技場 2（Arena 2）"
+
+msgid "Arizona"
+msgstr "亞利桑那（Arizona）"
+
+msgid "Arrow"
+msgstr "箭（Arrow）"
+
+msgid "Art Moderne"
+msgstr "現代藝術（Art Moderne）"
+
+msgid "Artic Garden"
+msgstr "北極花園（Artic Garden）"
+
+msgid "As You Like It"
+msgstr "皆大歡喜（As You Like It）"
+
+msgid "Ashrafi"
+msgstr "阿什拉菲（Ashrafi）"
+
+msgid "Ashta Dikapala"
+msgstr "阿什塔・迪卡帕拉（Ashta Dikapala）"
+
+msgid "Ashwapati"
+msgstr "阿什瓦帕蒂（Ashwapati）"
+
+msgid "Assembly"
+msgstr "集結（Assembly）"
+
+msgid "Astrocyte"
+msgstr "星狀膠質細胞（Astrocyte）"
+
+msgid "Athena"
+msgstr "雅典娜（Athena）"
+
+msgid "Auld Lang Syne"
+msgstr "友誼地久天長（Auld Lang Syne）"
+
+msgid "Aunt Mary"
+msgstr "瑪麗阿姨（Aunt Mary）"
+
+msgid "Australian Patience"
+msgstr "澳洲接龍（Australian Patience）"
+
+msgid "Autumn Leaves"
+msgstr "秋葉（Autumn Leaves）"
+
+msgid "Auxiliary Sequences"
+msgstr "輔助序列（Auxiliary Sequences）"
+
+msgid "Axis"
+msgstr "軸線（Axis）"
+
+msgid "Baby Spiderette"
+msgstr "小小蜘蛛（Baby Spiderette）"
+
+msgid "Backbone"
+msgstr "脊柱（Backbone）"
+
+msgid "Backbone +"
+msgstr "脊柱 +（Backbone +）"
+
+msgid "Bad Seven"
+msgstr "壞七（Bad Seven）"
+
+msgid "Baker's Dozen"
+msgstr "麵包師的一打（Baker's Dozen）"
+
+msgid "Baker's Dozen (2 Decks)"
+msgstr "麵包師的一打・2副牌（Baker's Dozen (2 Decks)）"
+
+msgid "Baker's Game"
+msgstr "麵包師的遊戲（Baker's Game）"
+
+msgid "Balance"
+msgstr "平衡（Balance）"
+
+msgid "Balarama"
+msgstr "巴拉拉瑪（Balarama）"
+
+msgid "Banner"
+msgstr "旗幟（Banner）"
+
+msgid "Baroness"
+msgstr "女男爵（Baroness）"
+
+msgid "Barrier"
+msgstr "屏障（Barrier）"
+
+msgid "Bastille Day"
+msgstr "巴士底日（Bastille Day）"
+
+msgid "Bastion"
+msgstr "堡壘（Bastion）"
+
+msgid "Bat"
+msgstr "蝙蝠（Bat）"
+
+msgid "Bath"
+msgstr "巴斯（Bath）"
+
+msgid "Batsford"
+msgstr "巴茨福德（Batsford）"
+
+msgid "Batsford Again"
+msgstr "巴茨福德再來（Batsford Again）"
+
+msgid "Bavarian Patience"
+msgstr "巴伐利亞接龍（Bavarian Patience）"
+
+msgid "Bayan"
+msgstr "巴揚（Bayan）"
+
+msgid "Beacon"
+msgstr "燈塔（Beacon）"
+
+msgid "Beak and Flipper"
+msgstr "喙與鰭（Beak and Flipper）"
+
+msgid "Bear River"
+msgstr "熊河（Bear River）"
+
+msgid "Beautiful Lutecia"
+msgstr "美麗的盧泰西亞（Beautiful Lutecia）"
+
+msgid "Bebop"
+msgstr "咆勃爵士（Bebop）"
+
+msgid "Beehive"
+msgstr "蜂巢（Beehive）"
+
+msgid "Beeswax"
+msgstr "蜂蠟（Beeswax）"
+
+msgid "Beetle"
+msgstr "甲蟲（Beetle）"
+
+msgid "Beleaguered Castle"
+msgstr "被圍困的城堡（Beleaguered Castle）"
+
+msgid "Belvedere"
+msgstr "美景台（Belvedere）"
+
+msgid "Betrothal"
+msgstr "訂婚（Betrothal）"
+
+msgid "Betsy Ross"
+msgstr "貝琪・羅斯（Betsy Ross）"
+
+msgid "Bezique"
+msgstr "貝齊克牌戲（Bezique）"
+
+msgid "Big Alhambra"
+msgstr "大阿爾罕布拉（Big Alhambra）"
+
+msgid "Big Ben"
+msgstr "大笨鐘（Big Ben）"
+
+msgid "Big Bertha"
+msgstr "大柏莎（Big Bertha）"
+
+msgid "Big Braid"
+msgstr "大辮子（Big Braid）"
+
+msgid "Big Castle"
+msgstr "大城堡（Big Castle）"
+
+msgid "Big Cell"
+msgstr "大格子（Big Cell）"
+
+msgid "Big Courtyard"
+msgstr "大庭院（Big Courtyard）"
+
+msgid "Big Deal"
+msgstr "大發牌（Big Deal）"
+
+msgid "Big Divorce"
+msgstr "大離婚（Big Divorce）"
+
+msgid "Big Easy"
+msgstr "大輕鬆（Big Easy）"
+
+msgid "Big Forty"
+msgstr "大四十（Big Forty）"
+
+msgid "Big Harp"
+msgstr "大豎琴（Big Harp）"
+
+msgid "Big Hole"
+msgstr "大洞（Big Hole）"
+
+msgid "Big Mountain"
+msgstr "大山（Big Mountain）"
+
+msgid "Big Parade"
+msgstr "大遊行（Big Parade）"
+
+msgid "Big Picture Gallery"
+msgstr "大畫廊（Big Picture Gallery）"
+
+msgid "Big Spider"
+msgstr "大蜘蛛接龍（Big Spider）"
+
+msgid "Big Spider (1 Suit)"
+msgstr "大蜘蛛接龍・1花色（Big Spider (1 Suit)）"
+
+msgid "Big Spider (2 Suits)"
+msgstr "大蜘蛛接龍・2花色（Big Spider (2 Suits)）"
+
+msgid "Big Square"
+msgstr "大方陣（Big Square）"
+
+msgid "Big Storeroom"
+msgstr "大儲藏室（Big Storeroom）"
+
+msgid "Big Streets"
+msgstr "大街道（Big Streets）"
+
+msgid "Big Sumo"
+msgstr "大相撲（Big Sumo）"
+
+msgid "Big Terrace"
+msgstr "大露台（Big Terrace）"
+
+msgid "Big Traditional"
+msgstr "大傳統（Big Traditional）"
+
+msgid "Big X"
+msgstr "大X（Big X）"
+
+msgid "Big York"
+msgstr "大約克（Big York）"
+
+msgid "Bim Bom"
+msgstr "賓邦（Bim Bom）"
+
+msgid "Binary Star"
+msgstr "雙星（Binary Star）"
+
+msgid "Bisley"
+msgstr "比斯利（Bisley）"
+
+msgid "Bisley 13"
+msgstr "比斯利 13（Bisley 13）"
+
+msgid "Bits n Bytes"
+msgstr "位元與位元組（Bits n Bytes）"
+
+msgid "Bizarre"
+msgstr "奇異（Bizarre）"
+
+msgid "Black Hole"
+msgstr "黑洞（Black Hole）"
+
+msgid "Black Holes"
+msgstr "黑洞群（Black Holes）"
+
+msgid "Black Widow"
+msgstr "黑寡婦（Black Widow）"
+
+msgid "Blind Alleys"
+msgstr "盲巷（Blind Alleys）"
+
+msgid "Blind Patience"
+msgstr "盲眼接龍（Blind Patience）"
+
+msgid "Block Ten"
+msgstr "堵十（Block Ten）"
+
+msgid "Blockade"
+msgstr "封鎖（Blockade）"
+
+msgid "Blondes and Brunettes"
+msgstr "金髮與褐髮女子（Blondes and Brunettes）"
+
+msgid "Blue Jacket"
+msgstr "藍夾克（Blue Jacket）"
+
+msgid "Blue Moon"
+msgstr "藍月亮（Blue Moon）"
+
+msgid "Boar"
+msgstr "公豬（Boar）"
+
+msgid "Board Patience"
+msgstr "棋盤接龍（Board Patience）"
+
+msgid "Boat"
+msgstr "小船（Boat）"
+
+msgid "Bobby"
+msgstr "博比（Bobby）"
+
+msgid "Bonaparte"
+msgstr "波拿巴（Bonaparte）"
+
+msgid "Boomerang"
+msgstr "迴力鏢（Boomerang）"
+
+msgid "Boost"
+msgstr "推進（Boost）"
+
+msgid "Boudoir"
+msgstr "閨房（Boudoir）"
+
+msgid "Box Fan"
+msgstr "盒扇（Box Fan）"
+
+msgid "Box Kite"
+msgstr "箱形風箏（Box Kite）"
+
+msgid "Boxing the Compass"
+msgstr "繞羅盤方位（Boxing the Compass）"
+
+msgid "Braid"
+msgstr "辮子（Braid）"
+
+msgid "Brazilian Patience"
+msgstr "巴西接龍（Brazilian Patience）"
+
+msgid "Breakwater"
+msgstr "防波堤（Breakwater）"
+
+msgid "Bridesmaids"
+msgstr "伴娘（Bridesmaids）"
+
+msgid "Bridge 1"
+msgstr "橋 1（Bridge 1）"
+
+msgid "Bridge 2"
+msgstr "橋 2（Bridge 2）"
+
+msgid "Bridget's Game"
+msgstr "布麗姬的遊戲（Bridget's Game）"
+
+msgid "Bridget's Game Doubled"
+msgstr "布麗姬的遊戲・雙倍版（Bridget's Game Doubled）"
+
+msgid "Brigade"
+msgstr "旅團（Brigade）"
+
+msgid "Brisbane"
+msgstr "布里斯本（Brisbane）"
+
+msgid "Bristol"
+msgstr "布里斯托（Bristol）"
+
+msgid "British Blockade"
+msgstr "英國封鎖（British Blockade）"
+
+msgid "British Canister"
+msgstr "英國罐子（British Canister）"
+
+msgid "British Constitution"
+msgstr "英國憲法（British Constitution）"
+
+msgid "British Square"
+msgstr "英國方陣（British Square）"
+
+msgid "Broken Intervals"
+msgstr "破碎間隔（Broken Intervals）"
+
+msgid "Brunswick"
+msgstr "不倫瑞克（Brunswick）"
+
+msgid "Brush"
+msgstr "刷子（Brush）"
+
+msgid "Buffalo Bill"
+msgstr "水牛比爾（Buffalo Bill）"
+
+msgid "Bug"
+msgstr "小蟲（Bug）"
+
+msgid "Bullfrog"
+msgstr "牛蛙（Bullfrog）"
+
+msgid "Busy Aces"
+msgstr "忙碌的A（Busy Aces）"
+
+msgid "Busy Cards"
+msgstr "忙碌的牌（Busy Cards）"
+
+msgid "Butterfly 1"
+msgstr "蝴蝶 1（Butterfly 1）"
+
+msgid "Butterfly 2"
+msgstr "蝴蝶 2（Butterfly 2）"
+
+msgid "Calculation"
+msgstr "計算（Calculation）"
+
+msgid "Camelot"
+msgstr "卡美洛（Camelot）"
+
+msgid "Can Can"
+msgstr "康康舞（Can Can）"
+
+msgid "Canberra"
+msgstr "坎培拉（Canberra）"
+
+msgid "Candike"
+msgstr "坎迪克（Candike）"
+
+msgid "Candy"
+msgstr "糖果（Candy）"
+
+msgid "Canfield"
+msgstr "坎菲爾德接龍（Canfield）"
+
+msgid "Canfield Rush"
+msgstr "坎菲爾德衝刺（Canfield Rush）"
+
+msgid "Canister"
+msgstr "罐子（Canister）"
+
+msgid "Capricieuse"
+msgstr "任性的女子（Capricieuse）"
+
+msgid "Capricious"
+msgstr "任性（Capricious）"
+
+msgid "Captive Queens"
+msgstr "被俘的Q（Captive Queens）"
+
+msgid "Capuchin"
+msgstr "卡布奇諾修士（Capuchin）"
+
+msgid "Carcassonne"
+msgstr "卡卡頌（Carcassonne）"
+
+msgid "Carlton"
+msgstr "卡爾頓（Carlton）"
+
+msgid "Carnation"
+msgstr "康乃馨（Carnation）"
+
+msgid "Carousel"
+msgstr "旋轉木馬（Carousel）"
+
+msgid "Carpet"
+msgstr "地毯（Carpet）"
+
+msgid "Carre Napoleon"
+msgstr "拿破崙方陣（Carre Napoleon）"
+
+msgid "Carthage"
+msgstr "迦太基（Carthage）"
+
+msgid "Cascade"
+msgstr "瀑布（Cascade）"
+
+msgid "Casino Canfield"
+msgstr "賭場坎菲爾德接龍（Casino Canfield）"
+
+msgid "Casino Klondike"
+msgstr "賭場克朗代克接龍（Casino Klondike）"
+
+msgid "Casket"
+msgstr "匣子（Casket）"
+
+msgid "Cassim"
+msgstr "卡西姆（Cassim）"
+
+msgid "Castle"
+msgstr "城堡（Castle）"
+
+msgid "Castle Mount"
+msgstr "城堡山丘（Castle Mount）"
+
+msgid "Castle of Indolence"
+msgstr "怠惰之堡（Castle of Indolence）"
+
+msgid "Castles End"
+msgstr "城堡終局（Castles End）"
+
+msgid "Castles in Spain"
+msgstr "空中樓閣（Castles in Spain）"
+
+msgid "Cat and Mouse"
+msgstr "貓與老鼠（Cat and Mouse）"
+
+msgid "Cat's Tail"
+msgstr "貓尾巴（Cat's Tail）"
+
+msgid "Catherine the Great"
+msgstr "凱薩琳大帝（Catherine the Great）"
+
+msgid "Cavalcade"
+msgstr "騎兵隊（Cavalcade）"
+
+msgid "Cavalier"
+msgstr "騎士（Cavalier）"
+
+msgid "Ceiling Fan"
+msgstr "吊扇（Ceiling Fan）"
+
+msgid "Cell 11"
+msgstr "格子 11（Cell 11）"
+
+msgid "Ceremonial"
+msgstr "儀式（Ceremonial）"
+
+msgid "Challenge FreeCell"
+msgstr "挑戰新接龍（Challenge FreeCell）"
+
+msgid "Chamberlain"
+msgstr "總管（Chamberlain）"
+
+msgid "Chameleon"
+msgstr "變色龍（Chameleon）"
+
+msgid "Checkered"
+msgstr "格紋（Checkered）"
+
+msgid "Chelicera"
+msgstr "螯肢（Chelicera）"
+
+msgid "Cheops"
+msgstr "胡夫（Cheops）"
+
+msgid "Chequers"
+msgstr "西洋跳棋（Chequers）"
+
+msgid "Cherry Bomb"
+msgstr "櫻桃炸彈（Cherry Bomb）"
+
+msgid "ChessMania"
+msgstr "西洋棋狂熱（ChessMania）"
+
+msgid "Chessboard"
+msgstr "棋盤（Chessboard）"
+
+msgid "Chinaman"
+msgstr "中國人（Chinaman）"
+
+msgid "Chinese Discipline"
+msgstr "中國紀律（Chinese Discipline）"
+
+msgid "Chinese Klondike"
+msgstr "中國克朗代克接龍（Chinese Klondike）"
+
+msgid "Chinese Solitaire"
+msgstr "中國接龍（Chinese Solitaire）"
+
+msgid "Chinese Spider"
+msgstr "中國蜘蛛接龍（Chinese Spider）"
+
+msgid "Chip"
+msgstr "籌碼（Chip）"
+
+msgid "Choice"
+msgstr "選擇（Choice）"
+
+msgid "Churchill"
+msgstr "邱吉爾（Churchill）"
+
+msgid "Cicely"
+msgstr "西塞莉（Cicely）"
+
+msgid "Circle Eight"
+msgstr "圓圈八（Circle Eight）"
+
+msgid "Circle Nine"
+msgstr "圓圈九（Circle Nine）"
+
+msgid "Citadel"
+msgstr "城塞（Citadel）"
+
+msgid "Classic Solitaire"
+msgstr "經典接龍（Classic Solitaire）"
+
+msgid "Clear the Dungeon"
+msgstr "清空地牢（Clear the Dungeon）"
+
+msgid "Clink"
+msgstr "監獄（Clink）"
+
+msgid "Clock"
+msgstr "時鐘（Clock）"
+
+msgid "Clover Leaf"
+msgstr "三葉草葉（Clover Leaf）"
+
+msgid "Club"
+msgstr "梅花（Club）"
+
+msgid "Cluitjar's Lair"
+msgstr "克盧伊特賈的巢穴（Cluitjar's Lair）"
+
+msgid "Cobweb"
+msgstr "蜘蛛網（Cobweb）"
+
+msgid "Cockroach"
+msgstr "蟑螂（Cockroach）"
+
+msgid "Colonel"
+msgstr "上校（Colonel）"
+
+msgid "Colorado"
+msgstr "科羅拉多（Colorado）"
+
+msgid "Colours"
+msgstr "色彩（Colours）"
+
+msgid "Columns"
+msgstr "牌列（Columns）"
+
+msgid "Concentration"
+msgstr "記憶配對（Concentration）"
+
+msgid "Cone"
+msgstr "圓錐（Cone）"
+
+msgid "Congress"
+msgstr "國會（Congress）"
+
+msgid "Constitution"
+msgstr "憲法（Constitution）"
+
+msgid "Contradance"
+msgstr "鄉村對舞（Contradance）"
+
+msgid "Convolution"
+msgstr "捲曲（Convolution）"
+
+msgid "Coquette"
+msgstr "妖嬈女子（Coquette）"
+
+msgid "Corkscrew"
+msgstr "螺旋鑽（Corkscrew）"
+
+msgid "Corner Card"
+msgstr "角落牌（Corner Card）"
+
+msgid "Corner Patience"
+msgstr "角落接龍（Corner Patience）"
+
+msgid "Corner Suite"
+msgstr "角落套房（Corner Suite）"
+
+msgid "Corners"
+msgstr "角落（Corners）"
+
+msgid "Cornerstones"
+msgstr "基石（Cornerstones）"
+
+msgid "Corona"
+msgstr "冠冕（Corona）"
+
+msgid "Cotillion"
+msgstr "科蒂永舞（Cotillion）"
+
+msgid "Courtyard"
+msgstr "庭院（Courtyard）"
+
+msgid "Cover"
+msgstr "遮蓋（Cover）"
+
+msgid "Crescent"
+msgstr "新月（Crescent）"
+
+msgid "Cribbage Patience"
+msgstr "克里比奇接龍（Cribbage Patience）"
+
+msgid "Cribbage Patience II"
+msgstr "克里比奇接龍 II（Cribbage Patience II）"
+
+msgid "Cribbage Shuffle"
+msgstr "克里比奇洗牌（Cribbage Shuffle）"
+
+msgid "Cribbage Square"
+msgstr "克里比奇方陣（Cribbage Square）"
+
+msgid "Cribbage Square (1 Reserve)"
+msgstr "克里比奇方陣・1保留格（Cribbage Square (1 Reserve)）"
+
+msgid "Cribbage Square (2 Reserves)"
+msgstr "克里比奇方陣・2保留格（Cribbage Square (2 Reserves)）"
+
+msgid "Cribbage Square (Waste)"
+msgstr "克里比奇方陣・棄牌堆版（Cribbage Square (Waste)）"
+
+msgid "Cringle"
+msgstr "繩圈（Cringle）"
+
+msgid "Crispy"
+msgstr "酥脆（Crispy）"
+
+msgid "Cromwell"
+msgstr "克倫威爾（Cromwell）"
+
+msgid "Cross"
+msgstr "十字（Cross）"
+
+msgid "Cross Currents"
+msgstr "交叉水流（Cross Currents）"
+
+msgid "Crossroads"
+msgstr "十字路口（Crossroads）"
+
+msgid "Crossword"
+msgstr "填字遊戲（Crossword）"
+
+msgid "Crown"
+msgstr "王冠（Crown）"
+
+msgid "Cruel"
+msgstr "殘酷（Cruel）"
+
+msgid "Cupido's Heart"
+msgstr "丘比特之心（Cupido's Heart）"
+
+msgid "Cupola"
+msgstr "圓頂（Cupola）"
+
+msgid "Curds and Whey"
+msgstr "凝乳與乳清（Curds and Whey）"
+
+msgid "Czarina"
+msgstr "沙皇后（Czarina）"
+
+msgid "Daddy Longlegs"
+msgstr "長腳爸爸（Daddy Longlegs）"
+
+msgid "Danda"
+msgstr "丹達（Danda）"
+
+msgid "Dashavatara"
+msgstr "十化身（Dashavatara）"
+
+msgid "Dashavatara Circles"
+msgstr "十化身圓圈（Dashavatara Circles）"
+
+msgid "Dead King Golf"
+msgstr "死K高爾夫接龍（Dead King Golf）"
+
+msgid "Deauville"
+msgstr "多維爾（Deauville）"
+
+msgid "Decade"
+msgstr "十年（Decade）"
+
+msgid "Deck"
+msgstr "牌組（Deck）"
+
+msgid "Deep"
+msgstr "深處（Deep）"
+
+msgid "Deep Well"
+msgstr "深井（Deep Well）"
+
+msgid "Delivery"
+msgstr "遞送（Delivery）"
+
+msgid "Demon"
+msgstr "惡魔（Demon）"
+
+msgid "Demon Fan"
+msgstr "惡魔扇形（Demon Fan）"
+
+msgid "Demons and Thieves"
+msgstr "惡魔與盜賊（Demons and Thieves）"
+
+msgid "Der Katzenschwanz"
+msgstr "貓尾巴（Der Katzenschwanz）"
+
+msgid "Der Zopf"
+msgstr "辮子（Der Zopf）"
+
+msgid "Der freie Napoleon"
+msgstr "自由拿破崙（Der freie Napoleon）"
+
+msgid "Der grose Zopf"
+msgstr "大辮子（Der grose Zopf）"
+
+msgid "Der kleine Napoleon"
+msgstr "小拿破崙（Der kleine Napoleon）"
+
+msgid "Der lange Zopf"
+msgstr "長辮子（Der lange Zopf）"
+
+msgid "Der letzte Monarch"
+msgstr "最後的君主（Der letzte Monarch）"
+
+msgid "Desert Island"
+msgstr "荒島（Desert Island）"
+
+msgid "Deuces"
+msgstr "2點牌（Deuces）"
+
+msgid "Deuces and Queens"
+msgstr "2與Q（Deuces and Queens）"
+
+msgid "Devil's Grip"
+msgstr "魔鬼之握（Devil's Grip）"
+
+msgid "Devil's Six"
+msgstr "惡魔的六張（Devil's Six）"
+
+msgid "Devil's Solitaire"
+msgstr "魔鬼接龍（Devil's Solitaire）"
+
+msgid "Dhanpati"
+msgstr "丹帕提（Dhanpati）"
+
+msgid "Dial"
+msgstr "錶盤（Dial）"
+
+msgid "Diamond"
+msgstr "菱形（Diamond）"
+
+msgid "Diamond Mine"
+msgstr "鑽石礦（Diamond Mine）"
+
+msgid "Die Bildgallerie"
+msgstr "圖畫藝廊（Die Bildgallerie）"
+
+msgid "Die Koenigsbergerin"
+msgstr "柯尼斯堡女子（Die Koenigsbergerin）"
+
+msgid "Die Pyramide"
+msgstr "金字塔（Die Pyramide）"
+
+msgid "Die Russische"
+msgstr "俄羅斯式（Die Russische）"
+
+msgid "Die Schlange"
+msgstr "蛇（Die Schlange）"
+
+msgid "Die Uhr"
+msgstr "時鐘（Die Uhr）"
+
+msgid "Die boese Sieben"
+msgstr "邪惡的七（Die boese Sieben）"
+
+msgid "Die grosse Harfe"
+msgstr "大豎琴（Die grosse Harfe）"
+
+msgid "Die kleine Harfe"
+msgstr "小豎琴（Die kleine Harfe）"
+
+msgid "Dieppe"
+msgstr "迪耶普（Dieppe）"
+
+msgid "Dimensions"
+msgstr "維度（Dimensions）"
+
+msgid "Diplomat"
+msgstr "外交官（Diplomat）"
+
+msgid "Discard"
+msgstr "棄牌（Discard）"
+
+msgid "Display"
+msgstr "展示（Display）"
+
+msgid "Dnieper"
+msgstr "第聶伯河（Dnieper）"
+
+msgid "Dnipro"
+msgstr "第聶伯河・烏語名（Dnipro）"
+
+msgid "Dog"
+msgstr "狗（Dog）"
+
+msgid "Dojouji's Game"
+msgstr "道成寺的遊戲（Dojouji's Game）"
+
+msgid "Dojouji's Game Doubled"
+msgstr "道成寺的遊戲・雙倍版（Dojouji's Game Doubled）"
+
+msgid "Dolphin"
+msgstr "海豚（Dolphin）"
+
+msgid "Doorway"
+msgstr "門口（Doorway）"
+
+msgid "Double Acquaintance"
+msgstr "雙倍相識（Double Acquaintance）"
+
+msgid "Double Bisley"
+msgstr "雙倍比斯利（Double Bisley）"
+
+msgid "Double Blue Moon"
+msgstr "雙倍藍月亮（Double Blue Moon）"
+
+msgid "Double Canfield"
+msgstr "雙倍坎菲爾德接龍（Double Canfield）"
+
+msgid "Double Cockroach"
+msgstr "雙倍蟑螂（Double Cockroach）"
+
+msgid "Double Dolphin"
+msgstr "雙倍海豚（Double Dolphin）"
+
+msgid "Double Dot"
+msgstr "雙倍圓點（Double Dot）"
+
+msgid "Double Drawbridge"
+msgstr "雙倍吊橋（Double Drawbridge）"
+
+msgid "Double Easthaven"
+msgstr "雙倍東港灣（Double Easthaven）"
+
+msgid "Double Eight Off"
+msgstr "雙倍八張出局（Double Eight Off）"
+
+msgid "Double Fan"
+msgstr "雙倍扇形（Double Fan）"
+
+msgid "Double Fives"
+msgstr "雙倍五點牌（Double Fives）"
+
+msgid "Double Footling"
+msgstr "雙倍小題大作（Double Footling）"
+
+msgid "Double Fourteen"
+msgstr "雙倍十四（Double Fourteen）"
+
+msgid "Double FreeCell"
+msgstr "雙倍新接龍（Double FreeCell）"
+
+msgid "Double FreeCell (Traditional)"
+msgstr "雙倍新接龍・傳統版（Double FreeCell (Traditional)）"
+
+msgid "Double Gold Mine"
+msgstr "雙倍金礦（Double Gold Mine）"
+
+msgid "Double Golf"
+msgstr "雙倍高爾夫接龍（Double Golf）"
+
+msgid "Double Grasshopper"
+msgstr "雙倍蚱蜢（Double Grasshopper）"
+
+msgid "Double Kingsley"
+msgstr "雙倍金斯利（Double Kingsley）"
+
+msgid "Double Klondike"
+msgstr "雙倍克朗代克接龍（Double Klondike）"
+
+msgid "Double Klondike (Draw 3)"
+msgstr "雙倍克朗代克接龍・抽3張（Double Klondike (Draw 3)）"
+
+msgid "Double Line"
+msgstr "雙倍線列（Double Line）"
+
+msgid "Double Mahjongg Big Castle"
+msgstr "雙倍麻將・大城堡（Double Mahjongg Big Castle）"
+
+msgid "Double Mahjongg Big Square"
+msgstr "雙倍麻將・大方陣（Double Mahjongg Big Square）"
+
+msgid "Double Mahjongg Big Traditional"
+msgstr "雙倍麻將・大傳統版（Double Mahjongg Big Traditional）"
+
+msgid "Double Mahjongg Eight Squares"
+msgstr "雙倍麻將・八個方陣（Double Mahjongg Eight Squares）"
+
+msgid "Double Mahjongg Faro"
+msgstr "雙倍麻將・法羅牌戲（Double Mahjongg Faro）"
+
+msgid "Double Mahjongg Roost"
+msgstr "雙倍麻將・棲木（Double Mahjongg Roost）"
+
+msgid "Double Mahjongg Rows"
+msgstr "雙倍麻將・橫列（Double Mahjongg Rows）"
+
+msgid "Double Mahjongg Sphere"
+msgstr "雙倍麻將・球體（Double Mahjongg Sphere）"
+
+msgid "Double Mahjongg Twin Picks"
+msgstr "雙倍麻將・雙生挑選（Double Mahjongg Twin Picks）"
+
+msgid "Double Mahjongg Two Squares"
+msgstr "雙倍麻將・兩個方陣（Double Mahjongg Two Squares）"
+
+msgid "Double Measure"
+msgstr "雙倍衡量（Double Measure）"
+
+msgid "Double Montana"
+msgstr "雙倍蒙大拿（Double Montana）"
+
+msgid "Double Nestor"
+msgstr "雙倍涅斯托爾（Double Nestor）"
+
+msgid "Double Putt"
+msgstr "雙倍推桿（Double Putt）"
+
+msgid "Double Pyramid"
+msgstr "雙倍金字塔接龍（Double Pyramid）"
+
+msgid "Double Rail"
+msgstr "雙倍鐵軌（Double Rail）"
+
+msgid "Double Red Moon"
+msgstr "雙倍紅月亮（Double Red Moon）"
+
+msgid "Double Russian Solitaire"
+msgstr "雙倍俄羅斯接龍（Double Russian Solitaire）"
+
+msgid "Double Russian Spider"
+msgstr "雙倍俄羅斯蜘蛛接龍（Double Russian Spider）"
+
+msgid "Double Samuri"
+msgstr "雙倍武士（Double Samuri）"
+
+msgid "Double Scorpion"
+msgstr "雙倍蠍子（Double Scorpion）"
+
+msgid "Double Seahaven Towers"
+msgstr "雙倍海港塔樓（Double Seahaven Towers）"
+
+msgid "Double Trigon"
+msgstr "雙倍三角形（Double Trigon）"
+
+msgid "Double Uintah"
+msgstr "雙倍尤因塔（Double Uintah）"
+
+msgid "Double Your Fun"
+msgstr "樂趣加倍（Double Your Fun）"
+
+msgid "Double Yukon"
+msgstr "雙倍育空接龍（Double Yukon）"
+
+msgid "Double or Quits"
+msgstr "加倍或退出（Double or Quits）"
+
+msgid "Doublets"
+msgstr "雙生牌（Doublets）"
+
+msgid "Doublets II"
+msgstr "雙生牌II（Doublets II）"
+
+msgid "Dover"
+msgstr "多佛（Dover）"
+
+msgid "Dragon 1"
+msgstr "龍1（Dragon 1）"
+
+msgid "Dragon 2"
+msgstr "龍2（Dragon 2）"
+
+msgid "Drawbridge"
+msgstr "吊橋（Drawbridge）"
+
+msgid "Dress Parade"
+msgstr "盛裝閱兵（Dress Parade）"
+
+msgid "Drivel"
+msgstr "胡言亂語（Drivel）"
+
+msgid "Duchess"
+msgstr "公爵夫人（Duchess）"
+
+msgid "Duchess de Luynes"
+msgstr "呂伊訥公爵夫人（Duchess de Luynes）"
+
+msgid "Dude"
+msgstr "老兄（Dude）"
+
+msgid "Duke"
+msgstr "公爵（Duke）"
+
+msgid "Dumfries"
+msgstr "登弗里斯（Dumfries）"
+
+msgid "Dutch Solitaire"
+msgstr "荷蘭接龍（Dutch Solitaire）"
+
+msgid "Dutchess"
+msgstr "公爵夫人・異寫版（Dutchess）"
+
+msgid "Eagle"
+msgstr "老鷹（Eagle）"
+
+msgid "Eagle Wing"
+msgstr "鷹翼（Eagle Wing）"
+
+msgid "Eastcliff"
+msgstr "東崖（Eastcliff）"
+
+msgid "Easthaven"
+msgstr "東港灣（Easthaven）"
+
+msgid "Easy Supreme"
+msgstr "超級簡單（Easy Supreme）"
+
+msgid "Easy x One"
+msgstr "簡單乘一（Easy x One）"
+
+msgid "Eclipse"
+msgstr "蝕（Eclipse）"
+
+msgid "Egyptian Solitaire"
+msgstr "埃及接龍（Egyptian Solitaire）"
+
+msgid "Eiffel Tower"
+msgstr "艾菲爾鐵塔（Eiffel Tower）"
+
+msgid "Eight Cards"
+msgstr "八張牌（Eight Cards）"
+
+msgid "Eight Guardians"
+msgstr "八位守護者（Eight Guardians）"
+
+msgid "Eight Legions"
+msgstr "八個軍團（Eight Legions）"
+
+msgid "Eight Off"
+msgstr "八張出局（Eight Off）"
+
+msgid "Eight Packs"
+msgstr "八副牌（Eight Packs）"
+
+msgid "Eight Sages"
+msgstr "八賢（Eight Sages）"
+
+msgid "Eight Squares"
+msgstr "八個方陣（Eight Squares）"
+
+msgid "Eight Times Eight"
+msgstr "八的八倍（Eight Times Eight）"
+
+msgid "Eight by Eight"
+msgstr "八乘八（Eight by Eight）"
+
+msgid "Eighteens"
+msgstr "十八點牌（Eighteens）"
+
+msgid "Eights"
+msgstr "8點牌（Eights）"
+
+msgid "Eighty Thieves"
+msgstr "八十大盜（Eighty Thieves）"
+
+msgid "Elba"
+msgstr "厄爾巴島（Elba）"
+
+msgid "Elevator"
+msgstr "電梯（Elevator）"
+
+msgid "Eleven Away"
+msgstr "十一消除（Eleven Away）"
+
+msgid "Eleven Triangle"
+msgstr "十一三角形（Eleven Triangle）"
+
+msgid "Elevens"
+msgstr "11點牌（Elevens）"
+
+msgid "Elevens Too"
+msgstr "也是11點牌（Elevens Too）"
+
+msgid "Eliminator"
+msgstr "淘汰者（Eliminator）"
+
+msgid "Emperor"
+msgstr "皇帝（Emperor）"
+
+msgid "Emperor of Germany"
+msgstr "德國皇帝（Emperor of Germany）"
+
+msgid "Empress of Italy"
+msgstr "義大利皇后（Empress of Italy）"
+
+msgid "Empty Pyramids"
+msgstr "空金字塔（Empty Pyramids）"
+
+msgid "Enterprise"
+msgstr "企業號（Enterprise）"
+
+msgid "Escalator"
+msgstr "電扶梯（Escalator）"
+
+msgid "Eternal Triangle"
+msgstr "永恆三角（Eternal Triangle）"
+
+msgid "Eularia"
+msgstr "尤拉莉亞（Eularia）"
+
+msgid "Excuse"
+msgstr "藉口（Excuse）"
+
+msgid "Exiled Kings"
+msgstr "流亡國王（Exiled Kings）"
+
+msgid "Exit"
+msgstr "出口（Exit）"
+
+msgid "Express"
+msgstr "快車（Express）"
+
+msgid "Eye"
+msgstr "眼睛（Eye）"
+
+msgid "F-15 Eagle"
+msgstr "F-15老鷹（F-15 Eagle）"
+
+msgid "Faerie Queen"
+msgstr "仙后（Faerie Queen）"
+
+msgid "Fair Lucy"
+msgstr "美麗的露西（Fair Lucy）"
+
+msgid "Fair Maids"
+msgstr "美麗少女（Fair Maids）"
+
+msgid "Fairest"
+msgstr "最美麗的（Fairest）"
+
+msgid "Falling Star"
+msgstr "流星（Falling Star）"
+
+msgid "Families"
+msgstr "家族（Families）"
+
+msgid "Famous Fifty"
+msgstr "著名的五十（Famous Fifty）"
+
+msgid "Fan"
+msgstr "扇形（Fan）"
+
+msgid "Fan Fifteen"
+msgstr "扇形十五（Fan Fifteen）"
+
+msgid "Fanny"
+msgstr "范妮（Fanny）"
+
+msgid "Farandole"
+msgstr "法蘭朵拉舞（Farandole）"
+
+msgid "Farmer's Wife"
+msgstr "農夫的妻子（Farmer's Wife）"
+
+msgid "Faro"
+msgstr "法羅牌戲（Faro）"
+
+msgid "Fascination Fan"
+msgstr "迷人扇形（Fascination Fan）"
+
+msgid "Fastness"
+msgstr "堅壘（Fastness）"
+
+msgid "Father Time"
+msgstr "時間老人（Father Time）"
+
+msgid "Fatimeh's Game"
+msgstr "法蒂梅的遊戲（Fatimeh's Game）"
+
+msgid "Fatimeh's Game Relaxed"
+msgstr "法蒂梅的遊戲・輕鬆版（Fatimeh's Game Relaxed）"
+
+msgid "Fechter's Game"
+msgstr "費希特的遊戲（Fechter's Game）"
+
+msgid "Fifteen"
+msgstr "十五（Fifteen）"
+
+msgid "Fifteen Plus"
+msgstr "十五加（Fifteen Plus）"
+
+msgid "Fifteen Puzzle"
+msgstr "十五拼圖（Fifteen Puzzle）"
+
+msgid "Fifteen Puzzle Cell"
+msgstr "十五拼圖格（Fifteen Puzzle Cell）"
+
+msgid "Fifteens"
+msgstr "十五點牌（Fifteens）"
+
+msgid "Final Battle"
+msgstr "最終決戰（Final Battle）"
+
+msgid "Financier"
+msgstr "金融家（Financier）"
+
+msgid "Finnish Solitaire"
+msgstr "芬蘭接龍（Finnish Solitaire）"
+
+msgid "Fire and Ice"
+msgstr "冰與火（Fire and Ice）"
+
+msgid "Firecracker"
+msgstr "鞭炮（Firecracker）"
+
+msgid "Firing Squad"
+msgstr "行刑隊（Firing Squad）"
+
+msgid "First Law"
+msgstr "第一法則（First Law）"
+
+msgid "Fish"
+msgstr "魚（Fish）"
+
+msgid "Fish Face"
+msgstr "魚臉（Fish Face）"
+
+msgid "Fission"
+msgstr "裂變（Fission）"
+
+msgid "Five Aces"
+msgstr "五張A（Five Aces）"
+
+msgid "Five Piles"
+msgstr "五個牌堆（Five Piles）"
+
+msgid "Five Pyramids 1"
+msgstr "五座金字塔1（Five Pyramids 1）"
+
+msgid "Five Pyramids 2"
+msgstr "五座金字塔2（Five Pyramids 2）"
+
+msgid "Flake"
+msgstr "薄片（Flake）"
+
+msgid "Flake (2 Decks)"
+msgstr "薄片・2副牌（Flake (2 Decks)）"
+
+msgid "Flamboyant"
+msgstr "艷麗（Flamboyant）"
+
+msgid "Flamenco"
+msgstr "佛朗明哥（Flamenco）"
+
+msgid "Flipper"
+msgstr "撥片（Flipper）"
+
+msgid "Floating City"
+msgstr "浮城（Floating City）"
+
+msgid "Floradora"
+msgstr "弗洛拉多拉（Floradora）"
+
+msgid "Florentine Patience"
+msgstr "佛羅倫斯接龍（Florentine Patience）"
+
+msgid "Flourish"
+msgstr "花飾（Flourish）"
+
+msgid "Flow"
+msgstr "流動（Flow）"
+
+msgid "Flower Arrangement"
+msgstr "插花（Flower Arrangement）"
+
+msgid "Flower Clock"
+msgstr "花鐘（Flower Clock）"
+
+msgid "Flower Garden"
+msgstr "花園（Flower Garden）"
+
+msgid "Flowers 1"
+msgstr "花朵1（Flowers 1）"
+
+msgid "Flowers 2"
+msgstr "花朵2（Flowers 2）"
+
+msgid "Fly"
+msgstr "蒼蠅（Fly）"
+
+msgid "Following"
+msgstr "跟隨（Following）"
+
+msgid "Fool's Up"
+msgstr "傻瓜向上（Fool's Up）"
+
+msgid "Foothold"
+msgstr "立足點（Foothold）"
+
+msgid "Footling"
+msgstr "小題大作（Footling）"
+
+msgid "ForeCell"
+msgstr "前格接龍（ForeCell）"
+
+msgid "Forest Glade"
+msgstr "林間空地（Forest Glade）"
+
+msgid "Formic"
+msgstr "蟻酸（Formic）"
+
+msgid "Fort"
+msgstr "堡壘（Fort）"
+
+msgid "Fortress"
+msgstr "要塞（Fortress）"
+
+msgid "Fortress Towers"
+msgstr "要塞塔樓（Fortress Towers）"
+
+msgid "Fortune's Favor"
+msgstr "命運眷顧（Fortune's Favor）"
+
+msgid "Fortunes"
+msgstr "命運（Fortunes）"
+
+msgid "Forty Bandits"
+msgstr "四十強盜（Forty Bandits）"
+
+msgid "Forty Thieves"
+msgstr "四十大盜（Forty Thieves）"
+
+msgid "Forty and Eight"
+msgstr "四十八（Forty and Eight）"
+
+msgid "Forty-Nine"
+msgstr "四十九（Forty-Nine）"
+
+msgid "Four Colours"
+msgstr "四色（Four Colours）"
+
+msgid "Four Corners"
+msgstr "四角（Four Corners）"
+
+msgid "Four Free"
+msgstr "四個自由格（Four Free）"
+
+msgid "Four Kingdoms"
+msgstr "四王國（Four Kingdoms）"
+
+msgid "Four Kings"
+msgstr "四位國王（Four Kings）"
+
+msgid "Four Leaf Clovers"
+msgstr "四葉幸運草（Four Leaf Clovers）"
+
+msgid "Four Packs"
+msgstr "四副牌（Four Packs）"
+
+msgid "Four Rivers (No Gravity) 14x6"
+msgstr "四河・無重力・14×6（Four Rivers (No Gravity) 14x6）"
+
+msgid "Four Rivers (No Gravity) 18x8"
+msgstr "四河・無重力・18×8（Four Rivers (No Gravity) 18x8）"
+
+msgid "Four Rivers (No Gravity) 24x12"
+msgstr "四河・無重力・24×12（Four Rivers (No Gravity) 24x12）"
+
+msgid "Four Rivers 14x6"
+msgstr "四河14×6（Four Rivers 14x6）"
+
+msgid "Four Rivers 18x8"
+msgstr "四河18×8（Four Rivers 18x8）"
+
+msgid "Four Rivers 24x12"
+msgstr "四河24×12（Four Rivers 24x12）"
+
+msgid "Four Seasons"
+msgstr "四季（Four Seasons）"
+
+msgid "Four Stacks"
+msgstr "四疊牌堆（Four Stacks）"
+
+msgid "Four Winds"
+msgstr "四風（Four Winds）"
+
+msgid "Four by Four"
+msgstr "四乘四（Four by Four）"
+
+msgid "Foursome"
+msgstr "四人組（Foursome）"
+
+msgid "Fourteen"
+msgstr "十四（Fourteen）"
+
+msgid "Fourteen Out"
+msgstr "十四出局（Fourteen Out）"
+
+msgid "Fourteen Puzzle"
+msgstr "十四拼圖（Fourteen Puzzle）"
+
+msgid "Foxfire 13"
+msgstr "狐火13（Foxfire 13）"
+
+msgid "Frames"
+msgstr "框架（Frames）"
+
+msgid "Fred's Spider"
+msgstr "弗雷德的蜘蛛接龍（Fred's Spider）"
+
+msgid "Fred's Spider (3 Decks)"
+msgstr "弗雷德的蜘蛛接龍・3副牌（Fred's Spider (3 Decks)）"
+
+msgid "Free Fan"
+msgstr "自由扇形（Free Fan）"
+
+msgid "Free Ishido"
+msgstr "自由石道（Free Ishido）"
+
+msgid "Free Ishido Relaxed"
+msgstr "自由石道・輕鬆版（Free Ishido Relaxed）"
+
+msgid "Free Napoleon"
+msgstr "自由拿破崙接龍（Free Napoleon）"
+
+msgid "Free Parking"
+msgstr "免費停車（Free Parking）"
+
+msgid "FreeCell"
+msgstr "新接龍（FreeCell）"
+
+msgid "FreeCell (2 Reserves)"
+msgstr "新接龍・2個保留格（FreeCell (2 Reserves)）"
+
+msgid "FreeCell (No Reserve)"
+msgstr "新接龍・無保留格（FreeCell (No Reserve)）"
+
+msgid "Frog"
+msgstr "青蛙（Frog）"
+
+msgid "Full Vision 1"
+msgstr "全視野1（Full Vision 1）"
+
+msgid "Full Vision 2"
+msgstr "全視野2（Full Vision 2）"
+
+msgid "Full Vision 3"
+msgstr "全視野3（Full Vision 3）"
+
+msgid "Funnel"
+msgstr "漏斗（Funnel）"
+
+msgid "Future"
+msgstr "未來（Future）"
+
+msgid "Gajapati"
+msgstr "加賈帕提（Gajapati）"
+
+msgid "Gaji"
+msgstr "加吉（Gaji）"
+
+msgid "Galary"
+msgstr "畫廊（Galary）"
+
+msgid "Galloway"
+msgstr "加洛韋（Galloway）"
+
+msgid "Gaps"
+msgstr "空隙（Gaps）"
+
+msgid "Garden"
+msgstr "花園（Garden）"
+
+msgid "Gargantua"
+msgstr "卡岡都亞（Gargantua）"
+
+msgid "Garhpati"
+msgstr "加爾帕提（Garhpati）"
+
+msgid "Gate"
+msgstr "大門（Gate）"
+
+msgid "Gay Gordons"
+msgstr "歡樂戈登舞（Gay Gordons）"
+
+msgid "Gayle's"
+msgstr "蓋兒的接龍（Gayle's）"
+
+msgid "General's Patience"
+msgstr "將軍接龍（General's Patience）"
+
+msgid "Genesis"
+msgstr "創世紀（Genesis）"
+
+msgid "Genesis +"
+msgstr "創世紀+（Genesis +）"
+
+msgid "Geoffrey"
+msgstr "傑弗里（Geoffrey）"
+
+msgid "German Clock"
+msgstr "德國時鐘（German Clock）"
+
+msgid "German FreeCell"
+msgstr "德國新接龍（German FreeCell）"
+
+msgid "German Patience"
+msgstr "德國接龍（German Patience）"
+
+msgid "Ghulam"
+msgstr "古拉姆（Ghulam）"
+
+msgid "Giant"
+msgstr "巨人（Giant）"
+
+msgid "Giza"
+msgstr "吉薩（Giza）"
+
+msgid "Glacier"
+msgstr "冰河（Glacier）"
+
+msgid "Glade"
+msgstr "林間空地（Glade）"
+
+msgid "Glencoe"
+msgstr "格倫科（Glencoe）"
+
+msgid "Glenwood"
+msgstr "格倫伍德（Glenwood）"
+
+msgid "Gloaming"
+msgstr "黃昏（Gloaming）"
+
+msgid "Gloria"
+msgstr "格洛麗亞（Gloria）"
+
+msgid "Gloucestershire"
+msgstr "格洛斯特郡（Gloucestershire）"
+
+msgid "Gnat"
+msgstr "小飛蟲（Gnat）"
+
+msgid "Gold Mine"
+msgstr "金礦（Gold Mine）"
+
+msgid "Gold Rush"
+msgstr "淘金熱（Gold Rush）"
+
+msgid "Golf"
+msgstr "高爾夫接龍（Golf）"
+
+msgid "Good Measure"
+msgstr "足量（Good Measure）"
+
+msgid "Good Thirteen"
+msgstr "好十三（Good Thirteen）"
+
+msgid "Gotham"
+msgstr "高譚（Gotham）"
+
+msgid "Grampus"
+msgstr "虎鯨（Grampus）"
+
+msgid "Granada"
+msgstr "格拉納達（Granada）"
+
+msgid "Grand Duchess"
+msgstr "大公夫人（Grand Duchess）"
+
+msgid "Grand Duchess +"
+msgstr "大公夫人+（Grand Duchess +）"
+
+msgid "Grandee"
+msgstr "西班牙大貴族（Grandee）"
+
+msgid "Grandfather"
+msgstr "祖父（Grandfather）"
+
+msgid "Grandfather's Clock"
+msgstr "祖父鐘（Grandfather's Clock）"
+
+msgid "Grandmamma's Patience"
+msgstr "祖母接龍（Grandmamma's Patience）"
+
+msgid "Grandmother's Game"
+msgstr "祖母的遊戲（Grandmother's Game）"
+
+msgid "Grant's Reinforcement"
+msgstr "格蘭特的增援（Grant's Reinforcement）"
+
+msgid "Grasshopper"
+msgstr "蚱蜢（Grasshopper）"
+
+msgid "Great Wall"
+msgstr "長城（Great Wall）"
+
+msgid "Great Wheel"
+msgstr "大輪（Great Wheel）"
+
+msgid "Greater Queue"
+msgstr "更長的隊列（Greater Queue）"
+
+msgid "Greater Wheel"
+msgstr "大輪（Greater Wheel）"
+
+msgid "Griffon"
+msgstr "獅鷲（Griffon）"
+
+msgid "Grounds for a Divorce"
+msgstr "離婚理由（Grounds for a Divorce）"
+
+msgid "Guardian"
+msgstr "守護者（Guardian）"
+
+msgid "Gypsy"
+msgstr "吉普賽（Gypsy）"
+
+msgid "Gypsy (3 Decks)"
+msgstr "吉普賽・3副牌（Gypsy (3 Decks)）"
+
+msgid "H for Haga"
+msgstr "哈加的H（H for Haga）"
+
+msgid "H for Haga Traditional"
+msgstr "哈加的H・傳統版（H for Haga Traditional）"
+
+msgid "Half Klondike"
+msgstr "半副克朗代克接龍（Half Klondike）"
+
+msgid "Half Mahjongg Abstract"
+msgstr "半副麻將・抽象（Half Mahjongg Abstract）"
+
+msgid "Half Mahjongg Happy New Year"
+msgstr "半副麻將・新年快樂（Half Mahjongg Happy New Year）"
+
+msgid "Half Mahjongg K 2"
+msgstr "半副麻將・K2（Half Mahjongg K 2）"
+
+msgid "Half Mahjongg Smile"
+msgstr "半副麻將・微笑（Half Mahjongg Smile）"
+
+msgid "Half Mahjongg Star"
+msgstr "半副麻將・星形（Half Mahjongg Star）"
+
+msgid "Half Mahjongg Wall"
+msgstr "半副麻將・牆（Half Mahjongg Wall）"
+
+msgid "Hanafuda Four Seasons"
+msgstr "花札・四季（Hanafuda Four Seasons）"
+
+msgid "Hanafuda Four Winds"
+msgstr "花札・四風（Hanafuda Four Winds）"
+
+msgid "Hanoi Puzzle 3"
+msgstr "河內塔益智3（Hanoi Puzzle 3）"
+
+msgid "Hanoi Puzzle 4"
+msgstr "河內塔益智4（Hanoi Puzzle 4）"
+
+msgid "Hanoi Puzzle 5"
+msgstr "河內塔益智5（Hanoi Puzzle 5）"
+
+msgid "Hanoi Puzzle 6"
+msgstr "河內塔益智6（Hanoi Puzzle 6）"
+
+msgid "Hanoi Puzzle 7"
+msgstr "河內塔益智7（Hanoi Puzzle 7）"
+
+msgid "Hanoi Puzzle 8"
+msgstr "河內塔益智8（Hanoi Puzzle 8）"
+
+msgid "Hanoi Sequence"
+msgstr "河內塔序列（Hanoi Sequence）"
+
+msgid "Happy New Year"
+msgstr "新年快樂（Happy New Year）"
+
+msgid "Hare"
+msgstr "野兔（Hare）"
+
+msgid "Harp"
+msgstr "豎琴（Harp）"
+
+msgid "Harvestman"
+msgstr "盲蛛（Harvestman）"
+
+msgid "Hawaiian"
+msgstr "夏威夷（Hawaiian）"
+
+msgid "Hayagriva"
+msgstr "馬頭明王（Hayagriva）"
+
+msgid "Haystack"
+msgstr "乾草堆（Haystack）"
+
+msgid "Headquarters"
+msgstr "總部（Headquarters）"
+
+msgid "Heads and Tails"
+msgstr "正反面（Heads and Tails）"
+
+msgid "Helios"
+msgstr "赫利俄斯（Helios）"
+
+msgid "Helsinki"
+msgstr "赫爾辛基（Helsinki）"
+
+msgid "Hemispheres"
+msgstr "半球（Hemispheres）"
+
+msgid "Herz zu Herz"
+msgstr "心心相印（Herz zu Herz）"
+
+msgid "Hex A Klon"
+msgstr "六角牌克朗代克（Hex A Klon）"
+
+msgid "Hex A Klon (Draw 3)"
+msgstr "六角牌克朗代克・抽3張（Hex A Klon (Draw 3)）"
+
+msgid "Hex Labyrinth"
+msgstr "六角迷宮（Hex Labyrinth）"
+
+msgid "Hex Yukon"
+msgstr "六角育空接龍（Hex Yukon）"
+
+msgid "Hex of Hearts"
+msgstr "紅心六角（Hex of Hearts）"
+
+msgid "Hidden Passages"
+msgstr "隱藏通道（Hidden Passages）"
+
+msgid "Hidden Words"
+msgstr "隱藏詞語（Hidden Words）"
+
+msgid "High and Low"
+msgstr "高與低（High and Low）"
+
+msgid "Hiranyaksha"
+msgstr "希蘭亞克沙（Hiranyaksha）"
+
+msgid "Hit or Miss"
+msgstr "命中或錯失（Hit or Miss）"
+
+msgid "Hit or Miss Unlimited"
+msgstr "無限命中或錯失（Hit or Miss Unlimited）"
+
+msgid "Hope"
+msgstr "希望（Hope）"
+
+msgid "Hope Deferred"
+msgstr "延宕的希望（Hope Deferred）"
+
+msgid "Hopscotch"
+msgstr "跳房子（Hopscotch）"
+
+msgid "Horse"
+msgstr "馬（Horse）"
+
+msgid "Hospital Patience"
+msgstr "醫院接龍（Hospital Patience）"
+
+msgid "Hot Coffee"
+msgstr "熱咖啡（Hot Coffee）"
+
+msgid "Hourglass"
+msgstr "沙漏（Hourglass）"
+
+msgid "House in the Wood"
+msgstr "林中之屋（House in the Wood）"
+
+msgid "House of Commons"
+msgstr "下議院（House of Commons）"
+
+msgid "House on the Hill"
+msgstr "山丘之屋（House on the Hill）"
+
+msgid "Housefly"
+msgstr "家蠅（Housefly）"
+
+msgid "Hovercraft"
+msgstr "氣墊船（Hovercraft）"
+
+msgid "How They Run"
+msgstr "他們如何奔跑（How They Run）"
+
+msgid "Huge Picture Gallery"
+msgstr "巨型畫廊（Huge Picture Gallery）"
+
+msgid "Hunter"
+msgstr "獵人（Hunter）"
+
+msgid "Hurdles"
+msgstr "跨欄（Hurdles）"
+
+msgid "Hurricane"
+msgstr "颶風（Hurricane）"
+
+msgid "Hussars"
+msgstr "輕騎兵（Hussars）"
+
+msgid "Hypotenuse"
+msgstr "斜邊（Hypotenuse）"
+
+msgid "I Love U"
+msgstr "我愛你（I Love U）"
+
+msgid "Ides of March"
+msgstr "三月十五日（Ides of March）"
+
+msgid "Idiot's Delight"
+msgstr "笨蛋的喜悅（Idiot's Delight）"
+
+msgid "Idle Aces"
+msgstr "閒置的A（Idle Aces）"
+
+msgid "Idle Year"
+msgstr "閒置之年（Idle Year）"
+
+msgid "Imaginary Thirteen"
+msgstr "想像的十三（Imaginary Thirteen）"
+
+msgid "Imperial Guards"
+msgstr "帝國衛隊（Imperial Guards）"
+
+msgid "Imperial Trump Yukon"
+msgstr "帝國將牌育空接龍（Imperial Trump Yukon）"
+
+msgid "Imperial Trumps"
+msgstr "帝國將牌（Imperial Trumps）"
+
+msgid "Inazuma"
+msgstr "稻妻（Inazuma）"
+
+msgid "Inca"
+msgstr "印加（Inca）"
+
+msgid "Incompatibility"
+msgstr "不相容（Incompatibility）"
+
+msgid "Indefatigable"
+msgstr "不知疲倦（Indefatigable）"
+
+msgid "Indian"
+msgstr "印度（Indian）"
+
+msgid "Indian Patience"
+msgstr "印度接龍（Indian Patience）"
+
+msgid "Inner Circle"
+msgstr "內圈（Inner Circle）"
+
+msgid "Inquisitor"
+msgstr "審判官（Inquisitor）"
+
+msgid "Intelligence"
+msgstr "智慧（Intelligence）"
+
+msgid "Intelligence +"
+msgstr "智慧+（Intelligence +）"
+
+msgid "Interchange"
+msgstr "互換（Interchange）"
+
+msgid "Interlock"
+msgstr "互鎖（Interlock）"
+
+msgid "Interment"
+msgstr "埋葬（Interment）"
+
+msgid "Interregnum"
+msgstr "空位期（Interregnum）"
+
+msgid "Intrigue"
+msgstr "陰謀（Intrigue）"
+
+msgid "Iris"
+msgstr "鳶尾花（Iris）"
+
+msgid "Irmgard"
+msgstr "伊爾姆加德（Irmgard）"
+
+msgid "Isabel"
+msgstr "伊莎貝爾（Isabel）"
+
+msgid "Ishido"
+msgstr "伊希多（Ishido）"
+
+msgid "Ishido Relaxed"
+msgstr "伊希多・輕鬆版（Ishido Relaxed）"
+
+msgid "Ishido Scored"
+msgstr "伊希多・計分版（Ishido Scored）"
+
+msgid "Isle of Capri"
+msgstr "卡布里島（Isle of Capri）"
+
+msgid "JPs"
+msgstr "J與P（JPs）"
+
+msgid "Jacks in the Box"
+msgstr "盒中J（Jacks in the Box）"
+
+msgid "Jamestown"
+msgstr "詹姆斯敦（Jamestown）"
+
+msgid "Jane"
+msgstr "珍（Jane）"
+
+msgid "Japan"
+msgstr "日本（Japan）"
+
+msgid "Japanese Garden"
+msgstr "日本庭園（Japanese Garden）"
+
+msgid "Japanese Garden II"
+msgstr "日本庭園II（Japanese Garden II）"
+
+msgid "Japanese Garden III"
+msgstr "日本庭園III（Japanese Garden III）"
+
+msgid "Joke Klon"
+msgstr "玩笑克朗代克（Joke Klon）"
+
+msgid "Joke Klon (Draw 3)"
+msgstr "玩笑克朗代克・抽3張（Joke Klon (Draw 3)）"
+
+msgid "Joker"
+msgstr "鬼牌（Joker）"
+
+msgid "Joker Bombs"
+msgstr "鬼牌炸彈（Joker Bombs）"
+
+msgid "Josephine"
+msgstr "約瑟芬（Josephine）"
+
+msgid "Journey to Cuddapah"
+msgstr "前往卡達帕之旅（Journey to Cuddapah）"
+
+msgid "Jumbo"
+msgstr "珍寶（Jumbo）"
+
+msgid "Junction"
+msgstr "交會點（Junction）"
+
+msgid "Jungle"
+msgstr "叢林（Jungle）"
+
+msgid "Just For Fun"
+msgstr "純粹好玩（Just For Fun）"
+
+msgid "Juvenile"
+msgstr "青少年（Juvenile）"
+
+msgid "K 2"
+msgstr "K2峰（K 2）"
+
+msgid "K for Kyodai"
+msgstr "K是兄弟（K for Kyodai）"
+
+msgid "K for Kyodai Traditional"
+msgstr "K是兄弟・傳統版（K for Kyodai Traditional）"
+
+msgid "K.C."
+msgstr "K・C（K.C.）"
+
+msgid "KM"
+msgstr "K與M（KM）"
+
+msgid "Kali's Game"
+msgstr "卡莉的遊戲（Kali's Game）"
+
+msgid "Kali's Game Doubled"
+msgstr "卡莉的遊戲・雙倍版（Kali's Game Doubled）"
+
+msgid "Kali's Game Relaxed"
+msgstr "卡莉的遊戲・輕鬆版（Kali's Game Relaxed）"
+
+msgid "Kansas"
+msgstr "堪薩斯（Kansas）"
+
+msgid "Katrina's Game"
+msgstr "卡特里娜的遊戲（Katrina's Game）"
+
+msgid "Katrina's Game Doubled"
+msgstr "卡特里娜的遊戲・雙倍版（Katrina's Game Doubled）"
+
+msgid "Katrina's Game Relaxed"
+msgstr "卡特里娜的遊戲・輕鬆版（Katrina's Game Relaxed）"
+
+msgid "Kentish"
+msgstr "肯特的（Kentish）"
+
+msgid "Kettle Hill"
+msgstr "水壺山（Kettle Hill）"
+
+msgid "Khadga"
+msgstr "卡德加（Khadga）"
+
+msgid "Khedive"
+msgstr "赫迪夫（Khedive）"
+
+msgid "Kiev"
+msgstr "基輔（Kiev）"
+
+msgid "Kilowatt"
+msgstr "千瓦（Kilowatt）"
+
+msgid "King Albert"
+msgstr "阿爾伯特國王（King Albert）"
+
+msgid "King Only Baker's Game"
+msgstr "僅K的麵包師遊戲（King Only Baker's Game）"
+
+msgid "King Only Hex A Klon"
+msgstr "僅K的六角牌克朗代克（King Only Hex A Klon）"
+
+msgid "King Tut"
+msgstr "圖坦卡門王（King Tut）"
+
+msgid "King's Audience"
+msgstr "國王的覲見（King's Audience）"
+
+msgid "King's Captives"
+msgstr "國王的俘虜（King's Captives）"
+
+msgid "King's Plume"
+msgstr "國王的羽飾（King's Plume）"
+
+msgid "King's Secrets"
+msgstr "國王的祕密（King's Secrets）"
+
+msgid "King's Way"
+msgstr "國王之路（King's Way）"
+
+msgid "KingCell"
+msgstr "國王格（KingCell）"
+
+msgid "Kingdom"
+msgstr "王國（Kingdom）"
+
+msgid "Kings"
+msgstr "國王們（Kings）"
+
+msgid "Kings in the Corners"
+msgstr "角落的國王（Kings in the Corners）"
+
+msgid "Kingsdown Eights"
+msgstr "金斯當八（Kingsdown Eights）"
+
+msgid "Kingsley"
+msgstr "金斯利（Kingsley）"
+
+msgid "Klondike"
+msgstr "克朗代克接龍（Klondike）"
+
+msgid "Klondike (Always Solvable)"
+msgstr "克朗代克接龍・必定可解（Klondike (Always Solvable)）"
+
+msgid "Klondike (Draw 3)"
+msgstr "克朗代克接龍・抽3張（Klondike (Draw 3)）"
+
+msgid "Klondike Mini"
+msgstr "迷你克朗代克接龍（Klondike Mini）"
+
+msgid "Klondike Nouveau"
+msgstr "新式克朗代克接龍（Klondike Nouveau）"
+
+msgid "Klondike Plus 16"
+msgstr "克朗代克接龍+16（Klondike Plus 16）"
+
+msgid "Klondike Territory"
+msgstr "克朗代克領地（Klondike Territory）"
+
+msgid "Knockout"
+msgstr "擊倒（Knockout）"
+
+msgid "Knockout +"
+msgstr "擊倒+（Knockout +）"
+
+msgid "Knotty Nines"
+msgstr "打結的九（Knotty Nines）"
+
+msgid "Krebs"
+msgstr "克雷布斯（Krebs）"
+
+msgid "Kujaku"
+msgstr "孔雀（Kujaku）"
+
+msgid "Kumo"
+msgstr "蜘蛛（Kumo）"
+
+msgid "Kurma"
+msgstr "俱利摩（Kurma）"
+
+msgid "Kyiv"
+msgstr "基輔（Kyiv）"
+
+msgid "Kyodai 14"
+msgstr "兄弟14（Kyodai 14）"
+
+msgid "Kyodai 17"
+msgstr "兄弟17（Kyodai 17）"
+
+msgid "Kyodai 18"
+msgstr "兄弟18（Kyodai 18）"
+
+msgid "Kyodai 20"
+msgstr "兄弟20（Kyodai 20）"
+
+msgid "Kyodai 23"
+msgstr "兄弟23（Kyodai 23）"
+
+msgid "Kyodai 24"
+msgstr "兄弟24（Kyodai 24）"
+
+msgid "Kyodai 25"
+msgstr "兄弟25（Kyodai 25）"
+
+msgid "Kyodai 26"
+msgstr "兄弟26（Kyodai 26）"
+
+msgid "Kyodai 27"
+msgstr "兄弟27（Kyodai 27）"
+
+msgid "Kyodai 28"
+msgstr "兄弟28（Kyodai 28）"
+
+msgid "Kyodai 41"
+msgstr "兄弟41（Kyodai 41）"
+
+msgid "Kyodai 42"
+msgstr "兄弟42（Kyodai 42）"
+
+msgid "La Belle Lucie"
+msgstr "美麗的露西（La Belle Lucie）"
+
+msgid "La Belle Lucie With a Draw"
+msgstr "美麗露西・可抽牌（La Belle Lucie With a Draw）"
+
+msgid "La Chatelaine"
+msgstr "城堡女主人（La Chatelaine）"
+
+msgid "La Demi-Lune"
+msgstr "半月（La Demi-Lune）"
+
+msgid "La Francaise"
+msgstr "法國女子（La Francaise）"
+
+msgid "La Nivernaise"
+msgstr "尼韋爾女子（La Nivernaise）"
+
+msgid "La Parisienne"
+msgstr "巴黎女子（La Parisienne）"
+
+msgid "Labyrinth"
+msgstr "迷宮（Labyrinth）"
+
+msgid "Ladies Battle"
+msgstr "女士之戰（Ladies Battle）"
+
+msgid "Lady Betty"
+msgstr "貝蒂女士（Lady Betty）"
+
+msgid "Lady Jane"
+msgstr "珍女士（Lady Jane）"
+
+msgid "Lady Palk"
+msgstr "帕克女士（Lady Palk）"
+
+msgid "Lady of the Manor"
+msgstr "莊園女主人（Lady of the Manor）"
+
+msgid "Ladybug"
+msgstr "瓢蟲（Ladybug）"
+
+msgid "Lafayette"
+msgstr "拉法葉（Lafayette）"
+
+msgid "Laggard Lady"
+msgstr "遲緩的女士（Laggard Lady）"
+
+msgid "Lanes"
+msgstr "巷道（Lanes）"
+
+msgid "Lara's Game"
+msgstr "拉拉的遊戲（Lara's Game）"
+
+msgid "Lara's Game Doubled"
+msgstr "拉拉的遊戲・雙倍版（Lara's Game Doubled）"
+
+msgid "Lara's Game Relaxed"
+msgstr "拉拉的遊戲・輕鬆版（Lara's Game Relaxed）"
+
+msgid "Las Vegas"
+msgstr "拉斯維加斯（Las Vegas）"
+
+msgid "Lasker"
+msgstr "拉斯克（Lasker）"
+
+msgid "Last Chance"
+msgstr "最後機會（Last Chance）"
+
+msgid "Lattice"
+msgstr "格子（Lattice）"
+
+msgid "Laying Siege"
+msgstr "圍城（Laying Siege）"
+
+msgid "Le Cadran"
+msgstr "日晷（Le Cadran）"
+
+msgid "Le Grande Teton"
+msgstr "大提頓峰（Le Grande Teton）"
+
+msgid "Le Parterre"
+msgstr "花壇（Le Parterre）"
+
+msgid "Legion"
+msgstr "軍團（Legion）"
+
+msgid "Leoni's Own"
+msgstr "雷歐尼專屬（Leoni's Own）"
+
+msgid "Leprechaun"
+msgstr "愛爾蘭小妖精（Leprechaun）"
+
+msgid "Les Deux"
+msgstr "兩者（Les Deux）"
+
+msgid "Les Huits"
+msgstr "八們（Les Huits）"
+
+msgid "Les Quatre Coins"
+msgstr "四個角落（Les Quatre Coins）"
+
+msgid "Lesser Queue"
+msgstr "較小的隊列（Lesser Queue）"
+
+msgid "Letter S"
+msgstr "字母S（Letter S）"
+
+msgid "Lexington Harp"
+msgstr "列星頓豎琴（Lexington Harp）"
+
+msgid "Lights Out 10x10"
+msgstr "關燈遊戲10×10（Lights Out 10x10）"
+
+msgid "Lights Out 3x3"
+msgstr "關燈遊戲3×3（Lights Out 3x3）"
+
+msgid "Lights Out 4x4"
+msgstr "關燈遊戲4×4（Lights Out 4x4）"
+
+msgid "Lights Out 5x5"
+msgstr "關燈遊戲5×5（Lights Out 5x5）"
+
+msgid "Lights Out 6x6"
+msgstr "關燈遊戲6×6（Lights Out 6x6）"
+
+msgid "Lights Out 7x7"
+msgstr "關燈遊戲7×7（Lights Out 7x7）"
+
+msgid "Lights Out 8x8"
+msgstr "關燈遊戲8×8（Lights Out 8x8）"
+
+msgid "Lights Out 9x9"
+msgstr "關燈遊戲9×9（Lights Out 9x9）"
+
+msgid "Lightweight"
+msgstr "輕量級（Lightweight）"
+
+msgid "Lily"
+msgstr "百合（Lily）"
+
+msgid "Limited"
+msgstr "有限（Limited）"
+
+msgid "Limpopo"
+msgstr "林波波（Limpopo）"
+
+msgid "Line Up"
+msgstr "排成一列（Line Up）"
+
+msgid "Lion 1"
+msgstr "獅子1（Lion 1）"
+
+msgid "Lion 2"
+msgstr "獅子2（Lion 2）"
+
+msgid "Little Billie"
+msgstr "小比利（Little Billie）"
+
+msgid "Little Easy"
+msgstr "小輕鬆（Little Easy）"
+
+msgid "Little Forty"
+msgstr "小四十（Little Forty）"
+
+msgid "Little Gate"
+msgstr "小門（Little Gate）"
+
+msgid "Little Ishido"
+msgstr "小伊希多（Little Ishido）"
+
+msgid "Little Ishido Relaxed"
+msgstr "小伊希多・輕鬆版（Little Ishido Relaxed）"
+
+msgid "Little Napoleon"
+msgstr "小拿破崙（Little Napoleon）"
+
+msgid "Lizard"
+msgstr "蜥蜴（Lizard）"
+
+msgid "Lobachevsky"
+msgstr "羅巴切夫斯基（Lobachevsky）"
+
+msgid "Locked Cards"
+msgstr "鎖定的牌（Locked Cards）"
+
+msgid "Long Braid"
+msgstr "長辮（Long Braid）"
+
+msgid "Long Journey to Cuddapah"
+msgstr "前往卡達帕的長途之旅（Long Journey to Cuddapah）"
+
+msgid "Long Tail"
+msgstr "長尾（Long Tail）"
+
+msgid "Long Trip"
+msgstr "長途旅行（Long Trip）"
+
+msgid "Loose Ends"
+msgstr "鬆散末端（Loose Ends）"
+
+msgid "Lords and Ladies"
+msgstr "紳士與淑女（Lords and Ladies）"
+
+msgid "Lost"
+msgstr "迷失（Lost）"
+
+msgid "Louis"
+msgstr "路易（Louis）"
+
+msgid "Love a Duck"
+msgstr "愛鴨子（Love a Duck）"
+
+msgid "Lovely Lucy"
+msgstr "可愛的露西（Lovely Lucy）"
+
+msgid "Lucas"
+msgstr "盧卡斯（Lucas）"
+
+msgid "Lucky Piles"
+msgstr "幸運牌堆（Lucky Piles）"
+
+msgid "Lucky Thirteen"
+msgstr "幸運十三（Lucky Thirteen）"
+
+msgid "Madame"
+msgstr "夫人（Madame）"
+
+msgid "Mage's Game"
+msgstr "法師的遊戲（Mage's Game）"
+
+msgid "Magic Montana"
+msgstr "魔法蒙大拿（Magic Montana）"
+
+msgid "Mahjongg Altar"
+msgstr "麻將・祭壇（Mahjongg Altar）"
+
+msgid "Mahjongg Another Round"
+msgstr "麻將・再來一輪（Mahjongg Another Round）"
+
+msgid "Mahjongg Aqab's"
+msgstr "麻將・阿卡布（Mahjongg Aqab's）"
+
+msgid "Mahjongg Arena 1"
+msgstr "麻將・競技場1（Mahjongg Arena 1）"
+
+msgid "Mahjongg Arena 2"
+msgstr "麻將・競技場2（Mahjongg Arena 2）"
+
+msgid "Mahjongg Arrow"
+msgstr "麻將・箭頭（Mahjongg Arrow）"
+
+msgid "Mahjongg Art Moderne"
+msgstr "麻將・現代藝術（Mahjongg Art Moderne）"
+
+msgid "Mahjongg Axis"
+msgstr "麻將・軸線（Mahjongg Axis）"
+
+msgid "Mahjongg Balance"
+msgstr "麻將・平衡（Mahjongg Balance）"
+
+msgid "Mahjongg Bat"
+msgstr "麻將・蝙蝠（Mahjongg Bat）"
+
+msgid "Mahjongg Beetle"
+msgstr "麻將・甲蟲（Mahjongg Beetle）"
+
+msgid "Mahjongg Big Hole"
+msgstr "麻將・大洞（Mahjongg Big Hole）"
+
+msgid "Mahjongg Big Mountain"
+msgstr "麻將・大山（Mahjongg Big Mountain）"
+
+msgid "Mahjongg Big X"
+msgstr "麻將・大X（Mahjongg Big X）"
+
+msgid "Mahjongg Bizarre"
+msgstr "麻將・奇異（Mahjongg Bizarre）"
+
+msgid "Mahjongg Boar"
+msgstr "麻將・野豬（Mahjongg Boar）"
+
+msgid "Mahjongg Boat"
+msgstr "麻將・船（Mahjongg Boat）"
+
+msgid "Mahjongg Bridge 1"
+msgstr "麻將・橋1（Mahjongg Bridge 1）"
+
+msgid "Mahjongg Bridge 2"
+msgstr "麻將・橋2（Mahjongg Bridge 2）"
+
+msgid "Mahjongg Bug"
+msgstr "麻將・蟲子（Mahjongg Bug）"
+
+msgid "Mahjongg Butterfly 1"
+msgstr "麻將・蝴蝶1（Mahjongg Butterfly 1）"
+
+msgid "Mahjongg Butterfly 2"
+msgstr "麻將・蝴蝶2（Mahjongg Butterfly 2）"
+
+msgid "Mahjongg Candy"
+msgstr "麻將・糖果（Mahjongg Candy）"
+
+msgid "Mahjongg Castle"
+msgstr "麻將・城堡（Mahjongg Castle）"
+
+msgid "Mahjongg Cat and Mouse"
+msgstr "麻將・貓與老鼠（Mahjongg Cat and Mouse）"
+
+msgid "Mahjongg Ceremonial"
+msgstr "麻將・儀式（Mahjongg Ceremonial）"
+
+msgid "Mahjongg Checkered"
+msgstr "麻將・格紋（Mahjongg Checkered）"
+
+msgid "Mahjongg ChessMania"
+msgstr "麻將・西洋棋狂熱（Mahjongg ChessMania）"
+
+msgid "Mahjongg Chip"
+msgstr "麻將・籌碼（Mahjongg Chip）"
+
+msgid "Mahjongg Cobweb"
+msgstr "麻將・蜘蛛網（Mahjongg Cobweb）"
+
+msgid "Mahjongg Columns"
+msgstr "麻將・柱列（Mahjongg Columns）"
+
+msgid "Mahjongg Cross"
+msgstr "麻將・十字（Mahjongg Cross）"
+
+msgid "Mahjongg Crown"
+msgstr "麻將・王冠（Mahjongg Crown）"
+
+msgid "Mahjongg Cupido's Heart"
+msgstr "麻將・丘比特之心（Mahjongg Cupido's Heart）"
+
+msgid "Mahjongg Cupola"
+msgstr "麻將・圓頂（Mahjongg Cupola）"
+
+msgid "Mahjongg Deep Well"
+msgstr "麻將・深井（Mahjongg Deep Well）"
+
+msgid "Mahjongg Diamond"
+msgstr "麻將・菱形（Mahjongg Diamond）"
+
+msgid "Mahjongg Dog"
+msgstr "麻將・狗（Mahjongg Dog）"
+
+msgid "Mahjongg Dragon 1"
+msgstr "麻將・龍1（Mahjongg Dragon 1）"
+
+msgid "Mahjongg Dragon 2"
+msgstr "麻將・龍2（Mahjongg Dragon 2）"
+
+msgid "Mahjongg Dude"
+msgstr "麻將・老兄（Mahjongg Dude）"
+
+msgid "Mahjongg Eagle"
+msgstr "麻將・老鷹（Mahjongg Eagle）"
+
+msgid "Mahjongg Empty Pyramids"
+msgstr "麻將・空金字塔（Mahjongg Empty Pyramids）"
+
+msgid "Mahjongg Enterprise"
+msgstr "麻將・企業（Mahjongg Enterprise）"
+
+msgid "Mahjongg Eye"
+msgstr "麻將・眼睛（Mahjongg Eye）"
+
+msgid "Mahjongg F-15 Eagle"
+msgstr "麻將・F-15老鷹（Mahjongg F-15 Eagle）"
+
+msgid "Mahjongg Farandole"
+msgstr "麻將・法蘭朵拉舞（Mahjongg Farandole）"
+
+msgid "Mahjongg Fish"
+msgstr "麻將・魚（Mahjongg Fish）"
+
+msgid "Mahjongg Fish Face"
+msgstr "麻將・魚臉（Mahjongg Fish Face）"
+
+msgid "Mahjongg Five Pyramids 1"
+msgstr "麻將・五座金字塔1（Mahjongg Five Pyramids 1）"
+
+msgid "Mahjongg Five Pyramids 2"
+msgstr "麻將・五座金字塔2（Mahjongg Five Pyramids 2）"
+
+msgid "Mahjongg Floating City"
+msgstr "麻將・浮城（Mahjongg Floating City）"
+
+msgid "Mahjongg Flowers 1"
+msgstr "麻將・花1（Mahjongg Flowers 1）"
+
+msgid "Mahjongg Flowers 2"
+msgstr "麻將・花2（Mahjongg Flowers 2）"
+
+msgid "Mahjongg Fortress Towers"
+msgstr "麻將・要塞塔（Mahjongg Fortress Towers）"
+
+msgid "Mahjongg Full Vision 1"
+msgstr "麻將・全視野1（Mahjongg Full Vision 1）"
+
+msgid "Mahjongg Full Vision 2"
+msgstr "麻將・全視野2（Mahjongg Full Vision 2）"
+
+msgid "Mahjongg Full Vision 3"
+msgstr "麻將・全視野3（Mahjongg Full Vision 3）"
+
+msgid "Mahjongg Future"
+msgstr "麻將・未來（Mahjongg Future）"
+
+msgid "Mahjongg Garden"
+msgstr "麻將・花園（Mahjongg Garden）"
+
+msgid "Mahjongg Gayle's"
+msgstr "麻將・蓋兒（Mahjongg Gayle's）"
+
+msgid "Mahjongg Glade"
+msgstr "麻將・林間空地（Mahjongg Glade）"
+
+msgid "Mahjongg H for Haga"
+msgstr "麻將・代表羽賀的H（Mahjongg H for Haga）"
+
+msgid "Mahjongg H for Haga Traditional"
+msgstr "麻將・代表羽賀的H・傳統（Mahjongg H for Haga Traditional）"
+
+msgid "Mahjongg Hare"
+msgstr "麻將・野兔（Mahjongg Hare）"
+
+msgid "Mahjongg Helios"
+msgstr "麻將・赫利俄斯（Mahjongg Helios）"
+
+msgid "Mahjongg Hidden Words"
+msgstr "麻將・隱藏詞彙（Mahjongg Hidden Words）"
+
+msgid "Mahjongg High and Low"
+msgstr "麻將・高低（Mahjongg High and Low）"
+
+msgid "Mahjongg Horse"
+msgstr "麻將・馬（Mahjongg Horse）"
+
+msgid "Mahjongg Hot Coffee"
+msgstr "麻將・熱咖啡（Mahjongg Hot Coffee）"
+
+msgid "Mahjongg Hourglass"
+msgstr "麻將・沙漏（Mahjongg Hourglass）"
+
+msgid "Mahjongg Hovercraft"
+msgstr "麻將・氣墊船（Mahjongg Hovercraft）"
+
+msgid "Mahjongg Hurdles"
+msgstr "麻將・跨欄（Mahjongg Hurdles）"
+
+msgid "Mahjongg I Love U"
+msgstr "麻將・我愛你（Mahjongg I Love U）"
+
+msgid "Mahjongg Inazuma"
+msgstr "麻將・稻妻（Mahjongg Inazuma）"
+
+msgid "Mahjongg Inca"
+msgstr "麻將・印加（Mahjongg Inca）"
+
+msgid "Mahjongg Inner Circle"
+msgstr "麻將・內圈（Mahjongg Inner Circle）"
+
+msgid "Mahjongg JPs"
+msgstr "麻將・傑皮（Mahjongg JPs）"
+
+msgid "Mahjongg Japan"
+msgstr "麻將・日本（Mahjongg Japan）"
+
+msgid "Mahjongg Joker"
+msgstr "麻將・鬼牌（Mahjongg Joker）"
+
+msgid "Mahjongg K for Kyodai"
+msgstr "麻將・代表兄弟的K（Mahjongg K for Kyodai）"
+
+msgid "Mahjongg K for Kyodai Traditional"
+msgstr "麻將・代表兄弟的K・傳統（Mahjongg K for Kyodai Traditional）"
+
+msgid "Mahjongg KM"
+msgstr "麻將・凱艾姆（Mahjongg KM）"
+
+msgid "Mahjongg Krebs"
+msgstr "麻將・克雷布斯（Mahjongg Krebs）"
+
+msgid "Mahjongg Kujaku"
+msgstr "麻將・孔雀（Mahjongg Kujaku）"
+
+msgid "Mahjongg Kumo"
+msgstr "麻將・雲（Mahjongg Kumo）"
+
+msgid "Mahjongg Kyodai 14"
+msgstr "麻將・兄弟14（Mahjongg Kyodai 14）"
+
+msgid "Mahjongg Kyodai 17"
+msgstr "麻將・兄弟17（Mahjongg Kyodai 17）"
+
+msgid "Mahjongg Kyodai 18"
+msgstr "麻將・兄弟18（Mahjongg Kyodai 18）"
+
+msgid "Mahjongg Kyodai 20"
+msgstr "麻將・兄弟20（Mahjongg Kyodai 20）"
+
+msgid "Mahjongg Kyodai 23"
+msgstr "麻將・兄弟23（Mahjongg Kyodai 23）"
+
+msgid "Mahjongg Kyodai 24"
+msgstr "麻將・兄弟24（Mahjongg Kyodai 24）"
+
+msgid "Mahjongg Kyodai 25"
+msgstr "麻將・兄弟25（Mahjongg Kyodai 25）"
+
+msgid "Mahjongg Kyodai 26"
+msgstr "麻將・兄弟26（Mahjongg Kyodai 26）"
+
+msgid "Mahjongg Kyodai 27"
+msgstr "麻將・兄弟27（Mahjongg Kyodai 27）"
+
+msgid "Mahjongg Kyodai 28"
+msgstr "麻將・兄弟28（Mahjongg Kyodai 28）"
+
+msgid "Mahjongg Kyodai 41"
+msgstr "麻將・兄弟41（Mahjongg Kyodai 41）"
+
+msgid "Mahjongg Kyodai 42"
+msgstr "麻將・兄弟42（Mahjongg Kyodai 42）"
+
+msgid "Mahjongg Labyrinth"
+msgstr "麻將・迷宮（Mahjongg Labyrinth）"
+
+msgid "Mahjongg Lattice"
+msgstr "麻將・格子（Mahjongg Lattice）"
+
+msgid "Mahjongg Lion 1"
+msgstr "麻將・獅子1（Mahjongg Lion 1）"
+
+msgid "Mahjongg Lion 2"
+msgstr "麻將・獅子2（Mahjongg Lion 2）"
+
+msgid "Mahjongg Lizard"
+msgstr "麻將・蜥蜴（Mahjongg Lizard）"
+
+msgid "Mahjongg Loose Ends"
+msgstr "麻將・散尾（Mahjongg Loose Ends）"
+
+msgid "Mahjongg Lost"
+msgstr "麻將・迷失（Mahjongg Lost）"
+
+msgid "Mahjongg Maya"
+msgstr "麻將・馬雅（Mahjongg Maya）"
+
+msgid "Mahjongg Mesh"
+msgstr "麻將・網格（Mahjongg Mesh）"
+
+msgid "Mahjongg Mini Traditional"
+msgstr "麻將・迷你傳統（Mahjongg Mini Traditional）"
+
+msgid "Mahjongg Mini-Layout"
+msgstr "麻將・迷你布局（Mahjongg Mini-Layout）"
+
+msgid "Mahjongg Mission Impossible"
+msgstr "麻將・不可能的任務（Mahjongg Mission Impossible）"
+
+msgid "Mahjongg Monkey"
+msgstr "麻將・猴子（Mahjongg Monkey）"
+
+msgid "Mahjongg Moth"
+msgstr "麻將・蛾（Mahjongg Moth）"
+
+msgid "Mahjongg Multi X"
+msgstr "麻將・多重X（Mahjongg Multi X）"
+
+msgid "Mahjongg N for Namida"
+msgstr "麻將・代表淚的N（Mahjongg N for Namida）"
+
+msgid "Mahjongg N for Namida Traditional"
+msgstr "麻將・代表淚的N・傳統（Mahjongg N for Namida Traditional）"
+
+msgid "Mahjongg Naoki Haga Traditional"
+msgstr "麻將・羽賀直樹・傳統（Mahjongg Naoki Haga Traditional）"
+
+msgid "Mahjongg Okie's Nitemare"
+msgstr "麻將・奧奇的惡夢（Mahjongg Okie's Nitemare）"
+
+msgid "Mahjongg Orbital"
+msgstr "麻將・軌道（Mahjongg Orbital）"
+
+msgid "Mahjongg Order"
+msgstr "麻將・秩序（Mahjongg Order）"
+
+msgid "Mahjongg Owl"
+msgstr "麻將・貓頭鷹（Mahjongg Owl）"
+
+msgid "Mahjongg Ox"
+msgstr "麻將・牛（Mahjongg Ox）"
+
+msgid "Mahjongg Pantheon"
+msgstr "麻將・萬神殿（Mahjongg Pantheon）"
+
+msgid "Mahjongg Papillon"
+msgstr "麻將・蝴蝶（Mahjongg Papillon）"
+
+msgid "Mahjongg Pattern"
+msgstr "麻將・圖樣（Mahjongg Pattern）"
+
+msgid "Mahjongg Phoenix"
+msgstr "麻將・鳳凰（Mahjongg Phoenix）"
+
+msgid "Mahjongg Portal"
+msgstr "麻將・傳送門（Mahjongg Portal）"
+
+msgid "Mahjongg Pyramid 1"
+msgstr "麻將・金字塔1（Mahjongg Pyramid 1）"
+
+msgid "Mahjongg Pyramid 2"
+msgstr "麻將・金字塔2（Mahjongg Pyramid 2）"
+
+msgid "Mahjongg Pyramids"
+msgstr "麻將・金字塔群（Mahjongg Pyramids）"
+
+msgid "Mahjongg Quad"
+msgstr "麻將・四方（Mahjongg Quad）"
+
+msgid "Mahjongg Ram"
+msgstr "麻將・公羊（Mahjongg Ram）"
+
+msgid "Mahjongg Rat"
+msgstr "麻將・老鼠（Mahjongg Rat）"
+
+msgid "Mahjongg Rectangle"
+msgstr "麻將・長方形（Mahjongg Rectangle）"
+
+msgid "Mahjongg Reindeer"
+msgstr "麻將・馴鹿（Mahjongg Reindeer）"
+
+msgid "Mahjongg Rings"
+msgstr "麻將・圓環（Mahjongg Rings）"
+
+msgid "Mahjongg River Bridge"
+msgstr "麻將・河橋（Mahjongg River Bridge）"
+
+msgid "Mahjongg Rocket"
+msgstr "麻將・火箭（Mahjongg Rocket）"
+
+msgid "Mahjongg Roman Arena"
+msgstr "麻將・羅馬競技場（Mahjongg Roman Arena）"
+
+msgid "Mahjongg Rooster"
+msgstr "麻將・公雞（Mahjongg Rooster）"
+
+msgid "Mahjongg Rugby"
+msgstr "麻將・橄欖球（Mahjongg Rugby）"
+
+msgid "Mahjongg Scorpion"
+msgstr "麻將・蠍子（Mahjongg Scorpion）"
+
+msgid "Mahjongg Screw Up"
+msgstr "麻將・搞砸（Mahjongg Screw Up）"
+
+msgid "Mahjongg Seven"
+msgstr "麻將・七（Mahjongg Seven）"
+
+msgid "Mahjongg Seven Pyramids"
+msgstr "麻將・七座金字塔（Mahjongg Seven Pyramids）"
+
+msgid "Mahjongg Shapeshifter"
+msgstr "麻將・變形者（Mahjongg Shapeshifter）"
+
+msgid "Mahjongg Shield"
+msgstr "麻將・盾牌（Mahjongg Shield）"
+
+msgid "Mahjongg Siam"
+msgstr "麻將・暹羅（Mahjongg Siam）"
+
+msgid "Mahjongg Snake"
+msgstr "麻將・蛇（Mahjongg Snake）"
+
+msgid "Mahjongg Space Bridge"
+msgstr "麻將・太空橋（Mahjongg Space Bridge）"
+
+msgid "Mahjongg Space Shuttle"
+msgstr "麻將・太空梭（Mahjongg Space Shuttle）"
+
+msgid "Mahjongg Spider"
+msgstr "麻將・蜘蛛（Mahjongg Spider）"
+
+msgid "Mahjongg Square"
+msgstr "麻將・正方形（Mahjongg Square）"
+
+msgid "Mahjongg Squares"
+msgstr "麻將・方格群（Mahjongg Squares）"
+
+msgid "Mahjongg Squaring"
+msgstr "麻將・方形化（Mahjongg Squaring）"
+
+msgid "Mahjongg Stage 1"
+msgstr "麻將・階段1（Mahjongg Stage 1）"
+
+msgid "Mahjongg Stage 2"
+msgstr "麻將・階段2（Mahjongg Stage 2）"
+
+msgid "Mahjongg Stairs 1"
+msgstr "麻將・樓梯1（Mahjongg Stairs 1）"
+
+msgid "Mahjongg Stairs 2"
+msgstr "麻將・樓梯2（Mahjongg Stairs 2）"
+
+msgid "Mahjongg Stairs 3"
+msgstr "麻將・樓梯3（Mahjongg Stairs 3）"
+
+msgid "Mahjongg Star Ship"
+msgstr "麻將・星艦（Mahjongg Star Ship）"
+
+msgid "Mahjongg Stargate"
+msgstr "麻將・星門（Mahjongg Stargate）"
+
+msgid "Mahjongg Steps Pyramid"
+msgstr "麻將・階梯金字塔（Mahjongg Steps Pyramid）"
+
+msgid "Mahjongg Stonehenge"
+msgstr "麻將・巨石陣（Mahjongg Stonehenge）"
+
+msgid "Mahjongg Sukis"
+msgstr "麻將・蘇基斯（Mahjongg Sukis）"
+
+msgid "Mahjongg Sun and Moon"
+msgstr "麻將・日月（Mahjongg Sun and Moon）"
+
+msgid "Mahjongg Taipei"
+msgstr "麻將・臺北（Mahjongg Taipei）"
+
+msgid "Mahjongg Temple 1"
+msgstr "麻將・神殿1（Mahjongg Temple 1）"
+
+msgid "Mahjongg Temple 2"
+msgstr "麻將・神殿2（Mahjongg Temple 2）"
+
+msgid "Mahjongg Temple 3"
+msgstr "麻將・神殿3（Mahjongg Temple 3）"
+
+msgid "Mahjongg Temple 4"
+msgstr "麻將・神殿4（Mahjongg Temple 4）"
+
+msgid "Mahjongg Teotihucan"
+msgstr "麻將・特奧蒂瓦坎（Mahjongg Teotihucan）"
+
+msgid "Mahjongg The Door"
+msgstr "麻將・大門（Mahjongg The Door）"
+
+msgid "Mahjongg The Great Wall"
+msgstr "麻將・萬里長城（Mahjongg The Great Wall）"
+
+msgid "Mahjongg Theater"
+msgstr "麻將・劇場（Mahjongg Theater）"
+
+msgid "Mahjongg Tiger"
+msgstr "麻將・老虎（Mahjongg Tiger）"
+
+msgid "Mahjongg Tile Fighter"
+msgstr "麻將・牌磚鬥士（Mahjongg Tile Fighter）"
+
+msgid "Mahjongg Tilepiles"
+msgstr "麻將・牌磚堆（Mahjongg Tilepiles）"
+
+msgid "Mahjongg Time Tunnel"
+msgstr "麻將・時光隧道（Mahjongg Time Tunnel）"
+
+msgid "Mahjongg Tomb"
+msgstr "麻將・陵墓（Mahjongg Tomb）"
+
+msgid "Mahjongg Tornado"
+msgstr "麻將・龍捲風（Mahjongg Tornado）"
+
+msgid "Mahjongg Totally Random-Made"
+msgstr "麻將・全隨機生成（Mahjongg Totally Random-Made）"
+
+msgid "Mahjongg Tower and Walls"
+msgstr "麻將・高塔與城牆（Mahjongg Tower and Walls）"
+
+msgid "Mahjongg Traditional"
+msgstr "麻將・傳統（Mahjongg Traditional）"
+
+msgid "Mahjongg Traditional Reviewed"
+msgstr "麻將・傳統・修訂版（Mahjongg Traditional Reviewed）"
+
+msgid "Mahjongg Tree of Life"
+msgstr "麻將・生命之樹（Mahjongg Tree of Life）"
+
+msgid "Mahjongg Trika"
+msgstr "麻將・特里卡（Mahjongg Trika）"
+
+msgid "Mahjongg Twin"
+msgstr "麻將・雙生（Mahjongg Twin）"
+
+msgid "Mahjongg Twin Temples"
+msgstr "麻將・雙神殿（Mahjongg Twin Temples）"
+
+msgid "Mahjongg Two Domes"
+msgstr "麻將・雙圓頂（Mahjongg Two Domes）"
+
+msgid "Mahjongg Vagues"
+msgstr "麻將・波浪（Mahjongg Vagues）"
+
+msgid "Mahjongg Vi"
+msgstr "麻將・薇（Mahjongg Vi）"
+
+msgid "Mahjongg Victory Arrow"
+msgstr "麻將・勝利之箭（Mahjongg Victory Arrow）"
+
+msgid "Mahjongg Wavelets"
+msgstr "麻將・小波紋（Mahjongg Wavelets）"
+
+msgid "Mahjongg Waves"
+msgstr "麻將・波浪（Mahjongg Waves）"
+
+msgid "Mahjongg Wedges"
+msgstr "麻將・楔形（Mahjongg Wedges）"
+
+msgid "Mahjongg Well 1"
+msgstr "麻將・井1（Mahjongg Well 1）"
+
+msgid "Mahjongg Well 2"
+msgstr "麻將・井2（Mahjongg Well 2）"
+
+msgid "Mahjongg What a Pyramid"
+msgstr "麻將・好一座金字塔（Mahjongg What a Pyramid）"
+
+msgid "Mahjongg Whatever"
+msgstr "麻將・隨便（Mahjongg Whatever）"
+
+msgid "Mahjongg Wicker"
+msgstr "麻將・藤編（Mahjongg Wicker）"
+
+msgid "Mahjongg Win"
+msgstr "麻將・勝利（Mahjongg Win）"
+
+msgid "Mahjongg X-Files"
+msgstr "麻將・X檔案（Mahjongg X-Files）"
+
+msgid "Mahjongg X-Shape"
+msgstr "麻將・X形（Mahjongg X-Shape）"
+
+msgid "Mahjongg Yummy"
+msgstr "麻將・美味（Mahjongg Yummy）"
+
+msgid "Mahjongg Zigzag"
+msgstr "麻將・之字形（Mahjongg Zigzag）"
+
+msgid "Maine Coon"
+msgstr "緬因貓（Maine Coon）"
+
+msgid "Makara"
+msgstr "摩羯羅（Makara）"
+
+msgid "Malmaison"
+msgstr "馬爾梅松（Malmaison）"
+
+msgid "Mamy Susan"
+msgstr "瑪米・蘇珊（Mamy Susan）"
+
+msgid "Mancunian"
+msgstr "曼徹斯特人（Mancunian）"
+
+msgid "Manx"
+msgstr "馬恩島（Manx）"
+
+msgid "Marechal Saxe"
+msgstr "薩克斯元帥（Marechal Saxe）"
+
+msgid "Maria"
+msgstr "瑪麗亞（Maria）"
+
+msgid "Maria Luisa"
+msgstr "瑪麗亞・路易莎（Maria Luisa）"
+
+msgid "Marie Rose"
+msgstr "瑪麗・蘿絲（Marie Rose）"
+
+msgid "Marshal"
+msgstr "元帥（Marshal）"
+
+msgid "Martha"
+msgstr "瑪莎（Martha）"
+
+msgid "Master"
+msgstr "大師（Master）"
+
+msgid "Match Three 4 Colors 6x6"
+msgstr "三消・4色6×6（Match Three 4 Colors 6x6）"
+
+msgid "Match Three 4 Colors 7x7"
+msgstr "三消・4色7×7（Match Three 4 Colors 7x7）"
+
+msgid "Match Three 4 Colors 8x8"
+msgstr "三消・4色8×8（Match Three 4 Colors 8x8）"
+
+msgid "Match Three 5 Colors 6x6"
+msgstr "三消・5色6×6（Match Three 5 Colors 6x6）"
+
+msgid "Match Three 5 Colors 7x7"
+msgstr "三消・5色7×7（Match Three 5 Colors 7x7）"
+
+msgid "Match Three 5 Colors 8x8"
+msgstr "三消・5色8×8（Match Three 5 Colors 8x8）"
+
+msgid "Match Three 6 Colors 6x6"
+msgstr "三消・6色6×6（Match Three 6 Colors 6x6）"
+
+msgid "Match Three 6 Colors 7x7"
+msgstr "三消・6色7×7（Match Three 6 Colors 7x7）"
+
+msgid "Match Three 6 Colors 8x8"
+msgstr "三消・6色8×8（Match Three 6 Colors 8x8）"
+
+msgid "Mathematics"
+msgstr "數學（Mathematics）"
+
+msgid "Matriarchy"
+msgstr "母權制（Matriarchy）"
+
+msgid "Matrimony"
+msgstr "婚姻（Matrimony）"
+
+msgid "Matrix 10x10"
+msgstr "矩陣10×10（Matrix 10x10）"
+
+msgid "Matrix 3x3"
+msgstr "矩陣3×3（Matrix 3x3）"
+
+msgid "Matrix 4x4"
+msgstr "矩陣4×4（Matrix 4x4）"
+
+msgid "Matrix 5x5"
+msgstr "矩陣5×5（Matrix 5x5）"
+
+msgid "Matrix 6x6"
+msgstr "矩陣6×6（Matrix 6x6）"
+
+msgid "Matrix 7x7"
+msgstr "矩陣7×7（Matrix 7x7）"
+
+msgid "Matrix 8x8"
+msgstr "矩陣8×8（Matrix 8x8）"
+
+msgid "Matrix 9x9"
+msgstr "矩陣9×9（Matrix 9x9）"
+
+msgid "MatsuKiri"
+msgstr "松切（MatsuKiri）"
+
+msgid "MatsuKiri Strict"
+msgstr "松切・嚴格版（MatsuKiri Strict）"
+
+msgid "Matsya"
+msgstr "馬蹉（Matsya）"
+
+msgid "Maverick"
+msgstr "獨行俠（Maverick）"
+
+msgid "Maya"
+msgstr "馬雅（Maya）"
+
+msgid "Maze"
+msgstr "迷宮（Maze）"
+
+msgid "McClellan"
+msgstr "麥克萊倫（McClellan）"
+
+msgid "Measure"
+msgstr "度量（Measure）"
+
+msgid "Memory 16"
+msgstr "記憶配對16（Memory 16）"
+
+msgid "Memory 24"
+msgstr "記憶配對24（Memory 24）"
+
+msgid "Memory 30"
+msgstr "記憶配對30（Memory 30）"
+
+msgid "Memory 40"
+msgstr "記憶配對40（Memory 40）"
+
+msgid "Memory 52"
+msgstr "記憶配對52（Memory 52）"
+
+msgid "Memory Sequence"
+msgstr "記憶配對・順序版（Memory Sequence）"
+
+msgid "Merlin's Coil"
+msgstr "梅林的線圈（Merlin's Coil）"
+
+msgid "Merlin's Meander"
+msgstr "梅林的漫步（Merlin's Meander）"
+
+msgid "Mesh"
+msgstr "網格（Mesh）"
+
+msgid "Methuselah"
+msgstr "瑪土撒拉（Methuselah）"
+
+msgid "Microbe"
+msgstr "微生物（Microbe）"
+
+msgid "Midnight Oil"
+msgstr "挑燈夜戰（Midnight Oil）"
+
+msgid "Midshipman"
+msgstr "海軍軍官候補生（Midshipman）"
+
+msgid "Millie"
+msgstr "米莉（Millie）"
+
+msgid "Milligan Cell"
+msgstr "米利根格（Milligan Cell）"
+
+msgid "Milligan Harp"
+msgstr "米利根豎琴（Milligan Harp）"
+
+msgid "Milligan Yukon"
+msgstr "米利根育空接龍（Milligan Yukon）"
+
+msgid "Miner"
+msgstr "礦工（Miner）"
+
+msgid "Minerva"
+msgstr "密涅瓦（Minerva）"
+
+msgid "Mini Traditional"
+msgstr "迷你傳統（Mini Traditional）"
+
+msgid "Mini-Layout"
+msgstr "迷你布局（Mini-Layout）"
+
+msgid "Miss Milligan"
+msgstr "米利根小姐（Miss Milligan）"
+
+msgid "Miss Muffet"
+msgstr "瑪菲特小姐（Miss Muffet）"
+
+msgid "Mission Impossible"
+msgstr "不可能的任務（Mission Impossible）"
+
+msgid "Mississippi"
+msgstr "密西西比（Mississippi）"
+
+msgid "Mixtures"
+msgstr "混合（Mixtures）"
+
+msgid "Mod-3"
+msgstr "模3（Mod-3）"
+
+msgid "Monaco"
+msgstr ""
+
+msgid "Monkey"
+msgstr "猴子（Monkey）"
+
+msgid "Montana"
+msgstr "蒙大拿（Montana）"
+
+msgid "Monte Carlo"
+msgstr "蒙地卡羅（Monte Carlo）"
+
+msgid "Monte Carlo (2 Decks)"
+msgstr "蒙地卡羅・2副牌（Monte Carlo (2 Decks)）"
+
+msgid "Moojub"
+msgstr "穆朱布（Moojub）"
+
+msgid "Moonlight"
+msgstr "月光（Moonlight）"
+
+msgid "Moosehide"
+msgstr "麋鹿皮（Moosehide）"
+
+msgid "Morehead"
+msgstr "莫爾黑德（Morehead）"
+
+msgid "Morphy"
+msgstr "莫菲（Morphy）"
+
+msgid "Moth"
+msgstr "蛾（Moth）"
+
+msgid "Mount Olympus"
+msgstr "奧林帕斯山（Mount Olympus）"
+
+msgid "Moving Left"
+msgstr "向左移動（Moving Left）"
+
+msgid "Mrs. Mop"
+msgstr "拖把太太（Mrs. Mop）"
+
+msgid "Mughal Circles"
+msgstr "蒙兀兒圓圈（Mughal Circles）"
+
+msgid "Multi X"
+msgstr "多重X（Multi X）"
+
+msgid "Mumbai"
+msgstr "孟買（Mumbai）"
+
+msgid "Munger"
+msgstr "蒙格（Munger）"
+
+msgid "Musical Patience"
+msgstr "音樂接龍（Musical Patience）"
+
+msgid "Mutual Acquaintance"
+msgstr "互相認識（Mutual Acquaintance）"
+
+msgid "Mystique"
+msgstr "神秘（Mystique）"
+
+msgid "N for Namida"
+msgstr "代表淚的N（N for Namida）"
+
+msgid "N for Namida Traditional"
+msgstr "代表淚的N・傳統（N for Namida Traditional）"
+
+msgid "Naoki Haga Traditional"
+msgstr "羽賀直樹・傳統（Naoki Haga Traditional）"
+
+msgid "Napoleon"
+msgstr "拿破崙接龍（Napoleon）"
+
+msgid "Napoleon Leaves Moscow"
+msgstr "拿破崙離開莫斯科（Napoleon Leaves Moscow）"
+
+msgid "Napoleon Takes Moscow"
+msgstr "拿破崙攻下莫斯科（Napoleon Takes Moscow）"
+
+msgid "Napoleon at Friedland"
+msgstr "拿破崙在弗里德蘭（Napoleon at Friedland）"
+
+msgid "Napoleon at St. Helena"
+msgstr "拿破崙在聖赫勒拿島（Napoleon at St. Helena）"
+
+msgid "Napoleon's Exile"
+msgstr "拿破崙的流放（Napoleon's Exile）"
+
+msgid "Napoleon's Favorite"
+msgstr "拿破崙的最愛（Napoleon's Favorite）"
+
+msgid "Napoleon's Flank"
+msgstr "拿破崙的側翼（Napoleon's Flank）"
+
+msgid "Napoleon's Folly"
+msgstr "拿破崙的愚行（Napoleon's Folly）"
+
+msgid "Napoleon's Shoulder"
+msgstr "拿破崙的肩膀（Napoleon's Shoulder）"
+
+msgid "Napoleon's Square"
+msgstr "拿破崙方陣（Napoleon's Square）"
+
+msgid "Napoleon's Tomb"
+msgstr "拿破崙陵墓（Napoleon's Tomb）"
+
+msgid "Narasimha"
+msgstr "那羅希摩（Narasimha）"
+
+msgid "Narcotic"
+msgstr "麻醉劑（Narcotic）"
+
+msgid "Narpati"
+msgstr "那爾帕蒂（Narpati）"
+
+msgid "Nasty"
+msgstr "討厭鬼（Nasty）"
+
+msgid "Nationale"
+msgstr "國民（Nationale）"
+
+msgid "Needle"
+msgstr "針（Needle）"
+
+msgid "Neighbour"
+msgstr "鄰居（Neighbour）"
+
+msgid "Neptune"
+msgstr "涅普頓（Neptune）"
+
+msgid "Nestor"
+msgstr "涅斯托爾（Nestor）"
+
+msgid "New British Constitution"
+msgstr "新英國憲法（New British Constitution）"
+
+msgid "New York"
+msgstr "紐約（New York）"
+
+msgid "Nine Across"
+msgstr "九張橫列（Nine Across）"
+
+msgid "Nines"
+msgstr "九（Nines）"
+
+msgid "Ninety-One"
+msgstr "九十一（Ninety-One）"
+
+msgid "Nomad"
+msgstr "遊牧者（Nomad）"
+
+msgid "Nordic"
+msgstr "北歐（Nordic）"
+
+msgid "Normandy"
+msgstr "諾曼第（Normandy）"
+
+msgid "Northwest Territory"
+msgstr "西北領地（Northwest Territory）"
+
+msgid "Not Shisen-Sho 14x6"
+msgstr "非四川省14×6（Not Shisen-Sho 14x6）"
+
+msgid "Not Shisen-Sho 18x8"
+msgstr "非四川省18×8（Not Shisen-Sho 18x8）"
+
+msgid "Not Shisen-Sho 24x12"
+msgstr "非四川省24×12（Not Shisen-Sho 24x12）"
+
+msgid "Noumea"
+msgstr "努美阿（Noumea）"
+
+msgid "Number Ten"
+msgstr "十號（Number Ten）"
+
+msgid "Number Twelve"
+msgstr "十二號（Number Twelve）"
+
+msgid "Numerica"
+msgstr "努梅里卡（Numerica）"
+
+msgid "Numerica (2 Decks)"
+msgstr "努梅里卡・2副牌（Numerica (2 Decks)）"
+
+msgid "Obstruction"
+msgstr "阻礙（Obstruction）"
+
+msgid "Ocean Towers"
+msgstr "海洋高塔（Ocean Towers）"
+
+msgid "Octagon"
+msgstr "八角形（Octagon）"
+
+msgid "Octave"
+msgstr "八度音（Octave）"
+
+msgid "Odd and Even"
+msgstr "奇偶（Odd and Even）"
+
+msgid "Odessa"
+msgstr "敖德薩（Odessa）"
+
+msgid "Okie's Nitemare"
+msgstr "奧奇的惡夢（Okie's Nitemare）"
+
+msgid "Old Fashioned"
+msgstr "老式（Old Fashioned）"
+
+msgid "Old Mole"
+msgstr "老鼴鼠（Old Mole）"
+
+msgid "Old Patience"
+msgstr "古老接龍（Old Patience）"
+
+msgid "One Away Three Away"
+msgstr "差一差三（One Away Three Away）"
+
+msgid "One Foundation"
+msgstr "單一基礎牌堆（One Foundation）"
+
+msgid "One-Handed"
+msgstr "單手（One-Handed）"
+
+msgid "One234"
+msgstr "一二三四（One234）"
+
+msgid "Oonsoo"
+msgstr "溫蘇（Oonsoo）"
+
+msgid "Oonsoo Open"
+msgstr "溫蘇・明牌（Oonsoo Open）"
+
+msgid "Oonsoo Strict"
+msgstr "溫蘇・嚴格版（Oonsoo Strict）"
+
+msgid "Oonsoo Times Two"
+msgstr "溫蘇・雙倍版（Oonsoo Times Two）"
+
+msgid "Oonsoo Too"
+msgstr "溫蘇・續作（Oonsoo Too）"
+
+msgid "Open Gargantua"
+msgstr "明牌卡岡都亞（Open Gargantua）"
+
+msgid "Open Jumbo"
+msgstr "明牌巨無霸（Open Jumbo）"
+
+msgid "Open Osmium"
+msgstr "明牌鋨（Open Osmium）"
+
+msgid "Open Peek"
+msgstr "明牌偷看（Open Peek）"
+
+msgid "Open Proils"
+msgstr "明牌普羅伊爾斯（Open Proils）"
+
+msgid "Open Sly Fox"
+msgstr "明牌狡猾狐狸（Open Sly Fox）"
+
+msgid "Open Spider"
+msgstr "明牌蜘蛛接龍（Open Spider）"
+
+msgid "Opera"
+msgstr "歌劇（Opera）"
+
+msgid "Opus"
+msgstr "作品（Opus）"
+
+msgid "Orbital"
+msgstr "軌道（Orbital）"
+
+msgid "Order"
+msgstr "秩序（Order）"
+
+msgid "Order of Precedence"
+msgstr "優先順序（Order of Precedence）"
+
+msgid "Osmium"
+msgstr "鋨（Osmium）"
+
+msgid "Osmium II"
+msgstr "鋨 II（Osmium II）"
+
+msgid "Osmosis"
+msgstr "滲透（Osmosis）"
+
+msgid "Outback Patience"
+msgstr "內陸接龍（Outback Patience）"
+
+msgid "Owl"
+msgstr "貓頭鷹（Owl）"
+
+msgid "Ox"
+msgstr "公牛（Ox）"
+
+msgid "Pack of Thieves"
+msgstr "盜賊團（Pack of Thieves）"
+
+msgid "Paganini"
+msgstr "帕格尼尼（Paganini）"
+
+msgid "Paganini II"
+msgstr "帕格尼尼 II（Paganini II）"
+
+msgid "Pagat"
+msgstr "帕加特（Pagat）"
+
+msgid "Pagoda"
+msgstr "寶塔（Pagoda）"
+
+msgid "Palace"
+msgstr "宮殿（Palace）"
+
+msgid "Panopticon"
+msgstr "全景監獄（Panopticon）"
+
+msgid "Pantagruel"
+msgstr "龐大固埃（Pantagruel）"
+
+msgid "Pantheon"
+msgstr "萬神殿（Pantheon）"
+
+msgid "Papillon"
+msgstr "蝴蝶（Papillon）"
+
+msgid "Parallels"
+msgstr "平行線（Parallels）"
+
+msgid "Parashurama"
+msgstr "持斧羅摩（Parashurama）"
+
+msgid "Parisian"
+msgstr "巴黎人（Parisian）"
+
+msgid "Parisienne"
+msgstr "巴黎女子（Parisienne）"
+
+msgid "Park and Ride"
+msgstr "停車轉乘（Park and Ride）"
+
+msgid "Parliament"
+msgstr "議會（Parliament）"
+
+msgid "Partners"
+msgstr "夥伴（Partners）"
+
+msgid "Pas Seul"
+msgstr "獨舞（Pas Seul）"
+
+msgid "Pas de Deux"
+msgstr "雙人舞（Pas de Deux）"
+
+msgid "Patience"
+msgstr "接龍（Patience）"
+
+msgid "Patient Pairs"
+msgstr "耐心成對（Patient Pairs）"
+
+msgid "Patient Pairs (Open)"
+msgstr "耐心成對・明牌（Patient Pairs (Open)）"
+
+msgid "Patriarchs"
+msgstr "族長（Patriarchs）"
+
+msgid "Pattern"
+msgstr "圖案（Pattern）"
+
+msgid "Paulownia"
+msgstr "泡桐（Paulownia）"
+
+msgid "Peek"
+msgstr "偷看（Peek）"
+
+msgid "Pegged 6x6"
+msgstr "孔明棋 6x6（Pegged 6x6）"
+
+msgid "Pegged 7x7"
+msgstr "孔明棋 7x7（Pegged 7x7）"
+
+msgid "Pegged Cross 1"
+msgstr "十字孔明棋 1（Pegged Cross 1）"
+
+msgid "Pegged Cross 2"
+msgstr "十字孔明棋 2（Pegged Cross 2）"
+
+msgid "Pegged Diamond"
+msgstr "菱形孔明棋（Pegged Diamond）"
+
+msgid "Pegged Hexagon"
+msgstr "六角孔明棋（Pegged Hexagon）"
+
+msgid "Pegged Octagon"
+msgstr "八角孔明棋（Pegged Octagon）"
+
+msgid "Pegged Star"
+msgstr "星形孔明棋（Pegged Star）"
+
+msgid "Pegged Triangle 1"
+msgstr "三角孔明棋 1（Pegged Triangle 1）"
+
+msgid "Pegged Triangle 2"
+msgstr "三角孔明棋 2（Pegged Triangle 2）"
+
+msgid "Pelmanism"
+msgstr "佩爾曼記憶法（Pelmanism）"
+
+msgid "Penelope's Web"
+msgstr "佩涅洛珀之網（Penelope's Web）"
+
+msgid "Penguin"
+msgstr "企鵝（Penguin）"
+
+msgid "Peony"
+msgstr "牡丹（Peony）"
+
+msgid "Perpetual Motion"
+msgstr "永動機（Perpetual Motion）"
+
+msgid "Perseverance"
+msgstr "毅力（Perseverance）"
+
+msgid "Persian Patience"
+msgstr "波斯接龍（Persian Patience）"
+
+msgid "Petal"
+msgstr "花瓣（Petal）"
+
+msgid "Phalanx"
+msgstr "方陣（Phalanx）"
+
+msgid "Phantom Blockade"
+msgstr "幻影封鎖（Phantom Blockade）"
+
+msgid "Pharaohs"
+msgstr "法老（Pharaohs）"
+
+msgid "Phoenix"
+msgstr "鳳凰（Phoenix）"
+
+msgid "Picture Gallery"
+msgstr "圖畫藝廊（Picture Gallery）"
+
+msgid "Picture Matrix 10x10"
+msgstr "圖案矩陣 10x10（Picture Matrix 10x10）"
+
+msgid "Picture Matrix 3x3"
+msgstr "圖案矩陣 3x3（Picture Matrix 3x3）"
+
+msgid "Picture Matrix 4x4"
+msgstr "圖案矩陣 4x4（Picture Matrix 4x4）"
+
+msgid "Picture Matrix 5x5"
+msgstr "圖案矩陣 5x5（Picture Matrix 5x5）"
+
+msgid "Picture Matrix 6x6"
+msgstr "圖案矩陣 6x6（Picture Matrix 6x6）"
+
+msgid "Picture Matrix 7x7"
+msgstr "圖案矩陣 7x7（Picture Matrix 7x7）"
+
+msgid "Picture Matrix 8x8"
+msgstr "圖案矩陣 8x8（Picture Matrix 8x8）"
+
+msgid "Picture Matrix 9x9"
+msgstr "圖案矩陣 9x9（Picture Matrix 9x9）"
+
+msgid "Picture Patience"
+msgstr "圖畫接龍（Picture Patience）"
+
+msgid "Pigtail"
+msgstr "豬尾辮（Pigtail）"
+
+msgid "PileOn"
+msgstr "疊上去（PileOn）"
+
+msgid "Pine"
+msgstr "松樹（Pine）"
+
+msgid "Pirate Gold"
+msgstr "海盜黃金（Pirate Gold）"
+
+msgid "Pitchfork"
+msgstr "乾草叉（Pitchfork）"
+
+msgid "Pitt the Younger"
+msgstr "小皮特（Pitt the Younger）"
+
+msgid "Plait"
+msgstr "編辮（Plait）"
+
+msgid "Plus Belle"
+msgstr "最美麗的（Plus Belle）"
+
+msgid "Pluto"
+msgstr "冥王星（Pluto）"
+
+msgid "Poker Shuffle"
+msgstr "撲克洗牌（Poker Shuffle）"
+
+msgid "Poker Square"
+msgstr "撲克方陣（Poker Square）"
+
+msgid "Poker Square (1 Reserve)"
+msgstr "撲克方陣・1個保留格（Poker Square (1 Reserve)）"
+
+msgid "Poker Square (2 Reserves)"
+msgstr "撲克方陣・2個保留格（Poker Square (2 Reserves)）"
+
+msgid "Poker Square (Waste)"
+msgstr "撲克方陣・棄牌堆版（Poker Square (Waste)）"
+
+msgid "Ponytail"
+msgstr "馬尾（Ponytail）"
+
+msgid "Portal"
+msgstr "傳送門（Portal）"
+
+msgid "Portuguese Solitaire"
+msgstr "葡萄牙接龍（Portuguese Solitaire）"
+
+msgid "Precedence"
+msgstr "優先順序（Precedence）"
+
+msgid "Precedence (No King)"
+msgstr "優先順序・無K（Precedence (No King)）"
+
+msgid "Preference"
+msgstr "偏好（Preference）"
+
+msgid "President's Cabinet"
+msgstr "總統內閣（President's Cabinet）"
+
+msgid "Pretzel"
+msgstr "椒鹽脆餅（Pretzel）"
+
+msgid "Prime Minister"
+msgstr "首相（Prime Minister）"
+
+msgid "Primrose"
+msgstr "櫻草（Primrose）"
+
+msgid "Princess Patience"
+msgstr "公主接龍（Princess Patience）"
+
+msgid "Prisoners"
+msgstr "囚犯（Prisoners）"
+
+msgid "Private Lane"
+msgstr "私人小徑（Private Lane）"
+
+msgid "Progression"
+msgstr "遞進（Progression）"
+
+msgid "Propeller"
+msgstr "螺旋槳（Propeller）"
+
+msgid "Provisions"
+msgstr "補給（Provisions）"
+
+msgid "Push Pin"
+msgstr "圖釘（Push Pin）"
+
+msgid "Puss in the Corner"
+msgstr "角落裡的貓（Puss in the Corner）"
+
+msgid "Putt Putt"
+msgstr "推桿推桿（Putt Putt）"
+
+msgid "Pyramid"
+msgstr "金字塔接龍（Pyramid）"
+
+msgid "Pyramid 1"
+msgstr "金字塔接龍 1（Pyramid 1）"
+
+msgid "Pyramid 2"
+msgstr "金字塔接龍 2（Pyramid 2）"
+
+msgid "Pyramid Clear"
+msgstr "清除金字塔（Pyramid Clear）"
+
+msgid "Pyramid Dozen"
+msgstr "金字塔一打（Pyramid Dozen）"
+
+msgid "Pyramid Golf"
+msgstr "金字塔高爾夫（Pyramid Golf）"
+
+msgid "Pyramid Thirteen"
+msgstr "金字塔十三（Pyramid Thirteen）"
+
+msgid "Pyramid's Stones"
+msgstr "金字塔之石（Pyramid's Stones）"
+
+msgid "Pyramids"
+msgstr "金字塔群（Pyramids）"
+
+msgid "Pythagor"
+msgstr "畢達哥拉斯（Pythagor）"
+
+msgid "Q.C."
+msgstr "皇后城（Q.C.）"
+
+msgid "Quad"
+msgstr "四方（Quad）"
+
+msgid "Quadrangle"
+msgstr "四邊形（Quadrangle）"
+
+msgid "Quadrille"
+msgstr "四對舞（Quadrille）"
+
+msgid "Quadruple Alliance"
+msgstr "四重同盟（Quadruple Alliance）"
+
+msgid "Quadruple Canfield"
+msgstr "四倍坎菲爾德接龍（Quadruple Canfield）"
+
+msgid "Quadruple Klondike"
+msgstr "四倍克朗代克接龍（Quadruple Klondike）"
+
+msgid "Quadruple Klondike (Draw 3)"
+msgstr "四倍克朗代克接龍・抽3張（Quadruple Klondike (Draw 3)）"
+
+msgid "Quadruple Yukon"
+msgstr "四倍育空接龍（Quadruple Yukon）"
+
+msgid "Quads"
+msgstr "四同張（Quads）"
+
+msgid "Quads +"
+msgstr "四同張 +（Quads +）"
+
+msgid "Quartets"
+msgstr "四重奏（Quartets）"
+
+msgid "Quasar"
+msgstr "類星體（Quasar）"
+
+msgid "Quatorze"
+msgstr "十四（Quatorze）"
+
+msgid "Queen Victoria"
+msgstr "維多利亞女王（Queen Victoria）"
+
+msgid "Queen of Italy"
+msgstr "義大利女王（Queen of Italy）"
+
+msgid "Queen's Audience"
+msgstr "女王接見（Queen's Audience）"
+
+msgid "Queenie"
+msgstr "小女王（Queenie）"
+
+msgid "Queens"
+msgstr "女王群（Queens）"
+
+msgid "Queensland"
+msgstr "昆士蘭（Queensland）"
+
+msgid "Quilt"
+msgstr "拼布被（Quilt）"
+
+msgid "Rachel"
+msgstr "蕾切爾（Rachel）"
+
+msgid "Racing Aces"
+msgstr "競速A（Racing Aces）"
+
+msgid "Raglan"
+msgstr "拉格倫（Raglan）"
+
+msgid "Rainbow"
+msgstr "彩虹（Rainbow）"
+
+msgid "Rainbow Fan"
+msgstr "彩虹扇（Rainbow Fan）"
+
+msgid "Rainfall"
+msgstr "降雨（Rainfall）"
+
+msgid "Ram"
+msgstr "公羊（Ram）"
+
+msgid "Rambling"
+msgstr "漫遊（Rambling）"
+
+msgid "Rangoon"
+msgstr "仰光（Rangoon）"
+
+msgid "Rank and File"
+msgstr "點數與縱列（Rank and File）"
+
+msgid "Rat"
+msgstr "老鼠（Rat）"
+
+msgid "Raw Prawn"
+msgstr "生蝦（Raw Prawn）"
+
+msgid "Realm"
+msgstr "王國（Realm）"
+
+msgid "Rectangle"
+msgstr "長方形（Rectangle）"
+
+msgid "Rectangular Rovers"
+msgstr "矩形漫遊者（Rectangular Rovers）"
+
+msgid "Red Moon"
+msgstr "紅月（Red Moon）"
+
+msgid "Red and Black"
+msgstr "紅與黑（Red and Black）"
+
+msgid "Regal Family"
+msgstr "王室家族（Regal Family）"
+
+msgid "Regiment"
+msgstr "兵團（Regiment）"
+
+msgid "Reindeer"
+msgstr "馴鹿（Reindeer）"
+
+msgid "Reinforcements"
+msgstr "援軍（Reinforcements）"
+
+msgid "Relax"
+msgstr "放鬆（Relax）"
+
+msgid "Relaxed Accordion"
+msgstr "輕鬆手風琴（Relaxed Accordion）"
+
+msgid "Relaxed Clock"
+msgstr "輕鬆時鐘（Relaxed Clock）"
+
+msgid "Relaxed Cruel"
+msgstr "輕鬆殘酷（Relaxed Cruel）"
+
+msgid "Relaxed Exit"
+msgstr "輕鬆出口（Relaxed Exit）"
+
+msgid "Relaxed FreeCell"
+msgstr "輕鬆新接龍（Relaxed FreeCell）"
+
+msgid "Relaxed Golf"
+msgstr "輕鬆高爾夫接龍（Relaxed Golf）"
+
+msgid "Relaxed PileOn"
+msgstr "輕鬆疊上去（Relaxed PileOn）"
+
+msgid "Relaxed Pyramid"
+msgstr "輕鬆金字塔接龍（Relaxed Pyramid）"
+
+msgid "Relaxed Raglan"
+msgstr "輕鬆拉格倫（Relaxed Raglan）"
+
+msgid "Relaxed Seahaven Towers"
+msgstr "輕鬆海港塔樓（Relaxed Seahaven Towers）"
+
+msgid "Relaxed Spider"
+msgstr "輕鬆蜘蛛接龍（Relaxed Spider）"
+
+msgid "Relaxed Three Fir-trees"
+msgstr "輕鬆三棵冷杉（Relaxed Three Fir-trees）"
+
+msgid "Reno"
+msgstr "雷諾（Reno）"
+
+msgid "Repair"
+msgstr "修理（Repair）"
+
+msgid "Reserves"
+msgstr "保留格（Reserves）"
+
+msgid "Retinue"
+msgstr "隨從（Retinue）"
+
+msgid "Retinue of Kings"
+msgstr "國王隨從（Retinue of Kings）"
+
+msgid "Ricochet"
+msgstr "跳彈（Ricochet）"
+
+msgid "Right Triangle"
+msgstr "直角三角形（Right Triangle）"
+
+msgid "Right and Left"
+msgstr "右與左（Right and Left）"
+
+msgid "Rings"
+msgstr "圓環（Rings）"
+
+msgid "Ripple Fan"
+msgstr "波紋扇（Ripple Fan）"
+
+msgid "Rittenhouse"
+msgstr "里滕豪斯（Rittenhouse）"
+
+msgid "River Bridge"
+msgstr "河橋（River Bridge）"
+
+msgid "Roaming Proils"
+msgstr "漫遊普羅伊爾斯（Roaming Proils）"
+
+msgid "Robert"
+msgstr "羅伯特（Robert）"
+
+msgid "Robin"
+msgstr "羅賓（Robin）"
+
+msgid "Rocket"
+msgstr "火箭（Rocket）"
+
+msgid "Roll Call"
+msgstr "點名（Roll Call）"
+
+msgid "Roman Arena"
+msgstr "羅馬競技場（Roman Arena）"
+
+msgid "Roosevelt"
+msgstr "羅斯福（Roosevelt）"
+
+msgid "Roosevelt at San Juan"
+msgstr "聖胡安的羅斯福（Roosevelt at San Juan）"
+
+msgid "Roost"
+msgstr "棲木（Roost）"
+
+msgid "Rooster"
+msgstr "公雞（Rooster）"
+
+msgid "Rosamund"
+msgstr "羅莎蒙德（Rosamund）"
+
+msgid "Rosamund's Bower"
+msgstr "羅莎蒙德的涼亭（Rosamund's Bower）"
+
+msgid "Roslin"
+msgstr "羅斯林（Roslin）"
+
+msgid "Roslyn"
+msgstr "羅斯琳（Roslyn）"
+
+msgid "Rouge et Noir"
+msgstr "紅與黑（Rouge et Noir）"
+
+msgid "Round Dance"
+msgstr "圓舞（Round Dance）"
+
+msgid "Round Dozen"
+msgstr "圓形一打（Round Dozen）"
+
+msgid "Rows"
+msgstr "列（Rows）"
+
+msgid "Rows of Four"
+msgstr "四張一列（Rows of Four）"
+
+msgid "Royal Aids"
+msgstr "王室助手（Royal Aids）"
+
+msgid "Royal Appointment"
+msgstr "王室約見（Royal Appointment）"
+
+msgid "Royal Cotillion"
+msgstr "王室科蒂永舞（Royal Cotillion）"
+
+msgid "Royal East"
+msgstr "王室東方（Royal East）"
+
+msgid "Royal Family"
+msgstr "王室家族（Royal Family）"
+
+msgid "Royal Marriage"
+msgstr "王室婚姻（Royal Marriage）"
+
+msgid "Royal Parade"
+msgstr "王室遊行（Royal Parade）"
+
+msgid "Royal Rendezvous"
+msgstr "王室相會（Royal Rendezvous）"
+
+msgid "Royal Secrets"
+msgstr "王室祕密（Royal Secrets）"
+
+msgid "Rugby"
+msgstr "橄欖球（Rugby）"
+
+msgid "Rushdike"
+msgstr "拉什戴克（Rushdike）"
+
+msgid "Russian Aces"
+msgstr "俄羅斯A（Russian Aces）"
+
+msgid "Russian Cell"
+msgstr "俄羅斯格（Russian Cell）"
+
+msgid "Russian Imperial"
+msgstr "俄羅斯帝國（Russian Imperial）"
+
+msgid "Russian Patience"
+msgstr "俄羅斯接龍（Russian Patience）"
+
+msgid "Russian Point"
+msgstr "俄羅斯點（Russian Point）"
+
+msgid "Russian Solitaire"
+msgstr "俄羅斯接龍（Russian Solitaire）"
+
+msgid "Russian Spider"
+msgstr "俄羅斯蜘蛛接龍（Russian Spider）"
+
+msgid "S Patience"
+msgstr "S形接龍（S Patience）"
+
+msgid "Salic Law"
+msgstr "薩利克法（Salic Law）"
+
+msgid "Samegame 3 Colors 15x10"
+msgstr "同色消除 3色 15x10（Samegame 3 Colors 15x10）"
+
+msgid "Samegame 3 Colors 20x10"
+msgstr "同色消除 3色 20x10（Samegame 3 Colors 20x10）"
+
+msgid "Samegame 3 Colors 25x15"
+msgstr "同色消除 3色 25x15（Samegame 3 Colors 25x15）"
+
+msgid "Samegame 4 Colors 15x10"
+msgstr "同色消除 4色 15x10（Samegame 4 Colors 15x10）"
+
+msgid "Samegame 4 Colors 20x10"
+msgstr "同色消除 4色 20x10（Samegame 4 Colors 20x10）"
+
+msgid "Samegame 4 Colors 25x15"
+msgstr "同色消除 4色 25x15（Samegame 4 Colors 25x15）"
+
+msgid "Samegame 5 Colors 15x10"
+msgstr "同色消除 5色 15x10（Samegame 5 Colors 15x10）"
+
+msgid "Samegame 5 Colors 20x10"
+msgstr "同色消除 5色 20x10（Samegame 5 Colors 20x10）"
+
+msgid "Samegame 5 Colors 25x15"
+msgstr "同色消除 5色 25x15（Samegame 5 Colors 25x15）"
+
+msgid "Samegame 6 Colors 15x10"
+msgstr "同色消除 6色 15x10（Samegame 6 Colors 15x10）"
+
+msgid "Samegame 6 Colors 20x10"
+msgstr "同色消除 6色 20x10（Samegame 6 Colors 20x10）"
+
+msgid "Samegame 6 Colors 25x15"
+msgstr "同色消除 6色 25x15（Samegame 6 Colors 25x15）"
+
+msgid "Samuri"
+msgstr "武士（Samuri）"
+
+msgid "San Juan Hill"
+msgstr "聖胡安山（San Juan Hill）"
+
+msgid "Sanibel"
+msgstr "薩尼貝爾（Sanibel）"
+
+msgid "Saratoga"
+msgstr "薩拉托加（Saratoga）"
+
+msgid "Sarlacc"
+msgstr "沙拉克（Sarlacc）"
+
+msgid "Saxony"
+msgstr "薩克森（Saxony）"
+
+msgid "Scarab"
+msgstr "聖甲蟲（Scarab）"
+
+msgid "Scarp"
+msgstr "陡坡（Scarp）"
+
+msgid "Scheidungsgrund"
+msgstr "離婚理由（Scheidungsgrund）"
+
+msgid "School"
+msgstr "學校（School）"
+
+msgid "Scorpion"
+msgstr "蠍子（Scorpion）"
+
+msgid "Scorpion Head"
+msgstr "蠍頭（Scorpion Head）"
+
+msgid "Scorpion II"
+msgstr "蠍子 II（Scorpion II）"
+
+msgid "Scorpion Tail"
+msgstr "蠍尾（Scorpion Tail）"
+
+msgid "Scorpion Towers"
+msgstr "蠍子塔（Scorpion Towers）"
+
+msgid "Scotch Patience"
+msgstr "蘇格蘭接龍（Scotch Patience）"
+
+msgid "Scoundrel"
+msgstr "惡棍（Scoundrel）"
+
+msgid "Screw Up"
+msgstr "搞砸（Screw Up）"
+
+msgid "Scuffle"
+msgstr "扭打（Scuffle）"
+
+msgid "Sea Spider"
+msgstr "海蜘蛛（Sea Spider）"
+
+msgid "Sea Towers"
+msgstr "海上塔樓（Sea Towers）"
+
+msgid "Seahaven Towers"
+msgstr "海港塔樓（Seahaven Towers）"
+
+msgid "Selective Castle"
+msgstr "精選城堡（Selective Castle）"
+
+msgid "Senate"
+msgstr "參議院（Senate）"
+
+msgid "Senate +"
+msgstr "參議院 +（Senate +）"
+
+msgid "Senior Wrangler"
+msgstr "首席榮譽生（Senior Wrangler）"
+
+msgid "Serpent"
+msgstr "蛇（Serpent）"
+
+msgid "Sevastopol"
+msgstr "塞凡堡（Sevastopol）"
+
+msgid "Seven"
+msgstr "七（Seven）"
+
+msgid "Seven Devils"
+msgstr "七個惡魔（Seven Devils）"
+
+msgid "Seven Pyramids"
+msgstr "七座金字塔（Seven Pyramids）"
+
+msgid "Seven Up"
+msgstr "七上（Seven Up）"
+
+msgid "Seven by Five"
+msgstr "七乘五（Seven by Five）"
+
+msgid "Seven by Four"
+msgstr "七乘四（Seven by Four）"
+
+msgid "Seven to Ace"
+msgstr "七到A（Seven to Ace）"
+
+msgid "Seventh Wonder"
+msgstr "第七大奇蹟（Seventh Wonder）"
+
+msgid "Shady Lanes"
+msgstr "林蔭小徑（Shady Lanes）"
+
+msgid "Sham Battle"
+msgstr "模擬戰（Sham Battle）"
+
+msgid "Shamrocks"
+msgstr "三葉草（Shamrocks）"
+
+msgid "Shamrocks II"
+msgstr "三葉草 II（Shamrocks II）"
+
+msgid "Shamsher"
+msgstr "沙姆謝爾（Shamsher）"
+
+msgid "Shanka"
+msgstr "香卡（Shanka）"
+
+msgid "Shapeshifter"
+msgstr "變形者（Shapeshifter）"
+
+msgid "Shield"
+msgstr "盾牌（Shield）"
+
+msgid "Shifting"
+msgstr "移位（Shifting）"
+
+msgid "Shisen-Sho (No Gravity) 14x6"
+msgstr "四川省・無重力 14x6（Shisen-Sho (No Gravity) 14x6）"
+
+msgid "Shisen-Sho (No Gravity) 18x8"
+msgstr "四川省・無重力 18x8（Shisen-Sho (No Gravity) 18x8）"
+
+msgid "Shisen-Sho (No Gravity) 24x12"
+msgstr "四川省・無重力 24x12（Shisen-Sho (No Gravity) 24x12）"
+
+msgid "Shisen-Sho 14x6"
+msgstr "四川省 14x6（Shisen-Sho 14x6）"
+
+msgid "Shisen-Sho 18x8"
+msgstr "四川省 18x8（Shisen-Sho 18x8）"
+
+msgid "Shisen-Sho 24x12"
+msgstr "四川省 24x12（Shisen-Sho 24x12）"
+
+msgid "Short Tail"
+msgstr "短尾（Short Tail）"
+
+msgid "Siam"
+msgstr "暹羅（Siam）"
+
+msgid "Sieben bis As"
+msgstr "七到A（Sieben bis As）"
+
+msgid "Siegecraft"
+msgstr "攻城術（Siegecraft）"
+
+msgid "Signora"
+msgstr "夫人（Signora）"
+
+msgid "Simon Jester"
+msgstr "西蒙小丑（Simon Jester）"
+
+msgid "Simple Carlo"
+msgstr "簡單卡洛（Simple Carlo）"
+
+msgid "Simple Pairs"
+msgstr "簡單配對（Simple Pairs）"
+
+msgid "Simple Simon"
+msgstr "簡單西蒙（Simple Simon）"
+
+msgid "Simple Spark"
+msgstr "簡單火花（Simple Spark）"
+
+msgid "Simple Tens"
+msgstr "簡單十（Simple Tens）"
+
+msgid "Simplex"
+msgstr "單純形（Simplex）"
+
+msgid "Simplicity"
+msgstr "簡單（Simplicity）"
+
+msgid "Single Rail"
+msgstr "單軌（Single Rail）"
+
+msgid "Single Spark"
+msgstr "單一火花（Single Spark）"
+
+msgid "Sir Tommy"
+msgstr "湯米爵士（Sir Tommy）"
+
+msgid "Six Sages"
+msgstr "六賢人（Six Sages）"
+
+msgid "Six Tengus"
+msgstr "六天狗（Six Tengus）"
+
+msgid "Six by Six"
+msgstr "六乘六（Six by Six）"
+
+msgid "Sixes and Sevens"
+msgstr "六與七（Sixes and Sevens）"
+
+msgid "Sixty Thieves"
+msgstr "六十大盜（Sixty Thieves）"
+
+msgid "Skippy"
+msgstr "史基比（Skippy）"
+
+msgid "Skiz"
+msgstr "斯基茲（Skiz）"
+
+msgid "Sly Fox"
+msgstr "狡猾狐狸（Sly Fox）"
+
+msgid "Small Backbone"
+msgstr "小脊椎（Small Backbone）"
+
+msgid "Small Harp"
+msgstr "小豎琴（Small Harp）"
+
+msgid "Small PileOn"
+msgstr "小疊上去（Small PileOn）"
+
+msgid "Small Triangle"
+msgstr "小三角形（Small Triangle）"
+
+msgid "Smile"
+msgstr "微笑（Smile）"
+
+msgid "Smokey"
+msgstr "史摩基（Smokey）"
+
+msgid "Snake"
+msgstr "蛇（Snake）"
+
+msgid "Snakestone"
+msgstr "蛇石（Snakestone）"
+
+msgid "Solid Square"
+msgstr "實心方陣（Solid Square）"
+
+msgid "Solitairot"
+msgstr "接龍塔羅（Solitairot）"
+
+msgid "Solstice"
+msgstr "至日（Solstice）"
+
+msgid "Somerset"
+msgstr "薩默塞特（Somerset）"
+
+msgid "Soother"
+msgstr "安撫者（Soother）"
+
+msgid "Souter"
+msgstr "蘇特（Souter）"
+
+msgid "Space Bridge"
+msgstr "太空橋（Space Bridge）"
+
+msgid "Space Shuttle"
+msgstr "太空梭（Space Shuttle）"
+
+msgid "Spaces"
+msgstr "空格（Spaces）"
+
+msgid "Spaces and Aces"
+msgstr "空格與A（Spaces and Aces）"
+
+msgid "Spanish Patience"
+msgstr "西班牙接龍（Spanish Patience）"
+
+msgid "Spanish Patience II"
+msgstr "西班牙接龍II（Spanish Patience II）"
+
+msgid "Sphere"
+msgstr "球體（Sphere）"
+
+msgid "Spider"
+msgstr "蜘蛛接龍（Spider）"
+
+msgid "Spider (1 Suit)"
+msgstr "蜘蛛接龍・1種花色（Spider (1 Suit)）"
+
+msgid "Spider (2 Suits)"
+msgstr "蜘蛛接龍・2種花色（Spider (2 Suits)）"
+
+msgid "Spider (4 Decks)"
+msgstr "蜘蛛接龍・4副牌（Spider (4 Decks)）"
+
+msgid "Spider 3x3"
+msgstr "蜘蛛接龍3×3（Spider 3x3）"
+
+msgid "Spider Web"
+msgstr "蜘蛛網（Spider Web）"
+
+msgid "Spidercells"
+msgstr "蜘蛛自由格（Spidercells）"
+
+msgid "Spiderette"
+msgstr "小蜘蛛接龍（Spiderette）"
+
+msgid "Spiderwort"
+msgstr "紫露草（Spiderwort）"
+
+msgid "Spidike"
+msgstr "蜘蛛克朗代克（Spidike）"
+
+msgid "Spike"
+msgstr "尖樁（Spike）"
+
+msgid "Spoilt"
+msgstr "寵壞（Spoilt）"
+
+msgid "Squadron"
+msgstr "中隊（Squadron）"
+
+msgid "Square"
+msgstr "方形（Square）"
+
+msgid "Squares"
+msgstr "方形陣（Squares）"
+
+msgid "Squaring"
+msgstr "成方（Squaring）"
+
+msgid "St. Helena"
+msgstr "聖赫倫娜（St. Helena）"
+
+msgid "Stage 1"
+msgstr "階段1（Stage 1）"
+
+msgid "Stage 2"
+msgstr "階段2（Stage 2）"
+
+msgid "Stairs 1"
+msgstr "樓梯1（Stairs 1）"
+
+msgid "Stairs 2"
+msgstr "樓梯2（Stairs 2）"
+
+msgid "Stairs 3"
+msgstr "樓梯3（Stairs 3）"
+
+msgid "Stalactites"
+msgstr "鐘乳石（Stalactites）"
+
+msgid "Star"
+msgstr "星星（Star）"
+
+msgid "Star Ship"
+msgstr "星艦（Star Ship）"
+
+msgid "Stargate"
+msgstr "星門（Stargate）"
+
+msgid "Station"
+msgstr "車站（Station）"
+
+msgid "Steel Wheels"
+msgstr "鋼輪（Steel Wheels）"
+
+msgid "Step-Up"
+msgstr "進階（Step-Up）"
+
+msgid "Steps"
+msgstr "階梯（Steps）"
+
+msgid "Steps Pyramid"
+msgstr "階梯金字塔接龍（Steps Pyramid）"
+
+msgid "Steve"
+msgstr "史蒂夫（Steve）"
+
+msgid "Stewart"
+msgstr "史都華（Stewart）"
+
+msgid "Sticko"
+msgstr "史提科（Sticko）"
+
+msgid "Stonehenge"
+msgstr "巨石陣（Stonehenge）"
+
+msgid "Stonewall"
+msgstr "石牆（Stonewall）"
+
+msgid "Storehouse"
+msgstr "倉庫（Storehouse）"
+
+msgid "Straight Up"
+msgstr "直上（Straight Up）"
+
+msgid "Strata"
+msgstr "地層（Strata）"
+
+msgid "Strategerie"
+msgstr "策略術（Strategerie）"
+
+msgid "Strategy"
+msgstr "策略（Strategy）"
+
+msgid "Strategy +"
+msgstr "策略+（Strategy +）"
+
+msgid "Streets"
+msgstr "街道（Streets）"
+
+msgid "Streets and Alleys"
+msgstr "大街小巷（Streets and Alleys）"
+
+msgid "Strip"
+msgstr "條帶（Strip）"
+
+msgid "Striptease"
+msgstr "脫衣舞（Striptease）"
+
+msgid "Stronghold"
+msgstr "堡壘（Stronghold）"
+
+msgid "Succession"
+msgstr "繼承（Succession）"
+
+msgid "Sudoku (Level 1)"
+msgstr "數獨・等級1（Sudoku (Level 1)）"
+
+msgid "Sudoku (Level 2)"
+msgstr "數獨・等級2（Sudoku (Level 2)）"
+
+msgid "Sudoku (Level 3)"
+msgstr "數獨・等級3（Sudoku (Level 3)）"
+
+msgid "Sudoku (Level 4)"
+msgstr "數獨・等級4（Sudoku (Level 4)）"
+
+msgid "Suit Elevens"
+msgstr "花色十一（Suit Elevens）"
+
+msgid "Suits Up"
+msgstr "花色向上（Suits Up）"
+
+msgid "Sukis"
+msgstr "蘇基斯（Sukis）"
+
+msgid "Sultan"
+msgstr "蘇丹（Sultan）"
+
+msgid "Sultan +"
+msgstr "蘇丹+（Sultan +）"
+
+msgid "Sultan of Turkey"
+msgstr "土耳其蘇丹（Sultan of Turkey）"
+
+msgid "Sumo"
+msgstr "相撲（Sumo）"
+
+msgid "Sun and Moon"
+msgstr "日與月（Sun and Moon）"
+
+msgid "Sundial"
+msgstr "日晷（Sundial）"
+
+msgid "Super Challenge FreeCell"
+msgstr "超級挑戰新接龍（Super Challenge FreeCell）"
+
+msgid "Super Flower Garden"
+msgstr "超級花園（Super Flower Garden）"
+
+msgid "Super Samuri"
+msgstr "超級武士（Super Samuri）"
+
+msgid "Superior Canfield"
+msgstr "高級坎菲爾德接龍（Superior Canfield）"
+
+msgid "Surprise"
+msgstr "驚喜（Surprise）"
+
+msgid "Surukh"
+msgstr "蘇魯克（Surukh）"
+
+msgid "Sweet Sixteen"
+msgstr "甜蜜十六（Sweet Sixteen）"
+
+msgid "Swiss Patience"
+msgstr "瑞士接龍（Swiss Patience）"
+
+msgid "Tabby Cat"
+msgstr "虎斑貓（Tabby Cat）"
+
+msgid "Taipei"
+msgstr "臺北（Taipei）"
+
+msgid "Take Away"
+msgstr "拿走（Take Away）"
+
+msgid "Take Away 8"
+msgstr "拿走8（Take Away 8）"
+
+msgid "Take Fourteen"
+msgstr "拿走十四（Take Fourteen）"
+
+msgid "Take Ten"
+msgstr "拿走十（Take Ten）"
+
+msgid "Taking Silk"
+msgstr "取絲（Taking Silk）"
+
+msgid "Tam O'Shanter"
+msgstr "坦姆・奧尚特（Tam O'Shanter）"
+
+msgid "Tarantula"
+msgstr "狼蛛（Tarantula）"
+
+msgid "Tasmanian Patience"
+msgstr "塔斯馬尼亞接龍（Tasmanian Patience）"
+
+msgid "Temple 1"
+msgstr "神殿1（Temple 1）"
+
+msgid "Temple 2"
+msgstr "神殿2（Temple 2）"
+
+msgid "Temple 3"
+msgstr "神殿3（Temple 3）"
+
+msgid "Temple 4"
+msgstr "神殿4（Temple 4）"
+
+msgid "Ten Across"
+msgstr "橫排十（Ten Across）"
+
+msgid "Ten Avatars"
+msgstr "十化身（Ten Avatars）"
+
+msgid "Ten Twenty Thirty"
+msgstr "十、二十、三十（Ten Twenty Thirty）"
+
+msgid "Ten by One"
+msgstr "十比一（Ten by One）"
+
+msgid "Tens"
+msgstr "十（Tens）"
+
+msgid "Teotihucan"
+msgstr "特奧蒂瓦坎（Teotihucan）"
+
+msgid "Terrace"
+msgstr "露臺（Terrace）"
+
+msgid "The Bogey"
+msgstr "小妖怪（The Bogey）"
+
+msgid "The Bouquet"
+msgstr "花束（The Bouquet）"
+
+msgid "The Door"
+msgstr "門（The Door）"
+
+msgid "The Familiar"
+msgstr "守護精靈（The Familiar）"
+
+msgid "The Four Continents"
+msgstr "四大洲（The Four Continents）"
+
+msgid "The Garden"
+msgstr "花園（The Garden）"
+
+msgid "The Great Wall"
+msgstr "萬里長城（The Great Wall）"
+
+msgid "The Jolly Roger"
+msgstr "海盜旗（The Jolly Roger）"
+
+msgid "The Last Monarch"
+msgstr "最後的君主（The Last Monarch）"
+
+msgid "The Last Monarch II"
+msgstr "最後的君主II（The Last Monarch II）"
+
+msgid "The Little Corporal"
+msgstr "小下士（The Little Corporal）"
+
+msgid "The Lucky Number"
+msgstr "幸運數字（The Lucky Number）"
+
+msgid "The Magic Seven"
+msgstr "魔法七（The Magic Seven）"
+
+msgid "The Plot"
+msgstr "陰謀（The Plot）"
+
+msgid "The Queen and Her Lad"
+msgstr "皇后與她的少年（The Queen and Her Lad）"
+
+msgid "The Red and the Black"
+msgstr "紅與黑（The Red and the Black）"
+
+msgid "The Reserve"
+msgstr "保留格（The Reserve）"
+
+msgid "The Spark"
+msgstr "火花（The Spark）"
+
+msgid "The Wish"
+msgstr "願望（The Wish）"
+
+msgid "The Wish (Open)"
+msgstr "願望・明牌（The Wish (Open)）"
+
+msgid "Theater"
+msgstr "劇場（Theater）"
+
+msgid "Thieves"
+msgstr "盜賊（Thieves）"
+
+msgid "Thieves of Egypt"
+msgstr "埃及盜賊（Thieves of Egypt）"
+
+msgid "Thirteen Down"
+msgstr "十三向下（Thirteen Down）"
+
+msgid "Thirteen Packs"
+msgstr "十三疊（Thirteen Packs）"
+
+msgid "Thirteen Up"
+msgstr "十三向上（Thirteen Up）"
+
+msgid "Thirteens"
+msgstr "十三（Thirteens）"
+
+msgid "Thirty"
+msgstr "三十（Thirty）"
+
+msgid "Thirty-Nine Steps"
+msgstr "三十九級階梯（Thirty-Nine Steps）"
+
+msgid "Thirty-Six"
+msgstr "三十六（Thirty-Six）"
+
+msgid "Thirty-Six Card Tableau"
+msgstr "三十六張主牌區（Thirty-Six Card Tableau）"
+
+msgid "Thirty-Two Cards"
+msgstr "三十二張牌（Thirty-Two Cards）"
+
+msgid "Thornq"
+msgstr "索恩克（Thornq）"
+
+msgid "Thoughtful"
+msgstr "深思（Thoughtful）"
+
+msgid "Three Blind Mice"
+msgstr "三隻瞎老鼠（Three Blind Mice）"
+
+msgid "Three Card Fan"
+msgstr "三張扇形（Three Card Fan）"
+
+msgid "Three Fir-trees"
+msgstr "三棵冷杉（Three Fir-trees）"
+
+msgid "Three Peaks"
+msgstr "三峰（Three Peaks）"
+
+msgid "Three Peaks (Open)"
+msgstr "三峰・明牌（Three Peaks (Open)）"
+
+msgid "Three Peaks (Scored)"
+msgstr "三峰・計分版（Three Peaks (Scored)）"
+
+msgid "Three Peaks (Scored/Open)"
+msgstr "三峰・計分版／明牌（Three Peaks (Scored/Open)）"
+
+msgid "Three Pharaohs"
+msgstr "三位法老（Three Pharaohs）"
+
+msgid "Three Pirates"
+msgstr "三名海盜（Three Pirates）"
+
+msgid "Three Shuffles and a Draw"
+msgstr "三次洗牌與一次抽牌（Three Shuffles and a Draw）"
+
+msgid "Three Up"
+msgstr "三向上（Three Up）"
+
+msgid "Thumb and Pouch"
+msgstr "拇指與袋子（Thumb and Pouch）"
+
+msgid "Tiger"
+msgstr "老虎（Tiger）"
+
+msgid "Tile Fighter"
+msgstr "磚塊鬥士（Tile Fighter）"
+
+msgid "Tile Puzzle 10x10"
+msgstr "磚塊拼圖10×10（Tile Puzzle 10x10）"
+
+msgid "Tile Puzzle 3x3"
+msgstr "磚塊拼圖3×3（Tile Puzzle 3x3）"
+
+msgid "Tile Puzzle 4x4"
+msgstr "磚塊拼圖4×4（Tile Puzzle 4x4）"
+
+msgid "Tile Puzzle 5x5"
+msgstr "磚塊拼圖5×5（Tile Puzzle 5x5）"
+
+msgid "Tile Puzzle 6x6"
+msgstr "磚塊拼圖6×6（Tile Puzzle 6x6）"
+
+msgid "Tile Puzzle 7x7"
+msgstr "磚塊拼圖7×7（Tile Puzzle 7x7）"
+
+msgid "Tile Puzzle 8x8"
+msgstr "磚塊拼圖8×8（Tile Puzzle 8x8）"
+
+msgid "Tile Puzzle 9x9"
+msgstr "磚塊拼圖9×9（Tile Puzzle 9x9）"
+
+msgid "Tilepiles"
+msgstr "磚塊堆（Tilepiles）"
+
+msgid "Time Tunnel"
+msgstr "時光隧道（Time Tunnel）"
+
+msgid "Tipati"
+msgstr "提帕蒂（Tipati）"
+
+msgid "Toad"
+msgstr "蟾蜍（Toad）"
+
+msgid "Toad in the Hole"
+msgstr "洞中蟾蜍（Toad in the Hole）"
+
+msgid "Tomb"
+msgstr "陵墓（Tomb）"
+
+msgid "Toni"
+msgstr "東尼（Toni）"
+
+msgid "Topsy-Turvy Queens"
+msgstr "顛倒的皇后（Topsy-Turvy Queens）"
+
+msgid "Tornado"
+msgstr "龍捲風（Tornado）"
+
+msgid "Totally Random-Made"
+msgstr "全隨機生成（Totally Random-Made）"
+
+msgid "Tournament"
+msgstr "錦標賽（Tournament）"
+
+msgid "Tours du Alice"
+msgstr "愛麗絲塔樓（Tours du Alice）"
+
+msgid "Tower and Walls"
+msgstr "塔與牆（Tower and Walls）"
+
+msgid "Tower of Babel"
+msgstr "巴別塔（Tower of Babel）"
+
+msgid "Tower of Hanoi"
+msgstr "河內塔（Tower of Hanoi）"
+
+msgid "Tower of Hanoy"
+msgstr "漢諾塔（Tower of Hanoy）"
+
+msgid "Towers"
+msgstr "塔樓群（Towers）"
+
+msgid "Traditional"
+msgstr "傳統（Traditional）"
+
+msgid "Traditional Reviewed"
+msgstr "傳統修訂版（Traditional Reviewed）"
+
+msgid "Trapdoor"
+msgstr "活板門（Trapdoor）"
+
+msgid "Trapdoor Spider"
+msgstr "活板門蜘蛛（Trapdoor Spider）"
+
+msgid "Travellers"
+msgstr "旅行者（Travellers）"
+
+msgid "Treasure Hunt"
+msgstr "尋寶（Treasure Hunt）"
+
+msgid "Treasure Trove"
+msgstr "寶藏（Treasure Trove）"
+
+msgid "Tree of Life"
+msgstr "生命之樹（Tree of Life）"
+
+msgid "Trefoil"
+msgstr "三葉草（Trefoil）"
+
+msgid "Tri Peaks"
+msgstr "三峰（Tri Peaks）"
+
+msgid "Triangle"
+msgstr "三角形（Triangle）"
+
+msgid "Trigon"
+msgstr "三角（Trigon）"
+
+msgid "Trika"
+msgstr "特里卡（Trika）"
+
+msgid "Trillium"
+msgstr "延齡草（Trillium）"
+
+msgid "Triple Alliance"
+msgstr "三重同盟（Triple Alliance）"
+
+msgid "Triple Alliance (2 Decks)"
+msgstr "三重同盟・2副牌（Triple Alliance (2 Decks)）"
+
+msgid "Triple Canfield"
+msgstr "三倍坎菲爾德接龍（Triple Canfield）"
+
+msgid "Triple Easthaven"
+msgstr "三倍伊斯特黑文（Triple Easthaven）"
+
+msgid "Triple FreeCell"
+msgstr "三倍新接龍（Triple FreeCell）"
+
+msgid "Triple Interchange"
+msgstr "三重互換（Triple Interchange）"
+
+msgid "Triple Klondike"
+msgstr "三倍克朗代克接龍（Triple Klondike）"
+
+msgid "Triple Klondike (Draw 3)"
+msgstr "三倍克朗代克接龍・抽3張（Triple Klondike (Draw 3)）"
+
+msgid "Triple Line"
+msgstr "三重線列（Triple Line）"
+
+msgid "Triple Rail"
+msgstr "三重鐵軌（Triple Rail）"
+
+msgid "Triple Russian Solitaire"
+msgstr "三倍俄羅斯接龍（Triple Russian Solitaire）"
+
+msgid "Triple Scorpion"
+msgstr "三倍蠍子接龍（Triple Scorpion）"
+
+msgid "Triple Yukon"
+msgstr "三倍育空接龍（Triple Yukon）"
+
+msgid "Triplets"
+msgstr "三胞胎（Triplets）"
+
+msgid "Troika"
+msgstr "三駕馬車（Troika）"
+
+msgid "Trumps Row"
+msgstr "王牌列（Trumps Row）"
+
+msgid "Trusty Twelve"
+msgstr "可靠的十二（Trusty Twelve）"
+
+msgid "Try Again"
+msgstr "再試一次（Try Again）"
+
+msgid "Turncoats"
+msgstr "叛徒（Turncoats）"
+
+msgid "Tut's Tomb"
+msgstr "圖坦卡門之墓（Tut's Tomb）"
+
+msgid "Tuxedo"
+msgstr "燕尾服（Tuxedo）"
+
+msgid "Tvete's Grandfather"
+msgstr "特韋特的祖父（Tvete's Grandfather）"
+
+msgid "Twelve Sleeping Maids"
+msgstr "十二位沉睡少女（Twelve Sleeping Maids）"
+
+msgid "Twenty"
+msgstr "二十（Twenty）"
+
+msgid "Twilight Zone"
+msgstr "陰陽魔界（Twilight Zone）"
+
+msgid "Twin"
+msgstr "雙生（Twin）"
+
+msgid "Twin Picks"
+msgstr "雙選（Twin Picks）"
+
+msgid "Twin Queens"
+msgstr "雙皇后（Twin Queens）"
+
+msgid "Twin Temples"
+msgstr "雙神殿（Twin Temples）"
+
+msgid "Two Domes"
+msgstr "雙圓頂（Two Domes）"
+
+msgid "Two Familiars"
+msgstr "兩隻守護精靈（Two Familiars）"
+
+msgid "Two Pyramids"
+msgstr "雙金字塔（Two Pyramids）"
+
+msgid "Two Rings"
+msgstr "雙環（Two Rings）"
+
+msgid "Two Squares"
+msgstr "雙方形（Two Squares）"
+
+msgid "Twos"
+msgstr "二（Twos）"
+
+msgid "Uintah"
+msgstr "尤因塔（Uintah）"
+
+msgid "Ukrainian Solitaire"
+msgstr "烏克蘭接龍（Ukrainian Solitaire）"
+
+msgid "Uncle Walter's"
+msgstr "華特叔叔（Uncle Walter's）"
+
+msgid "Under Siege"
+msgstr "被圍攻（Under Siege）"
+
+msgid "Union Square"
+msgstr "聯合廣場（Union Square）"
+
+msgid "Unlimited"
+msgstr "無限制（Unlimited）"
+
+msgid "Unusual"
+msgstr "不尋常（Unusual）"
+
+msgid "Up and Down"
+msgstr "上下（Up and Down）"
+
+msgid "Up and Up"
+msgstr "步步高升（Up and Up）"
+
+msgid "Upside-Down Pyramid"
+msgstr "倒金字塔（Upside-Down Pyramid）"
+
+msgid "Usk"
+msgstr "烏斯克（Usk）"
+
+msgid "Vacancies"
+msgstr "空缺（Vacancies）"
+
+msgid "Vague"
+msgstr "模糊（Vague）"
+
+msgid "Vagues"
+msgstr "瓦格（Vagues）"
+
+msgid "Vajra"
+msgstr "金剛杵（Vajra）"
+
+msgid "Valentine"
+msgstr "情人節（Valentine）"
+
+msgid "Vamana"
+msgstr "筏摩那（Vamana）"
+
+msgid "Vanishing Cross"
+msgstr "消失的十字（Vanishing Cross）"
+
+msgid "Varaha"
+msgstr "筏羅訶（Varaha）"
+
+msgid "Variegated Canfield"
+msgstr "多彩坎菲爾德接龍（Variegated Canfield）"
+
+msgid "Vassal"
+msgstr "封臣（Vassal）"
+
+msgid "Vegas Klondike"
+msgstr "拉斯維加斯克朗代克接龍（Vegas Klondike）"
+
+msgid "Vertical"
+msgstr "垂直（Vertical）"
+
+msgid "Very Big Divorce"
+msgstr "超大離婚（Very Big Divorce）"
+
+msgid "Vi"
+msgstr "維（Vi）"
+
+msgid "Victory Arrow"
+msgstr "勝利之箭（Victory Arrow）"
+
+msgid "Vincent"
+msgstr "文森（Vincent）"
+
+msgid "Vineyard"
+msgstr "葡萄園（Vineyard）"
+
+msgid "Virginia Reel"
+msgstr "維吉尼亞里爾舞（Virginia Reel）"
+
+msgid "Voracious"
+msgstr "貪食（Voracious）"
+
+msgid "Wading Pool"
+msgstr "戲水池（Wading Pool）"
+
+msgid "Wake-Robin"
+msgstr "延齡草（Wake-Robin）"
+
+msgid "Wake-Robin (3 Decks)"
+msgstr "延齡草・3副牌（Wake-Robin (3 Decks)）"
+
+msgid "Wall"
+msgstr "牆（Wall）"
+
+msgid "Waning Moon"
+msgstr "虧月（Waning Moon）"
+
+msgid "Wasatch"
+msgstr "瓦薩奇（Wasatch）"
+
+msgid "Washington's Favorite"
+msgstr "華盛頓的最愛（Washington's Favorite）"
+
+msgid "Wasp"
+msgstr "黃蜂（Wasp）"
+
+msgid "Wasp II"
+msgstr "黃蜂II（Wasp II）"
+
+msgid "Watch"
+msgstr "守望（Watch）"
+
+msgid "Waterfall"
+msgstr "瀑布（Waterfall）"
+
+msgid "Waterloo"
+msgstr "滑鐵盧（Waterloo）"
+
+msgid "Wave"
+msgstr "波浪（Wave）"
+
+msgid "Wave Motion"
+msgstr "波動（Wave Motion）"
+
+msgid "Wavelets"
+msgstr "小波（Wavelets）"
+
+msgid "Waves"
+msgstr "波浪群（Waves）"
+
+msgid "Weavers"
+msgstr "織工（Weavers）"
+
+msgid "Weddings"
+msgstr "婚禮（Weddings）"
+
+msgid "Wedges"
+msgstr "楔形（Wedges）"
+
+msgid "Well"
+msgstr "井（Well）"
+
+msgid "Well 1"
+msgstr "井1（Well 1）"
+
+msgid "Well 2"
+msgstr "井2（Well 2）"
+
+msgid "Westcliff"
+msgstr "西崖（Westcliff）"
+
+msgid "Westhaven"
+msgstr "韋斯特黑文（Westhaven）"
+
+msgid "What a Pyramid"
+msgstr "好一個金字塔（What a Pyramid）"
+
+msgid "Whatever"
+msgstr "隨便（Whatever）"
+
+msgid "Wheatsheaf"
+msgstr "麥束（Wheatsheaf）"
+
+msgid "Wheel of Fortune"
+msgstr "命運之輪（Wheel of Fortune）"
+
+msgid "Whitehead"
+msgstr "懷特黑德（Whitehead）"
+
+msgid "Whitehorse"
+msgstr "白馬（Whitehorse）"
+
+msgid "Wicked"
+msgstr "邪惡（Wicked）"
+
+msgid "Wicker"
+msgstr "柳條（Wicker）"
+
+msgid "Wildcards"
+msgstr "百搭牌（Wildcards）"
+
+msgid "Wildflower"
+msgstr "野花（Wildflower）"
+
+msgid "Will o' the Wisp"
+msgstr "鬼火（Will o' the Wisp）"
+
+msgid "Win"
+msgstr "獲勝（Win）"
+
+msgid "Windmill"
+msgstr "風車（Windmill）"
+
+msgid "Wisteria"
+msgstr "紫藤（Wisteria）"
+
+msgid "Wizard's Castle"
+msgstr "巫師城堡（Wizard's Castle）"
+
+msgid "Wizard's Storeroom"
+msgstr "巫師儲藏室（Wizard's Storeroom）"
+
+msgid "Wolfpack"
+msgstr "狼群（Wolfpack）"
+
+msgid "Wood"
+msgstr "木頭（Wood）"
+
+msgid "X-Files"
+msgstr "X檔案（X-Files）"
+
+msgid "X-Shape"
+msgstr "X形（X-Shape）"
+
+msgid "XV"
+msgstr "十五（XV）"
+
+msgid "Xantia"
+msgstr "桑提亞（Xantia）"
+
+msgid "Xerxes"
+msgstr "薛西斯（Xerxes）"
+
+msgid "Yeast Dough"
+msgstr "酵母麵團（Yeast Dough）"
+
+msgid "Yield"
+msgstr "讓步（Yield）"
+
+msgid "York"
+msgstr "約克（York）"
+
+msgid "Yukon"
+msgstr "育空接龍（Yukon）"
+
+msgid "Yukon Cells"
+msgstr "育空自由格（Yukon Cells）"
+
+msgid "Yukon Kings"
+msgstr "育空國王（Yukon Kings）"
+
+msgid "Yukon Nouveau"
+msgstr "新育空接龍（Yukon Nouveau）"
+
+msgid "Yukonic Plague"
+msgstr "育空瘟疫（Yukonic Plague）"
+
+msgid "Yummy"
+msgstr "美味（Yummy）"
+
+msgid "Zebra"
+msgstr "斑馬（Zebra）"
+
+msgid "Zerline"
+msgstr "澤琳（Zerline）"
+
+msgid "Zerline (3 Decks)"
+msgstr "澤琳・3副牌（Zerline (3 Decks)）"
+
+msgid "Zeus"
+msgstr "宙斯（Zeus）"
+
+msgid "Zigzag"
+msgstr "之字形（Zigzag）"
+
+msgid "Zigzag Course"
+msgstr "之字形路線（Zigzag Course）"
+
+msgid "Zingara"
+msgstr "吉普賽女郎（Zingara）"
+
+msgid "Zodiac"
+msgstr "黃道十二宮（Zodiac）"
