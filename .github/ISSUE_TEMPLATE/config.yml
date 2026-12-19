@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Translation Correction
+    url: https://hosted.weblate.org/projects/pysolfc/
+    about: Issues with incorrect/bad translations should be reported on Weblate.
