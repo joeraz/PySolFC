@@ -8,9 +8,9 @@ msgstr ""
 "Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-16 04:15+0100\n"
-"PO-Revision-Date: 2026-11-29 14:06+0000\n"
-"Last-Translator: bittin1ddc447d824349b2 "
-"<bittin1ddc447d824349b2@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-20 19:14+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/pysolfc/pysolfc-"
 "ui/sv/>\n"
 "Language: sv\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-PySol-Language-Name: Svenska\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/pysolfc.glade:7
 msgid "Game Statistics"
@@ -2293,6 +2293,8 @@ msgid ""
 "LOST\n"
 "\n"
 msgstr ""
+"FÖRLORAT\n"
+"\n"
 
 #: pysollib/games/special/matchthree.py:354
 #, python-format
@@ -5205,21 +5207,19 @@ msgstr "Obegränsat"
 
 #: pysollib/tile/selectgame.py:1014
 msgid "New in"
-msgstr ""
+msgstr "Ny i"
 
 #: pysollib/tile/selectgame.py:1015
-#, fuzzy
-#| msgid "Preset:"
 msgid "Present in"
-msgstr "Förinställning:"
+msgstr "Finns i"
 
 #: pysollib/tile/selectgame.py:1016
 msgid "New since"
-msgstr ""
+msgstr "Ny sedan"
 
 #: pysollib/tile/selectgame.py:1017
 msgid "New since (inclusive)"
-msgstr ""
+msgstr "Ny sedan (inklusive)"
 
 #: pysollib/tile/selectgame.py:1102
 msgid "Check alternate names"
@@ -5301,14 +5301,12 @@ msgid "Tiles list"
 msgstr "Lista över bakgrunder"
 
 #: pysollib/tile/selecttile.py:236 pysollib/tile/selecttile.py:660
-#, fuzzy
-#| msgid "Tiles"
 msgid "Tile"
-msgstr "Bakgrundsmönster"
+msgstr "Upprepa"
 
 #: pysollib/tile/selecttile.py:237
 msgid "Stretch"
-msgstr ""
+msgstr "Sträck ut"
 
 #: pysollib/tile/selecttile.py:247 pysollib/tile/selecttile.py:251
 msgid "Image scaling:"
@@ -5335,10 +5333,8 @@ msgid "Cancel"
 msgstr "Avbryt"
 
 #: pysollib/tile/selecttile.py:490
-#, fuzzy
-#| msgid "All time"
 msgid "All images"
-msgstr "Genom tiderna"
+msgstr "Alla bilder"
 
 #: pysollib/tile/selecttile.py:514
 msgid "The selected file no longer exists."
@@ -5350,15 +5346,15 @@ msgstr "Filen kunde inte importeras."
 
 #: pysollib/tile/selecttile.py:661
 msgid "SD"
-msgstr ""
+msgstr "SD"
 
 #: pysollib/tile/selecttile.py:662
 msgid "HD"
-msgstr ""
+msgstr "HD"
 
 #: pysollib/tile/selecttile.py:663
 msgid "4K"
-msgstr ""
+msgstr "4K"
 
 #: pysollib/tile/solverdialog.py:48 pysollib/ui/tktile/solverdialog.py:60
 msgid "Preset:"
@@ -5374,16 +5370,12 @@ msgid "Use DirectX for sound playing"
 msgstr "Använd DirectX för ljuduppspelning"
 
 #: pysollib/tile/soundoptionsdialog.py:118
-#, fuzzy
-#| msgid "Sample volume"
 msgid "Setup and volume"
-msgstr "Ljudeffekternas volym"
+msgstr "Inställningar och volym"
 
 #: pysollib/tile/soundoptionsdialog.py:121
-#, fuzzy
-#| msgid "Sound enabled"
 msgid "Samples enabled"
-msgstr "Ljud aktiverat"
+msgstr "Ljudsamplingar aktiverade"
 
 #: pysollib/tile/soundoptionsdialog.py:131
 msgid "Sample volume"
@@ -5594,14 +5586,12 @@ msgid "Select name"
 msgstr "Välj namn"
 
 #: pysollib/tk/statusbar.py:156 pysollib/ui/tktile/tkconst.py:83
-#, fuzzy
-#| msgid "Help"
 msgid "Help info"
-msgstr "Hjälp"
+msgstr "Hjälpinformation"
 
 #: pysollib/tk/tkstats.py:512
 msgid "&Reset all..."
-msgstr "&Återställ alla..."
+msgstr "Återställ &alla..."
 
 #: pysollib/tk/tkstats.py:579
 msgid "Session &log..."
@@ -5628,66 +5618,52 @@ msgid "Find card"
 msgstr "Sök kort"
 
 #: pysollib/ui/tktile/gameinfodialog.py:87
-#, fuzzy
-#| msgid "Select name"
 msgid "Short name:"
-msgstr "Välj namn"
+msgstr "Kortnamn:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:88
 msgid "ID:"
-msgstr ""
+msgstr "ID:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:92
-#, fuzzy
-#| msgid "Card"
 msgid "Cards:"
-msgstr "Kort"
+msgstr "Kort:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:96
 msgid "Flags:"
-msgstr ""
+msgstr "Flaggor:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:98
-#, fuzzy
-#| msgid "Rules for this game"
 msgid "Rules filename:"
-msgstr "Regler för det här spelet"
+msgstr "Regelfilens namn:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:99
 msgid "Module:"
-msgstr ""
+msgstr "Modul:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:100
 msgid "Class:"
-msgstr ""
+msgstr "Klass:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:113
-#, fuzzy
-#| msgid "Talon"
 msgid "Talon:"
-msgstr "Talong"
+msgstr "Talong:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:116
-#, fuzzy
-#| msgid "Waste"
 msgid "Waste:"
-msgstr "Slänghög"
+msgstr "Avlägg:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:119
-#, fuzzy
-#| msgid "Foundations"
 msgid "Foundations:"
-msgstr "Grundhögar"
+msgstr "Grundhögar:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:120
 msgid "Rows:"
-msgstr ""
+msgstr "Rader:"
 
 #: pysollib/ui/tktile/gameinfodialog.py:121
-#, fuzzy
-#| msgid "Reserves"
 msgid "Reserves:"
-msgstr "Reserver"
+msgstr "Reserver:"
 
 #: pysollib/ui/tktile/menubar.py:27
 msgid "Icon style"
@@ -5832,7 +5808,7 @@ msgstr "Ta bort &från favoriter"
 
 #: pysollib/ui/tktile/menubar.py:541
 msgid "&Open..."
-msgstr "&Öppna..."
+msgstr "Ö&ppna..."
 
 #: pysollib/ui/tktile/menubar.py:544
 msgid "&Save"
@@ -5860,7 +5836,7 @@ msgstr "&Redigera"
 
 #: pysollib/ui/tktile/menubar.py:573
 msgid "&Undo"
-msgstr "&Ångra"
+msgstr "Å&ngra"
 
 #: pysollib/ui/tktile/menubar.py:576
 msgid "&Redo"
@@ -5953,7 +5929,7 @@ msgstr "&Tips"
 
 #: pysollib/ui/tktile/menubar.py:659
 msgid "Highlight p&iles"
-msgstr "Markera h&ögar"
+msgstr "Markera &högar"
 
 #: pysollib/ui/tktile/menubar.py:662
 msgid "&Find card..."
@@ -6013,7 +5989,7 @@ msgstr "Hjälp&nivå"
 
 #: pysollib/ui/tktile/menubar.py:706
 msgid "Enable &undo"
-msgstr "Aktivera &ångra"
+msgstr "&Aktivera ångra"
 
 #: pysollib/ui/tktile/menubar.py:709
 msgid "Enable &bookmarks"
@@ -6033,7 +6009,7 @@ msgstr "Tillåt tips utan att &förlora"
 
 #: pysollib/ui/tktile/menubar.py:721
 msgid "Enable highlight p&iles"
-msgstr "Aktivera markering av h&ögar"
+msgstr "&Aktivera markering av högar"
 
 #: pysollib/ui/tktile/menubar.py:725
 msgid "Enable highlight &cards"
@@ -6085,7 +6061,7 @@ msgstr "Ta a&utomatiskt bort den första pinnen (i pinspel)"
 
 #: pysollib/ui/tktile/menubar.py:771
 msgid "Lan&guage"
-msgstr "Spr&åk"
+msgstr "&Språk"
 
 #: pysollib/ui/tktile/menubar.py:775
 msgid "&Sound..."
@@ -6097,7 +6073,7 @@ msgstr "Kortstor&lek"
 
 #: pysollib/ui/tktile/menubar.py:782
 msgid "&Increase the card size"
-msgstr "&Öka kortstorleken"
+msgstr "Ö&ka kortstorleken"
 
 #: pysollib/ui/tktile/menubar.py:785
 msgid "&Decrease the card size"
@@ -6105,7 +6081,7 @@ msgstr "&Minska kortstorleken"
 
 #: pysollib/ui/tktile/menubar.py:788
 msgid "&Reset the card size"
-msgstr "&Återställ kortstorleken"
+msgstr "Å&terställ kortstorleken"
 
 #: pysollib/ui/tktile/menubar.py:792
 msgid "&Auto scaling"
@@ -6209,7 +6185,7 @@ msgstr "&Långsamma"
 
 #: pysollib/ui/tktile/menubar.py:879
 msgid "V&ery slow"
-msgstr "Mycket l&ångsamma"
+msgstr "Mycket &långsamma"
 
 #: pysollib/ui/tktile/menubar.py:883
 msgid "&Redeal animation"
@@ -6269,7 +6245,7 @@ msgstr "Stat&usrad"
 
 #: pysollib/ui/tktile/menubar.py:927
 msgid "Othe&r graphics"
-msgstr "&Övrig grafik"
+msgstr "Ö&vrig grafik"
 
 #: pysollib/ui/tktile/menubar.py:949
 msgid "&Help"
@@ -6322,7 +6298,7 @@ msgstr "Spel med &franska kort"
 
 #: pysollib/ui/tktile/menubar.py:1233
 msgid "&Oriental games"
-msgstr "Spel med &österländska kort"
+msgstr "Spel med österländska &kort"
 
 #: pysollib/ui/tktile/menubar.py:1241
 msgid "&Special games"
@@ -6467,29 +6443,23 @@ msgstr "Endast text"
 
 #: pysollib/ui/tktile/tkconst.py:90
 msgid "Arcade"
-msgstr ""
+msgstr "Arkadhall"
 
 #: pysollib/ui/tktile/tkconst.py:91
-#, fuzzy
-#| msgid "Classic Look"
 msgid "Classic"
-msgstr "Klassiskt utseende"
+msgstr "Klassisk"
 
 #: pysollib/ui/tktile/tkconst.py:93
-#, fuzzy
-#| msgid "Wisteria"
 msgid "Material"
-msgstr "Blåregn"
+msgstr "Material"
 
 #: pysollib/ui/tktile/tkconst.py:94
 msgid "Modern"
-msgstr ""
+msgstr "Modern"
 
 #: pysollib/ui/tktile/tkconst.py:95
-#, fuzzy
-#| msgid "Samples"
 msgid "Simple"
-msgstr "Ljudklipp"
+msgstr "Enkel"
 
 #: pysollib/util.py:47
 msgid "black"
