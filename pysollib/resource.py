@@ -137,7 +137,9 @@ class ResourceManager:
         if env:
             for d in os.environ.get(env, "").split(os.pathsep):
                 self._addDir(result, d.strip())
-        for dir in (app.dataloader.dir, app.dn.maint, app.dn.config):
+        dirs = [app.dataloader.dir, app.dn.maint, app.dn.config]
+        dirs.extend(app.opt.additional_data_folders)
+        for dir in dirs:
             if not dir:
                 continue
             dir = os.path.normpath(dir)

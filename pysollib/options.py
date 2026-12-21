@@ -148,6 +148,7 @@ solver_preset = string
 display_win_message = boolean
 language = string
 table_zoom = list
+additional_data_folders = list
 
 [sound_samples]
 move = boolean
@@ -346,6 +347,7 @@ class Options:
         # ('table_zoom', 'list'),
         ('fontscale', 'str'),
         # ('fontsizefactor', 'float'),
+        ('additional_data_folders', 'list')
         ]
 
     def __init__(self):
@@ -443,6 +445,7 @@ class Options:
         self.display_win_message = True
         self.language = ''
         self.table_zoom = [1.0, 0.0, 0.0]
+        self.additional_data_folders = []
         self.fontscale = 'default'        # (kivy,  platform defaults)
         # self.fontsizefactor = 1.0
         # sound
