@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PySolFC 3.7.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 04:15+0100\n"
-"PO-Revision-Date: 2026-12-19 11:57+0000\n"
-"Last-Translator: GENJYU CHIN <p200632978@users.noreply.hosted.weblate.org>\n"
+"POT-Creation-Date: 2026-12-23 22:07+0100\n"
+"PO-Revision-Date: 2026-12-23 21:07+0000\n"
+"Last-Translator: CHIN <p2006@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/pysolfc/pysolfc-ui/zh_Hant/>\n"
 "Language: zh_Hant\n"
@@ -253,7 +253,7 @@ msgid "Tableau large: "
 msgstr "主牌區大字： "
 
 #: data/pysolfc.glade:4127 pysollib/pysolgtk/menubar.py:678
-#: pysollib/ui/tktile/menubar.py:1690
+#: pysollib/ui/tktile/menubar.py:1694
 msgid "Sound settings"
 msgstr "音效設定"
 
@@ -283,8 +283,8 @@ msgid "New game"
 msgstr "新遊戲"
 
 #: pysollib/actions.py:291 pysollib/kivy/menubar.py:2051
-#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1357
-#: pysollib/ui/tktile/menubar.py:1377
+#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1361
+#: pysollib/ui/tktile/menubar.py:1381
 msgid "Select game"
 msgstr "選擇遊戲"
 
@@ -579,7 +579,7 @@ msgstr "找不到遊戲：%(game)s"
 #: pysollib/app.py:661 pysollib/pysolgtk/selectgame.py:325
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectgame.py:513
 #: pysollib/tile/selecttile.py:389 pysollib/tk/selectgame.py:443
-#: pysollib/ui/tktile/menubar.py:565
+#: pysollib/ui/tktile/menubar.py:569
 msgid "&Select"
 msgstr "選擇(&S)"
 
@@ -625,7 +625,7 @@ msgid "&Close"
 msgstr "關閉(&C)"
 
 #: pysollib/app.py:664 pysollib/main.py:66 pysollib/main.py:78
-#: pysollib/main.py:320 pysollib/ui/tktile/menubar.py:559
+#: pysollib/main.py:320 pysollib/ui/tktile/menubar.py:563
 msgid "&Quit"
 msgstr "結束(&Q)"
 
@@ -647,7 +647,7 @@ msgstr "新增(&N)"
 #: pysollib/app.py:666 pysollib/game/__init__.py:2490
 #: pysollib/game/__init__.py:2506 pysollib/game/__init__.py:2514
 #: pysollib/game/__init__.py:2532 pysollib/game/__init__.py:3469
-#: pysollib/ui/tktile/menubar.py:506
+#: pysollib/ui/tktile/menubar.py:510
 msgid "&New game"
 msgstr "新遊戲(&N)"
 
@@ -708,7 +708,7 @@ msgstr "儲存至檔案(&S)"
 
 #: pysollib/app.py:675 pysollib/pysolgtk/tkstats.py:559
 #: pysollib/tile/tkstats.py:724 pysollib/tk/tkstats.py:646
-#: pysollib/ui/tktile/menubar.py:637
+#: pysollib/ui/tktile/menubar.py:641
 msgid "&Statistics..."
 msgstr "統計資料…(&S)"
 
@@ -729,61 +729,61 @@ msgstr "牌組圖樣載入錯誤"
 msgid "Error while loading cardset"
 msgstr "載入牌組圖樣時發生錯誤"
 
-#: pysollib/app.py:991 pysollib/resource.py:221
+#: pysollib/app.py:991 pysollib/resource.py:223
 msgid "French"
 msgstr "法式撲克牌"
 
-#: pysollib/app.py:1000 pysollib/gamedb.py:161 pysollib/resource.py:222
-#: pysollib/resource.py:324
+#: pysollib/app.py:1000 pysollib/gamedb.py:161 pysollib/resource.py:224
+#: pysollib/resource.py:326
 msgid "Hanafuda"
 msgstr "花札"
 
-#: pysollib/app.py:1004 pysollib/gamedb.py:178 pysollib/resource.py:223
-#: pysollib/resource.py:344
+#: pysollib/app.py:1004 pysollib/gamedb.py:178 pysollib/resource.py:225
+#: pysollib/resource.py:346
 msgid "Tarock"
 msgstr "塔羅牌"
 
-#: pysollib/app.py:1008 pysollib/gamedb.py:160 pysollib/resource.py:224
-#: pysollib/resource.py:328
+#: pysollib/app.py:1008 pysollib/gamedb.py:160 pysollib/resource.py:226
+#: pysollib/resource.py:330
 msgid "Mahjongg"
 msgstr "麻將"
 
-#: pysollib/app.py:1012 pysollib/gamedb.py:166 pysollib/resource.py:225
-#: pysollib/resource.py:325
+#: pysollib/app.py:1012 pysollib/gamedb.py:166 pysollib/resource.py:227
+#: pysollib/resource.py:327
 msgid "Hex A Deck"
-msgstr "Hex A Deck"
+msgstr "六角牌組（Hex A Deck）"
 
-#: pysollib/app.py:1016 pysollib/gamedb.py:162 pysollib/resource.py:226
+#: pysollib/app.py:1016 pysollib/gamedb.py:162 pysollib/resource.py:228
 msgid "Mughal Ganjifa"
-msgstr "Mughal Ganjifa"
+msgstr "蒙兀兒甘吉法（Mughal Ganjifa）"
 
-#: pysollib/app.py:1022 pysollib/resource.py:227
+#: pysollib/app.py:1022 pysollib/resource.py:229
 msgid "Navagraha Ganjifa"
-msgstr "Navagraha Ganjifa"
+msgstr "九曜甘吉法（Navagraha Ganjifa）"
 
-#: pysollib/app.py:1027 pysollib/gamedb.py:163 pysollib/resource.py:228
+#: pysollib/app.py:1027 pysollib/gamedb.py:163 pysollib/resource.py:230
 msgid "Dashavatara Ganjifa"
-msgstr "Dashavatara Ganjifa"
+msgstr "十化身甘吉法（Dashavatara Ganjifa）"
 
 #: pysollib/app.py:1031
 msgid "Trump only"
 msgstr "僅主牌"
 
-#: pysollib/app.py:1037 pysollib/resource.py:230 pysollib/resource.py:329
+#: pysollib/app.py:1037 pysollib/resource.py:232 pysollib/resource.py:331
 msgid "Matching"
 msgstr "配對"
 
-#: pysollib/app.py:1041 pysollib/gamedb.py:174 pysollib/resource.py:231
-#: pysollib/resource.py:340
+#: pysollib/app.py:1041 pysollib/gamedb.py:174 pysollib/resource.py:233
+#: pysollib/resource.py:342
 msgid "Puzzle"
 msgstr "益智"
 
-#: pysollib/app.py:1045 pysollib/gamedb.py:167 pysollib/resource.py:232
-#: pysollib/resource.py:327
+#: pysollib/app.py:1045 pysollib/gamedb.py:167 pysollib/resource.py:234
+#: pysollib/resource.py:329
 msgid "Ishido"
 msgstr "伊希多（Ishido）"
 
-#: pysollib/app.py:1050 pysollib/options.py:360
+#: pysollib/app.py:1050 pysollib/options.py:362
 msgid "Unknown"
 msgstr "未知"
 
@@ -1080,7 +1080,7 @@ msgstr ""
 "\n"
 "請回報這個程式錯誤。"
 
-#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2327
+#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2333
 msgid "Save game error"
 msgstr "儲存遊戲錯誤"
 
@@ -1167,7 +1167,7 @@ msgstr "努梅里卡（Numerica）"
 
 #: pysollib/gamedb.py:148
 msgid "Pairing"
-msgstr "Pairing"
+msgstr "配對（Pairing）"
 
 #: pysollib/gamedb.py:149
 msgid "Picture Gallery"
@@ -1211,43 +1211,43 @@ msgstr "四副牌遊戲"
 
 #: pysollib/gamedb.py:165
 msgid "Cribbage"
-msgstr "Cribbage"
+msgstr "克里比奇（Cribbage）"
 
 #: pysollib/gamedb.py:168
 msgid "Lights Out"
-msgstr "Lights Out（關燈遊戲）"
+msgstr "關燈遊戲（Lights Out）"
 
 #: pysollib/gamedb.py:169
 msgid "Match Three"
-msgstr "Match Three（三消）"
+msgstr "三消（Match Three）"
 
-#: pysollib/gamedb.py:170 pysollib/resource.py:332
+#: pysollib/gamedb.py:170 pysollib/resource.py:334
 msgid "Matrix"
-msgstr "Matrix"
+msgstr "矩陣（Matrix）"
 
 #: pysollib/gamedb.py:171
 msgid "Memory"
-msgstr "Memory（記憶配對）"
+msgstr "記憶配對（Memory）"
 
 #: pysollib/gamedb.py:172
 msgid "Pegged"
-msgstr "Pegged"
+msgstr "孔明棋（Pegged）"
 
 #: pysollib/gamedb.py:173
 msgid "Poker"
-msgstr "Poker（撲克）"
+msgstr "撲克（Poker）"
 
 #: pysollib/gamedb.py:175
 msgid "Samegame"
-msgstr "Samegame"
+msgstr "同色消除（Samegame）"
 
 #: pysollib/gamedb.py:176
 msgid "Shisen-Sho"
-msgstr "Shisen-Sho（四川省）"
+msgstr "四川省（Shisen-Sho）"
 
 #: pysollib/gamedb.py:177
 msgid "Sudoku"
-msgstr "Sudoku（數獨）"
+msgstr "數獨（Sudoku）"
 
 #: pysollib/gamedb.py:179
 msgid "Tower of Hanoi"
@@ -1338,7 +1338,7 @@ msgstr "Numerica 類型"
 
 #: pysollib/gamedb.py:221
 msgid "Pairing type"
-msgstr "Pairing 類型"
+msgstr "配對類型"
 
 #: pysollib/gamedb.py:222
 msgid "Picture Gallery type"
@@ -1366,7 +1366,7 @@ msgstr "法式撲克牌類型"
 
 #: pysollib/gamedb.py:242 pysollib/gamedb.py:259 pysollib/gamedb.py:274
 msgid "Ganjifa type"
-msgstr "Ganjifa 類型"
+msgstr "甘吉法類型"
 
 #: pysollib/gamedb.py:246 pysollib/gamedb.py:263 pysollib/gamedb.py:277
 msgid "Hanafuda type"
@@ -1374,7 +1374,7 @@ msgstr "花札類型"
 
 #: pysollib/gamedb.py:248 pysollib/gamedb.py:265 pysollib/gamedb.py:288
 msgid "Hex A Deck type"
-msgstr "Hex A Deck 類型"
+msgstr "六角牌組類型"
 
 #: pysollib/gamedb.py:250 pysollib/gamedb.py:267 pysollib/gamedb.py:306
 msgid "Tarock type"
@@ -1382,47 +1382,47 @@ msgstr "塔羅牌類型"
 
 #: pysollib/gamedb.py:272
 msgid "Dashavatara Ganjifa type"
-msgstr "Dashavatara Ganjifa 類型"
+msgstr "十化身甘吉法類型"
 
 #: pysollib/gamedb.py:279
 msgid "Mughal Ganjifa type"
-msgstr "Mughal Ganjifa 類型"
+msgstr "蒙兀兒甘吉法類型"
 
 #: pysollib/gamedb.py:281
 msgid "Navagraha Ganjifa type"
-msgstr "Navagraha Ganjifa 類型"
+msgstr "九曜甘吉法類型"
 
 #: pysollib/gamedb.py:286
 msgid "Cribbage type"
-msgstr "Cribbage 類型"
+msgstr "克里比奇類型"
 
 #: pysollib/gamedb.py:290
 msgid "Ishido type"
-msgstr "Ishido 類型"
+msgstr "伊希多類型"
 
 #: pysollib/gamedb.py:291
 msgid "Lights Out type"
-msgstr "Lights Out 類型"
+msgstr "關燈遊戲類型"
 
 #: pysollib/gamedb.py:293
 msgid "Match Three type"
-msgstr "Match Three 類型"
+msgstr "三消類型"
 
 #: pysollib/gamedb.py:295
 msgid "Matrix type"
-msgstr "Matrix 類型"
+msgstr "矩陣類型"
 
 #: pysollib/gamedb.py:296
 msgid "Memory type"
-msgstr "Memory 類型"
+msgstr "記憶配對類型"
 
 #: pysollib/gamedb.py:297
 msgid "Pegged type"
-msgstr "Pegged 類型"
+msgstr "孔明棋類型"
 
 #: pysollib/gamedb.py:298
 msgid "Poker type"
-msgstr "Poker 類型"
+msgstr "撲克類型"
 
 #: pysollib/gamedb.py:299
 msgid "Puzzle type"
@@ -1430,19 +1430,19 @@ msgstr "益智類型"
 
 #: pysollib/gamedb.py:301
 msgid "Samegame type"
-msgstr "Samegame 類型"
+msgstr "同色消除類型"
 
 #: pysollib/gamedb.py:303
 msgid "Shisen-Sho type"
-msgstr "Shisen-Sho 類型"
+msgstr "四川省類型"
 
 #: pysollib/gamedb.py:305
 msgid "Sudoku type"
-msgstr "Sudoku 類型"
+msgstr "數獨類型"
 
 #: pysollib/gamedb.py:307
 msgid "Tower of Hanoi type"
-msgstr "Tower of Hanoi 類型"
+msgstr "河內塔類型"
 
 #: pysollib/games/auldlangsyne.py:176 pysollib/games/calculation.py:68
 #: pysollib/games/numerica.py:96 pysollib/games/numerica.py:319
@@ -1850,7 +1850,8 @@ msgstr "臣民。依花色由 9 向下疊至 2，但必須等城堡填滿後才�
 msgid ""
 "Guest Chambers.  A free cell, but only accepts cards of the suit, and only "
 "once the king and queen are in the castle."
-msgstr "客房。這是自由格，但只接受該花色的牌，且必須等 K 與 Q 都進入城堡後才可使用。"
+msgstr ""
+"客房。這是自由格，但只接受該花色的牌，且必須等 K 與 Q 都進入城堡後才可使用。"
 
 #: pysollib/games/moojub.py:280
 msgid "Guest"
@@ -2010,12 +2011,12 @@ msgstr "A"
 #: pysollib/games/special/dashavatara.py:359
 #: pysollib/games/special/mughal.py:261
 msgid "Pradhan"
-msgstr "Pradhan"
+msgstr "大臣（Pradhan）"
 
 #: pysollib/games/special/dashavatara.py:359
 #: pysollib/games/special/mughal.py:261
 msgid "Raja"
-msgstr "Raja"
+msgstr "國王（Raja）"
 
 #: pysollib/games/special/dashavatara.py:360
 #: pysollib/games/special/mughal.py:262 pysollib/kivy/menubar.py:944
@@ -2421,7 +2422,8 @@ msgstr "主牌區。依花色向上或向下疊牌；任何牌面朝上的牌都
 msgid ""
 "Tableau. Build up or down by alternate color, can move any face-up cards "
 "regardless of sequence."
-msgstr "主牌區。紅黑交替，向上或向下疊牌；任何牌面朝上的牌都可移動，不受順序限制。"
+msgstr ""
+"主牌區。紅黑交替，向上或向下疊牌；任何牌面朝上的牌都可移動，不受順序限制。"
 
 #: pysollib/games/yukon.py:303
 msgid ""
@@ -2826,13 +2828,13 @@ msgstr "發出所有牌（Accordion 類型遊戲）"
 
 #: pysollib/kivy/menubar.py:721
 msgid "Auto-remove first card (in Pegged games)"
-msgstr "自動移除第一張牌（Pegged 遊戲）"
+msgstr "自動移除第一張牌（孔明棋遊戲）"
 
 #: pysollib/kivy/menubar.py:731
 msgid "Language"
 msgstr "語言"
 
-#: pysollib/kivy/menubar.py:734 pysollib/ui/tktile/menubar.py:161
+#: pysollib/kivy/menubar.py:734 pysollib/ui/tktile/menubar.py:165
 msgid "Default (System)"
 msgstr "預設（系統）"
 
@@ -3036,7 +3038,7 @@ msgstr "標示合法步法"
 msgid "Negative cards bottom"
 msgstr "反轉空牌堆底圖色彩"
 
-#: pysollib/kivy/menubar.py:1093 pysollib/ui/tktile/menubar.py:847
+#: pysollib/kivy/menubar.py:1093 pysollib/ui/tktile/menubar.py:851
 msgid "Shrink face-down cards"
 msgstr "縮小牌面朝下的牌"
 
@@ -3192,7 +3194,7 @@ msgstr "關於 %s…"
 msgid "Menu"
 msgstr "選單"
 
-#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1298
+#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1302
 msgid "<none>"
 msgstr "<無>"
 
@@ -3209,13 +3211,13 @@ msgid "Assists"
 msgstr "輔助功能"
 
 #: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:491
-#: pysollib/ui/tktile/menubar.py:1511
+#: pysollib/ui/tktile/menubar.py:1515
 #, python-format
 msgid "%s files"
 msgstr "%s 檔案"
 
 #: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:493
-#: pysollib/ui/tktile/menubar.py:1512
+#: pysollib/ui/tktile/menubar.py:1516
 msgid "All files"
 msgstr "所有檔案"
 
@@ -3227,11 +3229,11 @@ msgstr "正在從以下位置載入遊戲："
 msgid "game saved to:"
 msgstr "遊戲已儲存至："
 
-#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1977
+#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1983
 msgid "Note"
 msgstr "注意"
 
-#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1978
+#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1984
 #, python-format
 msgid ""
 "These settings will take effect\n"
@@ -3251,7 +3253,7 @@ msgstr "載入(&L)"
 msgid "Select cardset"
 msgstr "選擇牌組圖樣"
 
-#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2313
+#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2319
 msgid "Solitaire Wizard"
 msgstr "接龍精靈"
 
@@ -3563,7 +3565,7 @@ msgid "New"
 msgstr "新遊戲"
 
 #: pysollib/kivy/toolbar.py:243 pysollib/tile/toolbar.py:177
-#: pysollib/tk/toolbar.py:186 pysollib/ui/tktile/menubar.py:582
+#: pysollib/tk/toolbar.py:186 pysollib/ui/tktile/menubar.py:586
 msgid "Restart"
 msgstr "重新開始"
 
@@ -3784,7 +3786,7 @@ msgstr "開啟遊戲"
 msgid "Save Game"
 msgstr "儲存遊戲"
 
-#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2066
+#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2072
 msgid "Select table background"
 msgstr "選擇桌面背景"
 
@@ -4280,327 +4282,327 @@ msgstr "本局遊戲總步數： "
 msgid "Hints: "
 msgstr "提示次數： "
 
-#: pysollib/resource.py:206
+#: pysollib/resource.py:208
 msgid "French type (52-54 cards)"
 msgstr "法式撲克牌類型（52–54 張牌）"
 
-#: pysollib/resource.py:207
+#: pysollib/resource.py:209
 msgid "Hanafuda type (48 cards)"
 msgstr "花札類型（48 張牌）"
 
-#: pysollib/resource.py:208
+#: pysollib/resource.py:210
 msgid "Tarock type (78 cards)"
 msgstr "塔羅牌類型（78 張牌）"
 
-#: pysollib/resource.py:209
+#: pysollib/resource.py:211
 msgid "Mahjongg type (42 tiles)"
 msgstr "麻將類型（42 張牌）"
 
-#: pysollib/resource.py:210
-msgid "Hex A Deck type (68 cards)"
-msgstr "Hex A Deck 類型（68 張牌）"
-
-#: pysollib/resource.py:211
-msgid "Mughal Ganjifa type (96 cards)"
-msgstr "Mughal Ganjifa 類型（96 張牌）"
-
 #: pysollib/resource.py:212
-msgid "Navagraha Ganjifa type (108 cards)"
-msgstr "Navagraha Ganjifa 類型（108 張牌）"
+msgid "Hex A Deck type (68 cards)"
+msgstr "六角牌組類型（68 張牌）"
 
 #: pysollib/resource.py:213
-msgid "Dashavatara Ganjifa type (120 cards)"
-msgstr "Dashavatara Ganjifa 類型（120 張牌）"
+msgid "Mughal Ganjifa type (96 cards)"
+msgstr "蒙兀兒甘吉法類型（96 張牌）"
 
 #: pysollib/resource.py:214
+msgid "Navagraha Ganjifa type (108 cards)"
+msgstr "九曜甘吉法類型（108 張牌）"
+
+#: pysollib/resource.py:215
+msgid "Dashavatara Ganjifa type (120 cards)"
+msgstr "十化身甘吉法類型（120 張牌）"
+
+#: pysollib/resource.py:216
 msgid "Trumps only type (variable cards)"
 msgstr "僅主牌類型（牌張數可變）"
 
-#: pysollib/resource.py:215
+#: pysollib/resource.py:217
 msgid "Matching type (variable cards)"
 msgstr "配對類型（牌張數可變）"
 
-#: pysollib/resource.py:216
+#: pysollib/resource.py:218
 msgid "Puzzle type (variable pieces)"
 msgstr "益智類型（拼片數可變）"
 
-#: pysollib/resource.py:217
+#: pysollib/resource.py:219
 msgid "Ishido type (36 tiles)"
-msgstr "Ishido 類型（36 張牌）"
+msgstr "伊希多類型（36 張牌）"
 
-#: pysollib/resource.py:229
+#: pysollib/resource.py:231
 msgid "Trumps only"
 msgstr "僅主牌"
 
-#: pysollib/resource.py:236
+#: pysollib/resource.py:238
 msgid "No Jokers"
 msgstr "無鬼牌"
 
-#: pysollib/resource.py:236
+#: pysollib/resource.py:238
 msgid "Joker Deck"
 msgstr "鬼牌牌組"
 
-#: pysollib/resource.py:237
+#: pysollib/resource.py:239
 msgid "3x3"
 msgstr "3x3"
 
-#: pysollib/resource.py:238
+#: pysollib/resource.py:240
 msgid "4x4"
 msgstr "4x4"
 
-#: pysollib/resource.py:239
+#: pysollib/resource.py:241
 msgid "5x5"
 msgstr "5x5"
 
-#: pysollib/resource.py:240
+#: pysollib/resource.py:242
 msgid "6x6"
 msgstr "6x6"
 
-#: pysollib/resource.py:241
+#: pysollib/resource.py:243
 msgid "7x7"
 msgstr "7x7"
 
-#: pysollib/resource.py:242
+#: pysollib/resource.py:244
 msgid "8x8"
 msgstr "8x8"
 
-#: pysollib/resource.py:243
+#: pysollib/resource.py:245
 msgid "9x9"
 msgstr "9x9"
 
-#: pysollib/resource.py:244
+#: pysollib/resource.py:246
 msgid "10x10"
 msgstr "10x10"
 
-#: pysollib/resource.py:309
+#: pysollib/resource.py:311
 msgid "Abstract"
 msgstr "抽象（Abstract）"
 
-#: pysollib/resource.py:310
+#: pysollib/resource.py:312
 msgid "Adult"
 msgstr "成人"
 
-#: pysollib/resource.py:311
+#: pysollib/resource.py:313
 msgid "Animals"
 msgstr "動物"
 
-#: pysollib/resource.py:312
+#: pysollib/resource.py:314
 msgid "Anime"
 msgstr "動畫"
 
-#: pysollib/resource.py:313
+#: pysollib/resource.py:315
 msgid "Art"
 msgstr "藝術"
 
-#: pysollib/resource.py:314
+#: pysollib/resource.py:316
 msgid "Cartoons"
 msgstr "卡通"
 
-#: pysollib/resource.py:315
+#: pysollib/resource.py:317
 msgid "Children"
 msgstr "兒童"
 
-#: pysollib/resource.py:316
+#: pysollib/resource.py:318
 msgid "Classic Look"
 msgstr "經典外觀"
 
-#: pysollib/resource.py:317
+#: pysollib/resource.py:319
 msgid "Collectors"
 msgstr "收藏家"
 
-#: pysollib/resource.py:318
+#: pysollib/resource.py:320
 msgid "Computers"
 msgstr "電腦"
 
-#: pysollib/resource.py:319
+#: pysollib/resource.py:321
 msgid "Divination"
 msgstr "占卜"
 
-#: pysollib/resource.py:320
+#: pysollib/resource.py:322
 msgid "Engines"
 msgstr "引擎"
 
-#: pysollib/resource.py:321
+#: pysollib/resource.py:323
 msgid "Fantasy"
 msgstr "奇幻"
 
-#: pysollib/resource.py:322
+#: pysollib/resource.py:324
 msgid "Four Color"
 msgstr "四色"
 
-#: pysollib/resource.py:323
+#: pysollib/resource.py:325
 msgid "Ganjifa"
-msgstr "Ganjifa"
+msgstr "甘吉法（Ganjifa）"
 
-#: pysollib/resource.py:326
+#: pysollib/resource.py:328
 msgid "Holiday"
 msgstr "節日"
 
-#: pysollib/resource.py:330
+#: pysollib/resource.py:332
 msgid "Monochrome"
 msgstr "單色"
 
-#: pysollib/resource.py:331
+#: pysollib/resource.py:333
 msgid "Movies"
 msgstr "電影"
 
-#: pysollib/resource.py:333
+#: pysollib/resource.py:335
 msgid "Music"
 msgstr "音樂"
 
-#: pysollib/resource.py:334
+#: pysollib/resource.py:336
 msgid "Nature"
 msgstr "自然"
 
-#: pysollib/resource.py:335
+#: pysollib/resource.py:337
 msgid "Operating Systems"
 msgstr "作業系統"
 
-#: pysollib/resource.py:336
+#: pysollib/resource.py:338
 msgid "People"
 msgstr "人物"
 
-#: pysollib/resource.py:337
+#: pysollib/resource.py:339
 msgid "Places"
 msgstr "地點"
 
-#: pysollib/resource.py:338
+#: pysollib/resource.py:340
 msgid "Plain"
 msgstr "素面"
 
-#: pysollib/resource.py:339
+#: pysollib/resource.py:341
 msgid "Products"
 msgstr "產品"
 
-#: pysollib/resource.py:341
+#: pysollib/resource.py:343
 msgid "Round Cardsets"
 msgstr "圓形牌組圖樣"
 
-#: pysollib/resource.py:342
+#: pysollib/resource.py:344
 msgid "Science Fiction"
 msgstr "科幻"
 
-#: pysollib/resource.py:343
+#: pysollib/resource.py:345
 msgid "Sports"
 msgstr "運動"
 
-#: pysollib/resource.py:345
+#: pysollib/resource.py:347
 msgid "Vehicles"
 msgstr "交通工具"
 
-#: pysollib/resource.py:346
+#: pysollib/resource.py:348
 msgid "Video Games"
 msgstr "電子遊戲"
 
-#: pysollib/resource.py:351
+#: pysollib/resource.py:353
 msgid "Australia"
 msgstr "澳洲"
 
-#: pysollib/resource.py:352
+#: pysollib/resource.py:354
 msgid "Austria"
 msgstr "奧地利"
 
-#: pysollib/resource.py:353
+#: pysollib/resource.py:355
 msgid "Belgium"
 msgstr "比利時"
 
-#: pysollib/resource.py:354
+#: pysollib/resource.py:356
 msgid "Canada"
 msgstr "加拿大"
 
-#: pysollib/resource.py:355
+#: pysollib/resource.py:357
 msgid "China"
 msgstr "中國"
 
-#: pysollib/resource.py:356
+#: pysollib/resource.py:358
 msgid "Czech Republic"
 msgstr "捷克共和國"
 
-#: pysollib/resource.py:357
+#: pysollib/resource.py:359
 msgid "Denmark"
 msgstr "丹麥"
 
-#: pysollib/resource.py:358
+#: pysollib/resource.py:360
 msgid "England"
 msgstr "英格蘭"
 
-#: pysollib/resource.py:359
+#: pysollib/resource.py:361
 msgid "France"
 msgstr "法國"
 
-#: pysollib/resource.py:360
+#: pysollib/resource.py:362
 msgid "Germany"
 msgstr "德國"
 
-#: pysollib/resource.py:361
+#: pysollib/resource.py:363
 msgid "Great Britain"
 msgstr "大不列顛"
 
-#: pysollib/resource.py:362
+#: pysollib/resource.py:364
 msgid "Hungary"
 msgstr "匈牙利"
 
-#: pysollib/resource.py:363
+#: pysollib/resource.py:365
 msgid "India"
 msgstr "印度"
 
-#: pysollib/resource.py:364
+#: pysollib/resource.py:366
 msgid "Italy"
 msgstr "義大利"
 
-#: pysollib/resource.py:365
+#: pysollib/resource.py:367
 msgid "Japan"
 msgstr "日本（Japan）"
 
-#: pysollib/resource.py:366
+#: pysollib/resource.py:368
 msgid "Netherlands"
 msgstr "荷蘭"
 
-#: pysollib/resource.py:367
+#: pysollib/resource.py:369
 msgid "Portugal"
 msgstr "葡萄牙"
 
-#: pysollib/resource.py:368
+#: pysollib/resource.py:370
 msgid "Russia"
 msgstr "俄羅斯"
 
-#: pysollib/resource.py:369
+#: pysollib/resource.py:371
 msgid "Spain"
 msgstr "西班牙"
 
-#: pysollib/resource.py:370
+#: pysollib/resource.py:372
 msgid "Sweden"
 msgstr "瑞典"
 
-#: pysollib/resource.py:371
+#: pysollib/resource.py:373
 msgid "Switzerland"
 msgstr "瑞士"
 
-#: pysollib/resource.py:372
+#: pysollib/resource.py:374
 msgid "USA"
 msgstr "美國"
 
-#: pysollib/resource.py:393
+#: pysollib/resource.py:395
 msgid "Tiny"
 msgstr "極小"
 
-#: pysollib/resource.py:394
+#: pysollib/resource.py:396
 msgid "Small"
 msgstr "小"
 
-#: pysollib/resource.py:396
+#: pysollib/resource.py:398
 msgid "Large"
 msgstr "大"
 
-#: pysollib/resource.py:397
+#: pysollib/resource.py:399
 msgid "Extra Large"
 msgstr "特大"
 
-#: pysollib/resource.py:398
+#: pysollib/resource.py:400
 msgid "Hi-Res"
 msgstr "高解析度"
 
-#: pysollib/resource.py:666
+#: pysollib/resource.py:668
 #, python-format
 msgid "With %(cards)d or more cards)"
 msgstr "使用 %(cards)d 張或更多牌）"
@@ -5638,618 +5640,618 @@ msgstr "重新發牌圖示(&R)"
 msgid "&Tree icons"
 msgstr "樹狀圖示(&T)"
 
-#: pysollib/ui/tktile/menubar.py:175
+#: pysollib/ui/tktile/menubar.py:179
 msgid "R&esampling"
 msgstr "重新取樣(&E)"
 
-#: pysollib/ui/tktile/menubar.py:177
+#: pysollib/ui/tktile/menubar.py:181
 msgid "&Nearest Neighbor"
 msgstr "最近鄰插值(&N)"
 
-#: pysollib/ui/tktile/menubar.py:182
+#: pysollib/ui/tktile/menubar.py:186
 msgid "&Bilinear"
 msgstr "雙線性插值(&B)"
 
-#: pysollib/ui/tktile/menubar.py:187
+#: pysollib/ui/tktile/menubar.py:191
 msgid "B&icubic"
 msgstr "雙三次插值(&I)"
 
-#: pysollib/ui/tktile/menubar.py:192
+#: pysollib/ui/tktile/menubar.py:196
 msgid "&Lanczos"
 msgstr "Lanczos(&L)"
 
-#: pysollib/ui/tktile/menubar.py:197
+#: pysollib/ui/tktile/menubar.py:201
 msgid "&Antialiasing"
 msgstr "消除鋸齒(&A)"
 
-#: pysollib/ui/tktile/menubar.py:202
+#: pysollib/ui/tktile/menubar.py:206
 msgid "B&ox"
 msgstr "Box(&O)"
 
-#: pysollib/ui/tktile/menubar.py:207
+#: pysollib/ui/tktile/menubar.py:211
 msgid "&Hamming"
 msgstr "Hamming(&H)"
 
-#: pysollib/ui/tktile/menubar.py:502
+#: pysollib/ui/tktile/menubar.py:506
 #, python-format
 msgid "&About %s"
 msgstr "關於 %s(&A)"
 
-#: pysollib/ui/tktile/menubar.py:504
+#: pysollib/ui/tktile/menubar.py:508
 msgid "&File"
 msgstr "檔案(&F)"
 
-#: pysollib/ui/tktile/menubar.py:507
+#: pysollib/ui/tktile/menubar.py:511
 msgid "R&ecent games"
 msgstr "最近玩過的遊戲(&E)"
 
-#: pysollib/ui/tktile/menubar.py:510
+#: pysollib/ui/tktile/menubar.py:514
 msgid "Select &random game"
 msgstr "隨機選擇遊戲(&R)"
 
-#: pysollib/ui/tktile/menubar.py:512
+#: pysollib/ui/tktile/menubar.py:516
 msgid "&All games"
 msgstr "所有遊戲(&A)"
 
-#: pysollib/ui/tktile/menubar.py:516
+#: pysollib/ui/tktile/menubar.py:520
 msgid "&Games played"
 msgstr "已玩過的遊戲(&G)"
 
-#: pysollib/ui/tktile/menubar.py:519
+#: pysollib/ui/tktile/menubar.py:523
 msgid "Games played and &won"
 msgstr "已玩過且獲勝的遊戲(&W)"
 
-#: pysollib/ui/tktile/menubar.py:522
+#: pysollib/ui/tktile/menubar.py:526
 msgid "Games played and &not won"
 msgstr "已玩過但未獲勝的遊戲(&N)"
 
-#: pysollib/ui/tktile/menubar.py:525
+#: pysollib/ui/tktile/menubar.py:529
 msgid "Games not &played"
 msgstr "尚未玩過的遊戲(&P)"
 
-#: pysollib/ui/tktile/menubar.py:528
+#: pysollib/ui/tktile/menubar.py:532
 msgid "Select game by nu&mber..."
 msgstr "依編號選擇遊戲…(&M)"
 
-#: pysollib/ui/tktile/menubar.py:531
+#: pysollib/ui/tktile/menubar.py:535
 msgid "Next game by num&ber"
 msgstr "依編號選擇下一款遊戲(&B)"
 
-#: pysollib/ui/tktile/menubar.py:534
+#: pysollib/ui/tktile/menubar.py:538
 msgid "Fa&vorite games"
 msgstr "我的最愛遊戲(&V)"
 
-#: pysollib/ui/tktile/menubar.py:535
+#: pysollib/ui/tktile/menubar.py:539
 msgid "A&dd to favorites"
 msgstr "加入我的最愛(&D)"
 
-#: pysollib/ui/tktile/menubar.py:537
+#: pysollib/ui/tktile/menubar.py:541
 msgid "Remove &from favorites"
 msgstr "從我的最愛移除(&F)"
 
-#: pysollib/ui/tktile/menubar.py:541
+#: pysollib/ui/tktile/menubar.py:545
 msgid "&Open..."
 msgstr "開啟…(&O)"
 
-#: pysollib/ui/tktile/menubar.py:544
+#: pysollib/ui/tktile/menubar.py:548
 msgid "&Save"
 msgstr "儲存(&S)"
 
-#: pysollib/ui/tktile/menubar.py:546
+#: pysollib/ui/tktile/menubar.py:550
 msgid "Save &as..."
 msgstr "另存新檔…(&A)"
 
-#: pysollib/ui/tktile/menubar.py:548
+#: pysollib/ui/tktile/menubar.py:552
 msgid "E&xport current layout..."
 msgstr "匯出目前版面…(&X)"
 
-#: pysollib/ui/tktile/menubar.py:551
+#: pysollib/ui/tktile/menubar.py:555
 msgid "&Import starting layout..."
 msgstr "匯入起始版面…(&I)"
 
-#: pysollib/ui/tktile/menubar.py:555
+#: pysollib/ui/tktile/menubar.py:559
 msgid "&Hold and quit"
 msgstr "保留並結束(&H)"
 
-#: pysollib/ui/tktile/menubar.py:571
+#: pysollib/ui/tktile/menubar.py:575
 msgid "&Edit"
 msgstr "編輯(&E)"
 
-#: pysollib/ui/tktile/menubar.py:573
+#: pysollib/ui/tktile/menubar.py:577
 msgid "&Undo"
 msgstr "復原(&U)"
 
-#: pysollib/ui/tktile/menubar.py:576
+#: pysollib/ui/tktile/menubar.py:580
 msgid "&Redo"
 msgstr "重做(&R)"
 
-#: pysollib/ui/tktile/menubar.py:578
+#: pysollib/ui/tktile/menubar.py:582
 msgid "Redo &all"
 msgstr "全部重做(&A)"
 
-#: pysollib/ui/tktile/menubar.py:585
+#: pysollib/ui/tktile/menubar.py:589
 msgid "&Replay"
 msgstr "重播(&R)"
 
-#: pysollib/ui/tktile/menubar.py:589
+#: pysollib/ui/tktile/menubar.py:593
 msgid "&Set bookmark"
 msgstr "設定書籤(&S)"
 
-#: pysollib/ui/tktile/menubar.py:591 pysollib/ui/tktile/menubar.py:597
+#: pysollib/ui/tktile/menubar.py:595 pysollib/ui/tktile/menubar.py:601
 #, python-format
 msgid "Bookmark %d"
 msgstr "書籤 %d"
 
-#: pysollib/ui/tktile/menubar.py:595
+#: pysollib/ui/tktile/menubar.py:599
 msgid "Go&to bookmark"
 msgstr "前往書籤(&T)"
 
-#: pysollib/ui/tktile/menubar.py:603
+#: pysollib/ui/tktile/menubar.py:607
 msgid "&Clear bookmarks"
 msgstr "清除書籤(&C)"
 
-#: pysollib/ui/tktile/menubar.py:608
+#: pysollib/ui/tktile/menubar.py:612
 msgid "Solitaire &Wizard..."
 msgstr "接龍精靈…(&W)"
 
-#: pysollib/ui/tktile/menubar.py:611
+#: pysollib/ui/tktile/menubar.py:615
 msgid "&Edit current game..."
 msgstr "編輯目前的遊戲…(&E)"
 
-#: pysollib/ui/tktile/menubar.py:614
+#: pysollib/ui/tktile/menubar.py:618
 msgid "&Delete current game"
 msgstr "刪除目前的遊戲(&D)"
 
-#: pysollib/ui/tktile/menubar.py:617
+#: pysollib/ui/tktile/menubar.py:621
 msgid "&Game"
 msgstr "遊戲(&G)"
 
-#: pysollib/ui/tktile/menubar.py:619
+#: pysollib/ui/tktile/menubar.py:623
 msgid "&Deal cards"
 msgstr "發牌(&D)"
 
-#: pysollib/ui/tktile/menubar.py:622
+#: pysollib/ui/tktile/menubar.py:626
 msgid "&Auto drop"
 msgstr "自動落牌(&A)"
 
-#: pysollib/ui/tktile/menubar.py:625
+#: pysollib/ui/tktile/menubar.py:629
 msgid "Shu&ffle tiles"
 msgstr "洗牌（牌磚）(&F)"
 
-#: pysollib/ui/tktile/menubar.py:628
+#: pysollib/ui/tktile/menubar.py:632
 msgid "&Pause"
 msgstr "暫停(&P)"
 
-#: pysollib/ui/tktile/menubar.py:634
+#: pysollib/ui/tktile/menubar.py:638
 msgid "S&tatus..."
 msgstr "狀態…(&T)"
 
-#: pysollib/ui/tktile/menubar.py:640
+#: pysollib/ui/tktile/menubar.py:644
 msgid "Log..."
 msgstr "紀錄…"
 
-#: pysollib/ui/tktile/menubar.py:644
+#: pysollib/ui/tktile/menubar.py:648
 msgid "D&emo statistics..."
 msgstr "示範統計資料…(&E)"
 
-#: pysollib/ui/tktile/menubar.py:647
+#: pysollib/ui/tktile/menubar.py:651
 msgid "Demo log..."
 msgstr "示範紀錄…"
 
-#: pysollib/ui/tktile/menubar.py:651
+#: pysollib/ui/tktile/menubar.py:655
 msgid "&Comments..."
 msgstr "註解…(&C)"
 
-#: pysollib/ui/tktile/menubar.py:654
+#: pysollib/ui/tktile/menubar.py:658
 msgid "&Assist"
 msgstr "輔助(&A)"
 
-#: pysollib/ui/tktile/menubar.py:656
+#: pysollib/ui/tktile/menubar.py:660
 msgid "&Hint"
 msgstr "提示(&H)"
 
-#: pysollib/ui/tktile/menubar.py:659
+#: pysollib/ui/tktile/menubar.py:663
 msgid "Highlight p&iles"
 msgstr "醒目提示牌堆(&I)"
 
-#: pysollib/ui/tktile/menubar.py:662
+#: pysollib/ui/tktile/menubar.py:666
 msgid "&Find card..."
 msgstr "尋找牌…(&F)"
 
-#: pysollib/ui/tktile/menubar.py:665
+#: pysollib/ui/tktile/menubar.py:669
 msgid "Sh&ow full picture..."
 msgstr "顯示完整圖片…(&O)"
 
-#: pysollib/ui/tktile/menubar.py:669
+#: pysollib/ui/tktile/menubar.py:673
 msgid "&Demo"
 msgstr "示範(&D)"
 
-#: pysollib/ui/tktile/menubar.py:672
+#: pysollib/ui/tktile/menubar.py:676
 msgid "Demo (&all games)"
 msgstr "示範（所有遊戲）(&A)"
 
-#: pysollib/ui/tktile/menubar.py:675 pysollib/ui/tktile/menubar.py:677
+#: pysollib/ui/tktile/menubar.py:679 pysollib/ui/tktile/menubar.py:681
 msgid "&Solver..."
 msgstr "求解器…(&S)"
 
-#: pysollib/ui/tktile/menubar.py:680
+#: pysollib/ui/tktile/menubar.py:684
 msgid "&Piles description"
 msgstr "牌堆說明(&P)"
 
-#: pysollib/ui/tktile/menubar.py:686
+#: pysollib/ui/tktile/menubar.py:690
 msgid "&Options"
 msgstr "選項(&O)"
 
-#: pysollib/ui/tktile/menubar.py:688
+#: pysollib/ui/tktile/menubar.py:692
 msgid "&Player options..."
 msgstr "玩家選項…(&P)"
 
-#: pysollib/ui/tktile/menubar.py:690
+#: pysollib/ui/tktile/menubar.py:694
 msgid "&Automatic play"
 msgstr "自動遊玩(&A)"
 
-#: pysollib/ui/tktile/menubar.py:692
+#: pysollib/ui/tktile/menubar.py:696
 msgid "Auto &face-up"
 msgstr "自動翻開牌面(&F)"
 
-#: pysollib/ui/tktile/menubar.py:695
+#: pysollib/ui/tktile/menubar.py:699
 msgid "A&uto drop"
 msgstr "自動落牌(&U)"
 
-#: pysollib/ui/tktile/menubar.py:698
+#: pysollib/ui/tktile/menubar.py:702
 msgid "Auto &deal"
 msgstr "自動發牌(&D)"
 
-#: pysollib/ui/tktile/menubar.py:702
+#: pysollib/ui/tktile/menubar.py:706
 msgid "&Quick play"
 msgstr "快速遊玩(&Q)"
 
-#: pysollib/ui/tktile/menubar.py:704
+#: pysollib/ui/tktile/menubar.py:708
 msgid "Assist &level"
 msgstr "輔助程度(&L)"
 
-#: pysollib/ui/tktile/menubar.py:706
+#: pysollib/ui/tktile/menubar.py:710
 msgid "Enable &undo"
 msgstr "啟用復原(&U)"
 
-#: pysollib/ui/tktile/menubar.py:709
+#: pysollib/ui/tktile/menubar.py:713
 msgid "Enable &bookmarks"
 msgstr "啟用書籤(&B)"
 
-#: pysollib/ui/tktile/menubar.py:712
+#: pysollib/ui/tktile/menubar.py:716
 msgid "Enable &hint"
 msgstr "啟用提示(&H)"
 
-#: pysollib/ui/tktile/menubar.py:715
+#: pysollib/ui/tktile/menubar.py:719
 msgid "Enable shu&ffle"
 msgstr "啟用洗牌(&F)"
 
-#: pysollib/ui/tktile/menubar.py:718
+#: pysollib/ui/tktile/menubar.py:722
 msgid "Free hin&ts"
 msgstr "免費提示(&T)"
 
-#: pysollib/ui/tktile/menubar.py:721
+#: pysollib/ui/tktile/menubar.py:725
 msgid "Enable highlight p&iles"
 msgstr "啟用醒目提示牌堆(&I)"
 
-#: pysollib/ui/tktile/menubar.py:725
+#: pysollib/ui/tktile/menubar.py:729
 msgid "Enable highlight &cards"
 msgstr "啟用醒目提示牌(&C)"
 
-#: pysollib/ui/tktile/menubar.py:729
+#: pysollib/ui/tktile/menubar.py:733
 msgid "Enable highlight same &rank/suit"
 msgstr "啟用醒目提示相同點數／花色(&R)"
 
-#: pysollib/ui/tktile/menubar.py:733
+#: pysollib/ui/tktile/menubar.py:737
 msgid "Enable face-down &peek"
 msgstr "啟用偷看牌面朝下的牌(&P)"
 
-#: pysollib/ui/tktile/menubar.py:737
+#: pysollib/ui/tktile/menubar.py:741
 msgid "Highlight &no matching"
 msgstr "醒目提示無配對的牌(&N)"
 
-#: pysollib/ui/tktile/menubar.py:741
+#: pysollib/ui/tktile/menubar.py:745
 msgid "Stuc&k notification"
 msgstr "卡住時通知(&K)"
 
-#: pysollib/ui/tktile/menubar.py:745
+#: pysollib/ui/tktile/menubar.py:749
 msgid "&Game-specific options"
 msgstr "遊戲專屬選項(&G)"
 
-#: pysollib/ui/tktile/menubar.py:747
+#: pysollib/ui/tktile/menubar.py:751
 msgid "&Show removed tiles (in Mahjongg games)"
 msgstr "顯示已移除的牌（麻將遊戲）(&S)"
 
-#: pysollib/ui/tktile/menubar.py:751
+#: pysollib/ui/tktile/menubar.py:755
 msgid "Show hint &arrow (in Shisen-Sho games)"
 msgstr "顯示提示箭頭（四川省遊戲）(&A)"
 
-#: pysollib/ui/tktile/menubar.py:755
+#: pysollib/ui/tktile/menubar.py:759
 msgid "Show free match c&ount (in Mahjongg/Shisen-Sho games)"
 msgstr "顯示可自由配對的數量（麻將／四川省遊戲）(&O)"
 
-#: pysollib/ui/tktile/menubar.py:759
+#: pysollib/ui/tktile/menubar.py:763
 msgid "Show ca&scade (in Match Three games)"
 msgstr "顯示連鎖消除（三消遊戲）(&S)"
 
-#: pysollib/ui/tktile/menubar.py:763
+#: pysollib/ui/tktile/menubar.py:767
 msgid "&Deal all cards (in Accordion type games)"
 msgstr "發出所有牌（Accordion 類型遊戲）(&D)"
 
-#: pysollib/ui/tktile/menubar.py:767
-msgid "A&uto-remove first card (in Pegged games)"
-msgstr "自動移除第一張牌（Pegged 遊戲）(&U)"
-
 #: pysollib/ui/tktile/menubar.py:771
+msgid "A&uto-remove first card (in Pegged games)"
+msgstr "自動移除第一張牌（孔明棋遊戲）(&U)"
+
+#: pysollib/ui/tktile/menubar.py:775
 msgid "Lan&guage"
 msgstr "語言(&G)"
 
-#: pysollib/ui/tktile/menubar.py:775
+#: pysollib/ui/tktile/menubar.py:779
 msgid "&Sound..."
 msgstr "音效…(&S)"
 
-#: pysollib/ui/tktile/menubar.py:780
+#: pysollib/ui/tktile/menubar.py:784
 msgid "Card si&ze"
 msgstr "牌的尺寸(&Z)"
 
-#: pysollib/ui/tktile/menubar.py:782
+#: pysollib/ui/tktile/menubar.py:786
 msgid "&Increase the card size"
 msgstr "放大牌的尺寸(&I)"
 
-#: pysollib/ui/tktile/menubar.py:785
+#: pysollib/ui/tktile/menubar.py:789
 msgid "&Decrease the card size"
 msgstr "縮小牌的尺寸(&D)"
 
-#: pysollib/ui/tktile/menubar.py:788
+#: pysollib/ui/tktile/menubar.py:792
 msgid "&Reset the card size"
 msgstr "重設牌的尺寸(&R)"
 
-#: pysollib/ui/tktile/menubar.py:792
+#: pysollib/ui/tktile/menubar.py:796
 msgid "&Auto scaling"
 msgstr "自動縮放(&A)"
 
-#: pysollib/ui/tktile/menubar.py:795
+#: pysollib/ui/tktile/menubar.py:799
 msgid "&Preview scaling"
 msgstr "預覽縮放(&P)"
 
-#: pysollib/ui/tktile/menubar.py:799
+#: pysollib/ui/tktile/menubar.py:803
 msgid "Pr&eserve aspect ratio"
 msgstr "保持長寬比(&E)"
 
-#: pysollib/ui/tktile/menubar.py:804
+#: pysollib/ui/tktile/menubar.py:808
 msgid "Game la&yout"
 msgstr "遊戲版面(&Y)"
 
-#: pysollib/ui/tktile/menubar.py:806
+#: pysollib/ui/tktile/menubar.py:810
 msgid "&Fullscreen"
 msgstr "全螢幕(&F)"
 
-#: pysollib/ui/tktile/menubar.py:812
+#: pysollib/ui/tktile/menubar.py:816
 msgid "&Spread stacks"
 msgstr "展開牌堆(&S)"
 
-#: pysollib/ui/tktile/menubar.py:815
+#: pysollib/ui/tktile/menubar.py:819
 msgid "&Center layout"
 msgstr "版面置中(&C)"
 
-#: pysollib/ui/tktile/menubar.py:818
+#: pysollib/ui/tktile/menubar.py:822
 msgid "Save games &geometry"
 msgstr "儲存遊戲視窗幾何資訊(&G)"
 
-#: pysollib/ui/tktile/menubar.py:822
+#: pysollib/ui/tktile/menubar.py:826
 msgid "&Keep dialogs on top"
 msgstr "讓對話框保持在最上層(&K)"
 
-#: pysollib/ui/tktile/menubar.py:828
+#: pysollib/ui/tktile/menubar.py:832
 msgid "Cards&et..."
 msgstr "牌組圖樣…(&E)"
 
-#: pysollib/ui/tktile/menubar.py:831
+#: pysollib/ui/tktile/menubar.py:835
 msgid "Table t&ile..."
 msgstr "桌面圖樣…(&I)"
 
-#: pysollib/ui/tktile/menubar.py:834
+#: pysollib/ui/tktile/menubar.py:838
 msgid "Card &background"
 msgstr "牌背(&B)"
 
-#: pysollib/ui/tktile/menubar.py:835
+#: pysollib/ui/tktile/menubar.py:839
 msgid "Card &view"
 msgstr "牌面檢視(&V)"
 
-#: pysollib/ui/tktile/menubar.py:837
+#: pysollib/ui/tktile/menubar.py:841
 msgid "Card shado&w"
 msgstr "牌的陰影(&W)"
 
-#: pysollib/ui/tktile/menubar.py:840
+#: pysollib/ui/tktile/menubar.py:844
 msgid "Shade &legal moves"
 msgstr "標示合法步法(&L)"
 
-#: pysollib/ui/tktile/menubar.py:843
+#: pysollib/ui/tktile/menubar.py:847
 msgid "&Negative cards bottom"
 msgstr "反轉空牌堆底圖色彩(&N)"
 
-#: pysollib/ui/tktile/menubar.py:851
+#: pysollib/ui/tktile/menubar.py:855
 msgid "Shade &filled stacks"
 msgstr "為已填滿的牌堆加上陰影(&F)"
 
-#: pysollib/ui/tktile/menubar.py:855
+#: pysollib/ui/tktile/menubar.py:859
 msgid "&Compact long stacks"
 msgstr "壓縮過長的牌堆(&C)"
 
-#: pysollib/ui/tktile/menubar.py:859
+#: pysollib/ui/tktile/menubar.py:863
 msgid "&Randomize card placement"
 msgstr "隨機放置牌(&R)"
 
-#: pysollib/ui/tktile/menubar.py:862
+#: pysollib/ui/tktile/menubar.py:866
 msgid "A&nimations"
 msgstr "動畫(&N)"
 
-#: pysollib/ui/tktile/menubar.py:864
+#: pysollib/ui/tktile/menubar.py:868
 msgid "&None"
 msgstr "無(&N)"
 
-#: pysollib/ui/tktile/menubar.py:867
+#: pysollib/ui/tktile/menubar.py:871
 msgid "&Very fast"
 msgstr "非常快(&V)"
 
-#: pysollib/ui/tktile/menubar.py:870
+#: pysollib/ui/tktile/menubar.py:874
 msgid "&Fast"
 msgstr "快(&F)"
 
-#: pysollib/ui/tktile/menubar.py:873
+#: pysollib/ui/tktile/menubar.py:877
 msgid "&Medium"
 msgstr "中等(&M)"
 
-#: pysollib/ui/tktile/menubar.py:876
+#: pysollib/ui/tktile/menubar.py:880
 msgid "&Slow"
 msgstr "慢(&S)"
 
-#: pysollib/ui/tktile/menubar.py:879
+#: pysollib/ui/tktile/menubar.py:883
 msgid "V&ery slow"
 msgstr "非常慢(&E)"
 
-#: pysollib/ui/tktile/menubar.py:883
+#: pysollib/ui/tktile/menubar.py:887
 msgid "&Redeal animation"
 msgstr "重新發牌動畫(&R)"
 
-#: pysollib/ui/tktile/menubar.py:887
+#: pysollib/ui/tktile/menubar.py:891
 msgid "F&lip animation"
 msgstr "翻牌動畫(&L)"
 
-#: pysollib/ui/tktile/menubar.py:892
+#: pysollib/ui/tktile/menubar.py:896
 msgid "&Winning animation"
 msgstr "獲勝動畫(&W)"
 
-#: pysollib/ui/tktile/menubar.py:895
+#: pysollib/ui/tktile/menubar.py:899
 msgid "&Mouse"
 msgstr "滑鼠(&M)"
 
-#: pysollib/ui/tktile/menubar.py:897
+#: pysollib/ui/tktile/menubar.py:901
 msgid "&Drag-and-Drop"
 msgstr "拖放(&D)"
 
-#: pysollib/ui/tktile/menubar.py:901
+#: pysollib/ui/tktile/menubar.py:905
 msgid "&Point-and-Click"
 msgstr "點選(&P)"
 
-#: pysollib/ui/tktile/menubar.py:905
+#: pysollib/ui/tktile/menubar.py:909
 msgid "&Sticky mouse"
 msgstr "黏性滑鼠(&S)"
 
-#: pysollib/ui/tktile/menubar.py:910
+#: pysollib/ui/tktile/menubar.py:914
 msgid "D&rag cards cursor"
 msgstr "拖曳牌游標(&R)"
 
-#: pysollib/ui/tktile/menubar.py:914
+#: pysollib/ui/tktile/menubar.py:918
 msgid "Use mouse for undo/redo"
 msgstr "使用滑鼠復原／重做"
 
-#: pysollib/ui/tktile/menubar.py:918
+#: pysollib/ui/tktile/menubar.py:922
 msgid "&Fonts..."
 msgstr "字型…(&F)"
 
-#: pysollib/ui/tktile/menubar.py:919
+#: pysollib/ui/tktile/menubar.py:923
 msgid "&Colors..."
 msgstr "色彩…(&C)"
 
-#: pysollib/ui/tktile/menubar.py:920
+#: pysollib/ui/tktile/menubar.py:924
 msgid "Time&outs..."
 msgstr "逾時時間…(&O)"
 
-#: pysollib/ui/tktile/menubar.py:923
+#: pysollib/ui/tktile/menubar.py:927
 msgid "&Toolbar"
 msgstr "工具列(&T)"
 
-#: pysollib/ui/tktile/menubar.py:925
+#: pysollib/ui/tktile/menubar.py:929
 msgid "Stat&usbar"
 msgstr "狀態列(&U)"
 
-#: pysollib/ui/tktile/menubar.py:927
+#: pysollib/ui/tktile/menubar.py:931
 msgid "Othe&r graphics"
 msgstr "其他圖形(&R)"
 
-#: pysollib/ui/tktile/menubar.py:949
+#: pysollib/ui/tktile/menubar.py:953
 msgid "&Help"
 msgstr "說明(&H)"
 
-#: pysollib/ui/tktile/menubar.py:952
+#: pysollib/ui/tktile/menubar.py:956
 msgid "&Contents"
 msgstr "目錄(&C)"
 
-#: pysollib/ui/tktile/menubar.py:955
+#: pysollib/ui/tktile/menubar.py:959
 msgid "&How to use PySol"
 msgstr "如何使用 PySol(&H)"
 
-#: pysollib/ui/tktile/menubar.py:958
+#: pysollib/ui/tktile/menubar.py:962
 msgid "&Rules for this game"
 msgstr "本遊戲的規則(&R)"
 
-#: pysollib/ui/tktile/menubar.py:962
+#: pysollib/ui/tktile/menubar.py:966
 msgid "What's &new?"
 msgstr "新功能(&N)"
 
-#: pysollib/ui/tktile/menubar.py:965
+#: pysollib/ui/tktile/menubar.py:969
 msgid "R&eport a bug"
 msgstr "回報程式錯誤(&E)"
 
-#: pysollib/ui/tktile/menubar.py:968
+#: pysollib/ui/tktile/menubar.py:972
 msgid "&License terms"
 msgstr "授權條款(&L)"
 
-#: pysollib/ui/tktile/menubar.py:973
+#: pysollib/ui/tktile/menubar.py:977
 #, python-format
 msgid "&About %s..."
 msgstr "關於 %s…(&A)"
 
-#: pysollib/ui/tktile/menubar.py:1131
+#: pysollib/ui/tktile/menubar.py:1135
 msgid "All &games..."
 msgstr "所有遊戲…(&G)"
 
-#: pysollib/ui/tktile/menubar.py:1193
+#: pysollib/ui/tktile/menubar.py:1197
 msgid "&Mahjongg games"
 msgstr "麻將遊戲(&M)"
 
-#: pysollib/ui/tktile/menubar.py:1218
+#: pysollib/ui/tktile/menubar.py:1222
 msgid "&Popular games"
 msgstr "熱門遊戲(&P)"
 
-#: pysollib/ui/tktile/menubar.py:1226
+#: pysollib/ui/tktile/menubar.py:1230
 msgid "&French games"
 msgstr "法式撲克牌遊戲(&F)"
 
-#: pysollib/ui/tktile/menubar.py:1233
+#: pysollib/ui/tktile/menubar.py:1237
 msgid "&Oriental games"
 msgstr "東方遊戲(&O)"
 
-#: pysollib/ui/tktile/menubar.py:1241
+#: pysollib/ui/tktile/menubar.py:1245
 msgid "&Special games"
 msgstr "特殊遊戲(&S)"
 
-#: pysollib/ui/tktile/menubar.py:1247
+#: pysollib/ui/tktile/menubar.py:1251
 msgid "&Custom games"
 msgstr "自訂遊戲(&C)"
 
-#: pysollib/ui/tktile/menubar.py:1256
+#: pysollib/ui/tktile/menubar.py:1260
 msgid "&All games by name"
 msgstr "依名稱列出所有遊戲(&A)"
 
-#: pysollib/ui/tktile/menubar.py:1421
+#: pysollib/ui/tktile/menubar.py:1425
 msgid "&Clear recent games"
 msgstr "清除最近玩過的遊戲(&C)"
 
-#: pysollib/ui/tktile/menubar.py:1529
+#: pysollib/ui/tktile/menubar.py:1533
 msgid "Clear recent games"
 msgstr "清除最近玩過的遊戲"
 
-#: pysollib/ui/tktile/menubar.py:1530
+#: pysollib/ui/tktile/menubar.py:1534
 msgid "Clear the recent games list?"
 msgstr "要清除最近玩過的遊戲清單嗎？"
 
-#: pysollib/ui/tktile/menubar.py:1565
+#: pysollib/ui/tktile/menubar.py:1569
 msgid "Export game error"
 msgstr "匯出遊戲錯誤"
 
-#: pysollib/ui/tktile/menubar.py:1566
+#: pysollib/ui/tktile/menubar.py:1570
 msgid ""
 "\n"
 "Unsupported game for export.\n"
@@ -6257,11 +6259,11 @@ msgstr ""
 "\n"
 "不支援匯出此遊戲。\n"
 
-#: pysollib/ui/tktile/menubar.py:1602 pysollib/ui/tktile/menubar.py:1636
+#: pysollib/ui/tktile/menubar.py:1606 pysollib/ui/tktile/menubar.py:1640
 msgid "Import game error"
 msgstr "匯入遊戲錯誤"
 
-#: pysollib/ui/tktile/menubar.py:1603
+#: pysollib/ui/tktile/menubar.py:1607
 msgid ""
 "\n"
 "Unsupported game for import.\n"
@@ -6269,7 +6271,7 @@ msgstr ""
 "\n"
 "不支援匯入此遊戲。\n"
 
-#: pysollib/ui/tktile/menubar.py:2328
+#: pysollib/ui/tktile/menubar.py:2334
 #, python-format
 msgid ""
 "\n"
@@ -6282,11 +6284,11 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: pysollib/ui/tktile/menubar.py:2355
+#: pysollib/ui/tktile/menubar.py:2361
 msgid "Delete game"
 msgstr "刪除遊戲"
 
-#: pysollib/ui/tktile/menubar.py:2356
+#: pysollib/ui/tktile/menubar.py:2362
 #, python-format
 msgid "Delete the game %s?"
 msgstr "要刪除遊戲 %s 嗎？"
@@ -6362,23 +6364,23 @@ msgstr "僅文字"
 
 #: pysollib/ui/tktile/tkconst.py:90
 msgid "Arcade"
-msgstr "Arcade"
+msgstr "街機（Arcade）"
 
 #: pysollib/ui/tktile/tkconst.py:91
 msgid "Classic"
-msgstr "Classic"
+msgstr "經典（Classic）"
 
 #: pysollib/ui/tktile/tkconst.py:93
 msgid "Material"
-msgstr "Material"
+msgstr "材質（Material）"
 
 #: pysollib/ui/tktile/tkconst.py:94
 msgid "Modern"
-msgstr "Modern"
+msgstr "現代（Modern）"
 
 #: pysollib/ui/tktile/tkconst.py:95
 msgid "Simple"
-msgstr "Simple"
+msgstr "簡約（Simple）"
 
 #: pysollib/util.py:47
 msgid "black"

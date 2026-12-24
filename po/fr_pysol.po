@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.02\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 04:15+0100\n"
+"POT-Creation-Date: 2026-12-23 22:07+0100\n"
 "PO-Revision-Date: 2026-11-26 17:48+0000\n"
 "Last-Translator: \"Joe R.\" <joeraz@users.noreply.hosted.weblate.org>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/pysolfc/pysolfc-"
@@ -259,7 +259,7 @@ msgid "Tableau large: "
 msgstr "Tableau. grand: "
 
 #: data/pysolfc.glade:4127 pysollib/pysolgtk/menubar.py:678
-#: pysollib/ui/tktile/menubar.py:1690
+#: pysollib/ui/tktile/menubar.py:1694
 msgid "Sound settings"
 msgstr "Paramètres audio"
 
@@ -289,8 +289,8 @@ msgid "New game"
 msgstr "Nouveau jeu"
 
 #: pysollib/actions.py:291 pysollib/kivy/menubar.py:2051
-#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1357
-#: pysollib/ui/tktile/menubar.py:1377
+#: pysollib/pysolgtk/menubar.py:655 pysollib/ui/tktile/menubar.py:1361
+#: pysollib/ui/tktile/menubar.py:1381
 msgid "Select game"
 msgstr "Choisir un jeu"
 
@@ -587,7 +587,7 @@ msgstr "jeu %(game)s introuvable"
 #: pysollib/app.py:661 pysollib/pysolgtk/selectgame.py:325
 #: pysollib/tile/selectcardset.py:432 pysollib/tile/selectgame.py:513
 #: pysollib/tile/selecttile.py:389 pysollib/tk/selectgame.py:443
-#: pysollib/ui/tktile/menubar.py:565
+#: pysollib/ui/tktile/menubar.py:569
 msgid "&Select"
 msgstr "&Sélectionner"
 
@@ -633,7 +633,7 @@ msgid "&Close"
 msgstr "&Fermer"
 
 #: pysollib/app.py:664 pysollib/main.py:66 pysollib/main.py:78
-#: pysollib/main.py:320 pysollib/ui/tktile/menubar.py:559
+#: pysollib/main.py:320 pysollib/ui/tktile/menubar.py:563
 msgid "&Quit"
 msgstr "&Quitter"
 
@@ -655,7 +655,7 @@ msgstr "&Nouveau"
 #: pysollib/app.py:666 pysollib/game/__init__.py:2490
 #: pysollib/game/__init__.py:2506 pysollib/game/__init__.py:2514
 #: pysollib/game/__init__.py:2532 pysollib/game/__init__.py:3469
-#: pysollib/ui/tktile/menubar.py:506
+#: pysollib/ui/tktile/menubar.py:510
 msgid "&New game"
 msgstr "&Nouveau jeu"
 
@@ -716,7 +716,7 @@ msgstr "&Enregistrer sous"
 
 #: pysollib/app.py:675 pysollib/pysolgtk/tkstats.py:559
 #: pysollib/tile/tkstats.py:724 pysollib/tk/tkstats.py:646
-#: pysollib/ui/tktile/menubar.py:637
+#: pysollib/ui/tktile/menubar.py:641
 msgid "&Statistics..."
 msgstr "&Statistiques..."
 
@@ -739,39 +739,39 @@ msgstr "Erreur de chargement"
 msgid "Error while loading cardset"
 msgstr "Erreur pendant le chargement"
 
-#: pysollib/app.py:991 pysollib/resource.py:221
+#: pysollib/app.py:991 pysollib/resource.py:223
 msgid "French"
 msgstr "Français"
 
-#: pysollib/app.py:1000 pysollib/gamedb.py:161 pysollib/resource.py:222
-#: pysollib/resource.py:324
+#: pysollib/app.py:1000 pysollib/gamedb.py:161 pysollib/resource.py:224
+#: pysollib/resource.py:326
 msgid "Hanafuda"
 msgstr "Hanafuda"
 
-#: pysollib/app.py:1004 pysollib/gamedb.py:178 pysollib/resource.py:223
-#: pysollib/resource.py:344
+#: pysollib/app.py:1004 pysollib/gamedb.py:178 pysollib/resource.py:225
+#: pysollib/resource.py:346
 msgid "Tarock"
 msgstr "Tarot"
 
-#: pysollib/app.py:1008 pysollib/gamedb.py:160 pysollib/resource.py:224
-#: pysollib/resource.py:328
+#: pysollib/app.py:1008 pysollib/gamedb.py:160 pysollib/resource.py:226
+#: pysollib/resource.py:330
 msgid "Mahjongg"
 msgstr "Mahjongg"
 
-#: pysollib/app.py:1012 pysollib/gamedb.py:166 pysollib/resource.py:225
-#: pysollib/resource.py:325
+#: pysollib/app.py:1012 pysollib/gamedb.py:166 pysollib/resource.py:227
+#: pysollib/resource.py:327
 msgid "Hex A Deck"
 msgstr "Hex A Deck"
 
-#: pysollib/app.py:1016 pysollib/gamedb.py:162 pysollib/resource.py:226
+#: pysollib/app.py:1016 pysollib/gamedb.py:162 pysollib/resource.py:228
 msgid "Mughal Ganjifa"
 msgstr "Mughal Ganjifa"
 
-#: pysollib/app.py:1022 pysollib/resource.py:227
+#: pysollib/app.py:1022 pysollib/resource.py:229
 msgid "Navagraha Ganjifa"
 msgstr "Navagraha Ganjifa"
 
-#: pysollib/app.py:1027 pysollib/gamedb.py:163 pysollib/resource.py:228
+#: pysollib/app.py:1027 pysollib/gamedb.py:163 pysollib/resource.py:230
 msgid "Dashavatara Ganjifa"
 msgstr "Dashavatara Ganjifa"
 
@@ -781,21 +781,21 @@ msgstr "Dashavatara Ganjifa"
 msgid "Trump only"
 msgstr "Atouts seulement"
 
-#: pysollib/app.py:1037 pysollib/resource.py:230 pysollib/resource.py:329
+#: pysollib/app.py:1037 pysollib/resource.py:232 pysollib/resource.py:331
 msgid "Matching"
 msgstr ""
 
-#: pysollib/app.py:1041 pysollib/gamedb.py:174 pysollib/resource.py:231
-#: pysollib/resource.py:340
+#: pysollib/app.py:1041 pysollib/gamedb.py:174 pysollib/resource.py:233
+#: pysollib/resource.py:342
 msgid "Puzzle"
 msgstr ""
 
-#: pysollib/app.py:1045 pysollib/gamedb.py:167 pysollib/resource.py:232
-#: pysollib/resource.py:327
+#: pysollib/app.py:1045 pysollib/gamedb.py:167 pysollib/resource.py:234
+#: pysollib/resource.py:329
 msgid "Ishido"
 msgstr ""
 
-#: pysollib/app.py:1050 pysollib/options.py:360
+#: pysollib/app.py:1050 pysollib/options.py:362
 msgid "Unknown"
 msgstr "Inconnu"
 
@@ -1098,7 +1098,7 @@ msgstr ""
 "\n"
 "S'il vous plaît, rapporter ce bug."
 
-#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2327
+#: pysollib/game/__init__.py:3846 pysollib/ui/tktile/menubar.py:2333
 msgid "Save game error"
 msgstr "Erreur à l'enregistrement du jeu"
 
@@ -1245,7 +1245,7 @@ msgstr ""
 msgid "Match Three"
 msgstr "Trois"
 
-#: pysollib/gamedb.py:170 pysollib/resource.py:332
+#: pysollib/gamedb.py:170 pysollib/resource.py:334
 msgid "Matrix"
 msgstr "Matrice"
 
@@ -2934,7 +2934,7 @@ msgstr ""
 msgid "Language"
 msgstr "Langue"
 
-#: pysollib/kivy/menubar.py:734 pysollib/ui/tktile/menubar.py:161
+#: pysollib/kivy/menubar.py:734 pysollib/ui/tktile/menubar.py:165
 #, fuzzy
 #| msgid "Default"
 msgid "Default (System)"
@@ -3140,7 +3140,7 @@ msgstr "Ombre déplacements autorisés"
 msgid "Negative cards bottom"
 msgstr "Dos de cartes négatif"
 
-#: pysollib/kivy/menubar.py:1093 pysollib/ui/tktile/menubar.py:847
+#: pysollib/kivy/menubar.py:1093 pysollib/ui/tktile/menubar.py:851
 msgid "Shrink face-down cards"
 msgstr "Réduire les cartes masquées"
 
@@ -3298,7 +3298,7 @@ msgstr "A-propos de %s..."
 msgid "Menu"
 msgstr ""
 
-#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1298
+#: pysollib/kivy/menubar.py:1959 pysollib/ui/tktile/menubar.py:1302
 msgid "<none>"
 msgstr "<aucun>"
 
@@ -3315,13 +3315,13 @@ msgid "Assists"
 msgstr "Assistants"
 
 #: pysollib/kivy/menubar.py:2176 pysollib/tile/selecttile.py:491
-#: pysollib/ui/tktile/menubar.py:1511
+#: pysollib/ui/tktile/menubar.py:1515
 #, python-format
 msgid "%s files"
 msgstr "Fichiers %s"
 
 #: pysollib/kivy/menubar.py:2177 pysollib/tile/selecttile.py:493
-#: pysollib/ui/tktile/menubar.py:1512
+#: pysollib/ui/tktile/menubar.py:1516
 msgid "All files"
 msgstr "Tous les fichiers"
 
@@ -3335,11 +3335,11 @@ msgstr "Erreur de chargement du jeu"
 msgid "game saved to:"
 msgstr "partie perdue"
 
-#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1977
+#: pysollib/kivy/menubar.py:2265 pysollib/ui/tktile/menubar.py:1983
 msgid "Note"
 msgstr ""
 
-#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1978
+#: pysollib/kivy/menubar.py:2266 pysollib/ui/tktile/menubar.py:1984
 #, python-format
 msgid ""
 "These settings will take effect\n"
@@ -3359,7 +3359,7 @@ msgstr "&Charger"
 msgid "Select cardset"
 msgstr "Choisir style de cartes"
 
-#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2313
+#: pysollib/kivy/menubar.py:2655 pysollib/ui/tktile/menubar.py:2319
 msgid "Solitaire Wizard"
 msgstr "Assistant solitaire"
 
@@ -3673,7 +3673,7 @@ msgid "New"
 msgstr "Nouveau"
 
 #: pysollib/kivy/toolbar.py:243 pysollib/tile/toolbar.py:177
-#: pysollib/tk/toolbar.py:186 pysollib/ui/tktile/menubar.py:582
+#: pysollib/tk/toolbar.py:186 pysollib/ui/tktile/menubar.py:586
 msgid "Restart"
 msgstr "Recommencer"
 
@@ -3882,7 +3882,7 @@ msgstr "Ouvrir un jeu"
 msgid "Save Game"
 msgstr "Enregistrer le jeu"
 
-#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2066
+#: pysollib/pysolgtk/menubar.py:687 pysollib/ui/tktile/menubar.py:2072
 msgid "Select table background"
 msgstr "Arrière-plan de table"
 
@@ -4380,327 +4380,327 @@ msgstr "Déplacements total pour ce jeu: "
 msgid "Hints: "
 msgstr "Indices: "
 
-#: pysollib/resource.py:206
+#: pysollib/resource.py:208
 msgid "French type (52-54 cards)"
 msgstr "Type français (52-54 cartes)"
 
-#: pysollib/resource.py:207
+#: pysollib/resource.py:209
 msgid "Hanafuda type (48 cards)"
 msgstr "Type Hanafuda (48 cartes)"
 
-#: pysollib/resource.py:208
+#: pysollib/resource.py:210
 msgid "Tarock type (78 cards)"
 msgstr "Type Tarot (78 cartes)"
 
-#: pysollib/resource.py:209
+#: pysollib/resource.py:211
 msgid "Mahjongg type (42 tiles)"
 msgstr "Type Mahjongg (42 tuiles)"
 
-#: pysollib/resource.py:210
+#: pysollib/resource.py:212
 msgid "Hex A Deck type (68 cards)"
 msgstr "Hex A Deck (68 cartes)"
 
-#: pysollib/resource.py:211
+#: pysollib/resource.py:213
 msgid "Mughal Ganjifa type (96 cards)"
 msgstr "Type Mughal Ganjifa (96 cartes)"
 
-#: pysollib/resource.py:212
+#: pysollib/resource.py:214
 msgid "Navagraha Ganjifa type (108 cards)"
 msgstr "Type Navagraha Ganjifa (108 cartes)"
 
-#: pysollib/resource.py:213
+#: pysollib/resource.py:215
 msgid "Dashavatara Ganjifa type (120 cards)"
 msgstr "Type Dashavatara Ganjifa (120 cartes)"
 
-#: pysollib/resource.py:214
+#: pysollib/resource.py:216
 msgid "Trumps only type (variable cards)"
 msgstr "Type Atouts seulement (cartes variables)"
 
-#: pysollib/resource.py:215
+#: pysollib/resource.py:217
 msgid "Matching type (variable cards)"
 msgstr ""
 
-#: pysollib/resource.py:216
+#: pysollib/resource.py:218
 msgid "Puzzle type (variable pieces)"
 msgstr ""
 
-#: pysollib/resource.py:217
+#: pysollib/resource.py:219
 msgid "Ishido type (36 tiles)"
 msgstr ""
 
-#: pysollib/resource.py:229
+#: pysollib/resource.py:231
 msgid "Trumps only"
 msgstr "Atouts seulement"
 
-#: pysollib/resource.py:236
+#: pysollib/resource.py:238
 msgid "No Jokers"
 msgstr ""
 
-#: pysollib/resource.py:236
+#: pysollib/resource.py:238
 msgid "Joker Deck"
 msgstr ""
 
-#: pysollib/resource.py:237
+#: pysollib/resource.py:239
 msgid "3x3"
 msgstr ""
 
-#: pysollib/resource.py:238
+#: pysollib/resource.py:240
 msgid "4x4"
 msgstr ""
 
-#: pysollib/resource.py:239
+#: pysollib/resource.py:241
 msgid "5x5"
 msgstr ""
 
-#: pysollib/resource.py:240
+#: pysollib/resource.py:242
 msgid "6x6"
 msgstr ""
 
-#: pysollib/resource.py:241
+#: pysollib/resource.py:243
 msgid "7x7"
 msgstr ""
 
-#: pysollib/resource.py:242
+#: pysollib/resource.py:244
 msgid "8x8"
 msgstr ""
 
-#: pysollib/resource.py:243
+#: pysollib/resource.py:245
 msgid "9x9"
 msgstr ""
 
-#: pysollib/resource.py:244
+#: pysollib/resource.py:246
 msgid "10x10"
 msgstr ""
 
-#: pysollib/resource.py:309
+#: pysollib/resource.py:311
 msgid "Abstract"
 msgstr ""
 
-#: pysollib/resource.py:310
+#: pysollib/resource.py:312
 msgid "Adult"
 msgstr "Adulte"
 
-#: pysollib/resource.py:311
+#: pysollib/resource.py:313
 msgid "Animals"
 msgstr "Animaux"
 
-#: pysollib/resource.py:312
+#: pysollib/resource.py:314
 msgid "Anime"
 msgstr "Anime"
 
-#: pysollib/resource.py:313
+#: pysollib/resource.py:315
 msgid "Art"
 msgstr "Art"
 
-#: pysollib/resource.py:314
+#: pysollib/resource.py:316
 msgid "Cartoons"
 msgstr "Cartoons"
 
-#: pysollib/resource.py:315
+#: pysollib/resource.py:317
 msgid "Children"
 msgstr "Enfants"
 
-#: pysollib/resource.py:316
+#: pysollib/resource.py:318
 msgid "Classic Look"
 msgstr "Look classique"
 
-#: pysollib/resource.py:317
+#: pysollib/resource.py:319
 msgid "Collectors"
 msgstr "Collection"
 
-#: pysollib/resource.py:318
+#: pysollib/resource.py:320
 msgid "Computers"
 msgstr "Ordinateurs"
 
-#: pysollib/resource.py:319
+#: pysollib/resource.py:321
 msgid "Divination"
 msgstr ""
 
-#: pysollib/resource.py:320
+#: pysollib/resource.py:322
 msgid "Engines"
 msgstr "Moteurs"
 
-#: pysollib/resource.py:321
+#: pysollib/resource.py:323
 msgid "Fantasy"
 msgstr "Fantaisie"
 
-#: pysollib/resource.py:322
+#: pysollib/resource.py:324
 msgid "Four Color"
 msgstr ""
 
-#: pysollib/resource.py:323
+#: pysollib/resource.py:325
 msgid "Ganjifa"
 msgstr "Ganjifa"
 
-#: pysollib/resource.py:326
+#: pysollib/resource.py:328
 msgid "Holiday"
 msgstr "Vacances"
 
-#: pysollib/resource.py:330
+#: pysollib/resource.py:332
 msgid "Monochrome"
 msgstr ""
 
-#: pysollib/resource.py:331
+#: pysollib/resource.py:333
 msgid "Movies"
 msgstr "Films"
 
-#: pysollib/resource.py:333
+#: pysollib/resource.py:335
 msgid "Music"
 msgstr "Musique"
 
-#: pysollib/resource.py:334
+#: pysollib/resource.py:336
 msgid "Nature"
 msgstr "Nature"
 
-#: pysollib/resource.py:335
+#: pysollib/resource.py:337
 msgid "Operating Systems"
 msgstr "Systèmes d'exploitation"
 
-#: pysollib/resource.py:336
+#: pysollib/resource.py:338
 msgid "People"
 msgstr "People"
 
-#: pysollib/resource.py:337
+#: pysollib/resource.py:339
 msgid "Places"
 msgstr "Villes"
 
-#: pysollib/resource.py:338
+#: pysollib/resource.py:340
 msgid "Plain"
 msgstr "Simple"
 
-#: pysollib/resource.py:339
+#: pysollib/resource.py:341
 msgid "Products"
 msgstr "Produits"
 
-#: pysollib/resource.py:341
+#: pysollib/resource.py:343
 msgid "Round Cardsets"
 msgstr "Style arrondi"
 
-#: pysollib/resource.py:342
+#: pysollib/resource.py:344
 msgid "Science Fiction"
 msgstr "Science Fiction"
 
-#: pysollib/resource.py:343
+#: pysollib/resource.py:345
 msgid "Sports"
 msgstr "Sports"
 
-#: pysollib/resource.py:345
+#: pysollib/resource.py:347
 msgid "Vehicles"
 msgstr "Véhicules"
 
-#: pysollib/resource.py:346
+#: pysollib/resource.py:348
 msgid "Video Games"
 msgstr "Jeux vidéo"
 
-#: pysollib/resource.py:351
+#: pysollib/resource.py:353
 msgid "Australia"
 msgstr "Australie"
 
-#: pysollib/resource.py:352
+#: pysollib/resource.py:354
 msgid "Austria"
 msgstr "Autriche"
 
-#: pysollib/resource.py:353
+#: pysollib/resource.py:355
 msgid "Belgium"
 msgstr "Belgique"
 
-#: pysollib/resource.py:354
+#: pysollib/resource.py:356
 msgid "Canada"
 msgstr "Canada"
 
-#: pysollib/resource.py:355
+#: pysollib/resource.py:357
 msgid "China"
 msgstr "Chine"
 
-#: pysollib/resource.py:356
+#: pysollib/resource.py:358
 msgid "Czech Republic"
 msgstr "République Tchèque"
 
-#: pysollib/resource.py:357
+#: pysollib/resource.py:359
 msgid "Denmark"
 msgstr "Danemark"
 
-#: pysollib/resource.py:358
+#: pysollib/resource.py:360
 msgid "England"
 msgstr "Angleterre"
 
-#: pysollib/resource.py:359
+#: pysollib/resource.py:361
 msgid "France"
 msgstr "France"
 
-#: pysollib/resource.py:360
+#: pysollib/resource.py:362
 msgid "Germany"
 msgstr "Allemagne"
 
-#: pysollib/resource.py:361
+#: pysollib/resource.py:363
 msgid "Great Britain"
 msgstr "Grande-Bretagne"
 
-#: pysollib/resource.py:362
+#: pysollib/resource.py:364
 msgid "Hungary"
 msgstr "Hongrie"
 
-#: pysollib/resource.py:363
+#: pysollib/resource.py:365
 msgid "India"
 msgstr "Inde"
 
-#: pysollib/resource.py:364
+#: pysollib/resource.py:366
 msgid "Italy"
 msgstr "Italie"
 
-#: pysollib/resource.py:365
+#: pysollib/resource.py:367
 msgid "Japan"
 msgstr "Japon"
 
-#: pysollib/resource.py:366
+#: pysollib/resource.py:368
 msgid "Netherlands"
 msgstr "Pays-Bas"
 
-#: pysollib/resource.py:367
+#: pysollib/resource.py:369
 msgid "Portugal"
 msgstr ""
 
-#: pysollib/resource.py:368
+#: pysollib/resource.py:370
 msgid "Russia"
 msgstr "Russie"
 
-#: pysollib/resource.py:369
+#: pysollib/resource.py:371
 msgid "Spain"
 msgstr "Espagne"
 
-#: pysollib/resource.py:370
+#: pysollib/resource.py:372
 msgid "Sweden"
 msgstr "Suède"
 
-#: pysollib/resource.py:371
+#: pysollib/resource.py:373
 msgid "Switzerland"
 msgstr "Suisse"
 
-#: pysollib/resource.py:372
+#: pysollib/resource.py:374
 msgid "USA"
 msgstr "USA"
 
-#: pysollib/resource.py:393
+#: pysollib/resource.py:395
 msgid "Tiny"
 msgstr ""
 
-#: pysollib/resource.py:394
+#: pysollib/resource.py:396
 msgid "Small"
 msgstr ""
 
-#: pysollib/resource.py:396
+#: pysollib/resource.py:398
 msgid "Large"
 msgstr ""
 
-#: pysollib/resource.py:397
+#: pysollib/resource.py:399
 msgid "Extra Large"
 msgstr ""
 
-#: pysollib/resource.py:398
+#: pysollib/resource.py:400
 msgid "Hi-Res"
 msgstr ""
 
-#: pysollib/resource.py:666
+#: pysollib/resource.py:668
 #, python-format
 msgid "With %(cards)d or more cards)"
 msgstr ""
@@ -5824,649 +5824,649 @@ msgstr "Animation de la &donne"
 msgid "&Tree icons"
 msgstr "Texte en-dessous"
 
-#: pysollib/ui/tktile/menubar.py:175
+#: pysollib/ui/tktile/menubar.py:179
 msgid "R&esampling"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:177
+#: pysollib/ui/tktile/menubar.py:181
 msgid "&Nearest Neighbor"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:182
+#: pysollib/ui/tktile/menubar.py:186
 msgid "&Bilinear"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:187
+#: pysollib/ui/tktile/menubar.py:191
 msgid "B&icubic"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:192
+#: pysollib/ui/tktile/menubar.py:196
 msgid "&Lanczos"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:197
+#: pysollib/ui/tktile/menubar.py:201
 #, fuzzy
 #| msgid "Initial setting:"
 msgid "&Antialiasing"
 msgstr "Réglage par défaut:"
 
-#: pysollib/ui/tktile/menubar.py:202
+#: pysollib/ui/tktile/menubar.py:206
 msgid "B&ox"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:207
+#: pysollib/ui/tktile/menubar.py:211
 msgid "&Hamming"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:502
+#: pysollib/ui/tktile/menubar.py:506
 #, python-format
 msgid "&About %s"
 msgstr "&A-propos de %s"
 
-#: pysollib/ui/tktile/menubar.py:504
+#: pysollib/ui/tktile/menubar.py:508
 msgid "&File"
 msgstr "Fichier"
 
-#: pysollib/ui/tktile/menubar.py:507
+#: pysollib/ui/tktile/menubar.py:511
 msgid "R&ecent games"
 msgstr "Jeux r&écents"
 
-#: pysollib/ui/tktile/menubar.py:510
+#: pysollib/ui/tktile/menubar.py:514
 msgid "Select &random game"
 msgstr "Jeu au hasa&rd"
 
-#: pysollib/ui/tktile/menubar.py:512
+#: pysollib/ui/tktile/menubar.py:516
 msgid "&All games"
 msgstr "&Tous les jeux"
 
-#: pysollib/ui/tktile/menubar.py:516
+#: pysollib/ui/tktile/menubar.py:520
 msgid "&Games played"
 msgstr "J&eux joués"
 
-#: pysollib/ui/tktile/menubar.py:519
+#: pysollib/ui/tktile/menubar.py:523
 msgid "Games played and &won"
 msgstr "Jeux finis et &gagnés"
 
-#: pysollib/ui/tktile/menubar.py:522
+#: pysollib/ui/tktile/menubar.py:526
 msgid "Games played and &not won"
 msgstr "Jeux finis et &perdus"
 
-#: pysollib/ui/tktile/menubar.py:525
+#: pysollib/ui/tktile/menubar.py:529
 msgid "Games not &played"
 msgstr "Jeux non-&joués"
 
-#: pysollib/ui/tktile/menubar.py:528
+#: pysollib/ui/tktile/menubar.py:532
 msgid "Select game by nu&mber..."
 msgstr "Choisir un jeu par nu&méro..."
 
-#: pysollib/ui/tktile/menubar.py:531
+#: pysollib/ui/tktile/menubar.py:535
 #, fuzzy
 #| msgid "Select game by nu&mber..."
 msgid "Next game by num&ber"
 msgstr "Choisir un jeu par nu&méro..."
 
-#: pysollib/ui/tktile/menubar.py:534
+#: pysollib/ui/tktile/menubar.py:538
 msgid "Fa&vorite games"
 msgstr "&Jeux fa&voris"
 
-#: pysollib/ui/tktile/menubar.py:535
+#: pysollib/ui/tktile/menubar.py:539
 msgid "A&dd to favorites"
 msgstr "&Ajouter aux favoris"
 
-#: pysollib/ui/tktile/menubar.py:537
+#: pysollib/ui/tktile/menubar.py:541
 msgid "Remove &from favorites"
 msgstr "Supprimer des &favoris"
 
-#: pysollib/ui/tktile/menubar.py:541
+#: pysollib/ui/tktile/menubar.py:545
 msgid "&Open..."
 msgstr "&Ouvrir..."
 
-#: pysollib/ui/tktile/menubar.py:544
+#: pysollib/ui/tktile/menubar.py:548
 msgid "&Save"
 msgstr "&Enregistrer"
 
-#: pysollib/ui/tktile/menubar.py:546
+#: pysollib/ui/tktile/menubar.py:550
 msgid "Save &as..."
 msgstr "Enregistrer &sous..."
 
-#: pysollib/ui/tktile/menubar.py:548
+#: pysollib/ui/tktile/menubar.py:552
 msgid "E&xport current layout..."
 msgstr "E&xporter la disposition..."
 
-#: pysollib/ui/tktile/menubar.py:551
+#: pysollib/ui/tktile/menubar.py:555
 msgid "&Import starting layout..."
 msgstr "&Importer la disposition..."
 
-#: pysollib/ui/tktile/menubar.py:555
+#: pysollib/ui/tktile/menubar.py:559
 msgid "&Hold and quit"
 msgstr "&Pause et quitter"
 
-#: pysollib/ui/tktile/menubar.py:571
+#: pysollib/ui/tktile/menubar.py:575
 msgid "&Edit"
 msgstr "&Éditer"
 
-#: pysollib/ui/tktile/menubar.py:573
+#: pysollib/ui/tktile/menubar.py:577
 msgid "&Undo"
 msgstr "&Annuler"
 
-#: pysollib/ui/tktile/menubar.py:576
+#: pysollib/ui/tktile/menubar.py:580
 msgid "&Redo"
 msgstr "&Répéter"
 
-#: pysollib/ui/tktile/menubar.py:578
+#: pysollib/ui/tktile/menubar.py:582
 msgid "Redo &all"
 msgstr "Répéter &tout"
 
-#: pysollib/ui/tktile/menubar.py:585
+#: pysollib/ui/tktile/menubar.py:589
 msgid "&Replay"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:589
+#: pysollib/ui/tktile/menubar.py:593
 msgid "&Set bookmark"
 msgstr "&Ajouter aux signets"
 
-#: pysollib/ui/tktile/menubar.py:591 pysollib/ui/tktile/menubar.py:597
+#: pysollib/ui/tktile/menubar.py:595 pysollib/ui/tktile/menubar.py:601
 #, python-format
 msgid "Bookmark %d"
 msgstr "Signet %d"
 
-#: pysollib/ui/tktile/menubar.py:595
+#: pysollib/ui/tktile/menubar.py:599
 msgid "Go&to bookmark"
 msgstr "&Aller au signet"
 
-#: pysollib/ui/tktile/menubar.py:603
+#: pysollib/ui/tktile/menubar.py:607
 msgid "&Clear bookmarks"
 msgstr "&Vider les signets"
 
-#: pysollib/ui/tktile/menubar.py:608
+#: pysollib/ui/tktile/menubar.py:612
 msgid "Solitaire &Wizard..."
 msgstr "&Assistant solitaire..."
 
-#: pysollib/ui/tktile/menubar.py:611
+#: pysollib/ui/tktile/menubar.py:615
 msgid "&Edit current game..."
 msgstr "&Éditer jeu actuel..."
 
-#: pysollib/ui/tktile/menubar.py:614
+#: pysollib/ui/tktile/menubar.py:618
 #, fuzzy
 #| msgid "&Edit current game..."
 msgid "&Delete current game"
 msgstr "&Éditer jeu actuel..."
 
-#: pysollib/ui/tktile/menubar.py:617
+#: pysollib/ui/tktile/menubar.py:621
 msgid "&Game"
 msgstr "&Jeu"
 
-#: pysollib/ui/tktile/menubar.py:619
+#: pysollib/ui/tktile/menubar.py:623
 msgid "&Deal cards"
 msgstr "&Distribuer"
 
-#: pysollib/ui/tktile/menubar.py:622
+#: pysollib/ui/tktile/menubar.py:626
 msgid "&Auto drop"
 msgstr "&Déplacer auto"
 
-#: pysollib/ui/tktile/menubar.py:625
+#: pysollib/ui/tktile/menubar.py:629
 msgid "Shu&ffle tiles"
 msgstr "Mélan&ger les tuiles"
 
-#: pysollib/ui/tktile/menubar.py:628
+#: pysollib/ui/tktile/menubar.py:632
 msgid "&Pause"
 msgstr "&Pause"
 
-#: pysollib/ui/tktile/menubar.py:634
+#: pysollib/ui/tktile/menubar.py:638
 msgid "S&tatus..."
 msgstr "S&tatut"
 
-#: pysollib/ui/tktile/menubar.py:640
+#: pysollib/ui/tktile/menubar.py:644
 msgid "Log..."
 msgstr "Journal..."
 
-#: pysollib/ui/tktile/menubar.py:644
+#: pysollib/ui/tktile/menubar.py:648
 msgid "D&emo statistics..."
 msgstr "Statistiques d&émo..."
 
-#: pysollib/ui/tktile/menubar.py:647
+#: pysollib/ui/tktile/menubar.py:651
 #, fuzzy
 #| msgid "&Demo logo"
 msgid "Demo log..."
 msgstr "Logo de &démo"
 
-#: pysollib/ui/tktile/menubar.py:651
+#: pysollib/ui/tktile/menubar.py:655
 msgid "&Comments..."
 msgstr "&Commentaires..."
 
-#: pysollib/ui/tktile/menubar.py:654
+#: pysollib/ui/tktile/menubar.py:658
 msgid "&Assist"
 msgstr "&Assistance"
 
-#: pysollib/ui/tktile/menubar.py:656
+#: pysollib/ui/tktile/menubar.py:660
 msgid "&Hint"
 msgstr "&Indice"
 
-#: pysollib/ui/tktile/menubar.py:659
+#: pysollib/ui/tktile/menubar.py:663
 msgid "Highlight p&iles"
 msgstr "Surbrillance p&iles"
 
-#: pysollib/ui/tktile/menubar.py:662
+#: pysollib/ui/tktile/menubar.py:666
 msgid "&Find card..."
 msgstr "&Trouver carte..."
 
-#: pysollib/ui/tktile/menubar.py:665
+#: pysollib/ui/tktile/menubar.py:669
 msgid "Sh&ow full picture..."
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:669
+#: pysollib/ui/tktile/menubar.py:673
 msgid "&Demo"
 msgstr "&Démo"
 
-#: pysollib/ui/tktile/menubar.py:672
+#: pysollib/ui/tktile/menubar.py:676
 msgid "Demo (&all games)"
 msgstr "Démo (&tous les jeux)"
 
-#: pysollib/ui/tktile/menubar.py:675 pysollib/ui/tktile/menubar.py:677
+#: pysollib/ui/tktile/menubar.py:679 pysollib/ui/tktile/menubar.py:681
 msgid "&Solver..."
 msgstr "&Solveur..."
 
-#: pysollib/ui/tktile/menubar.py:680
+#: pysollib/ui/tktile/menubar.py:684
 msgid "&Piles description"
 msgstr "Description des &piles"
 
-#: pysollib/ui/tktile/menubar.py:686
+#: pysollib/ui/tktile/menubar.py:690
 msgid "&Options"
 msgstr "&Options"
 
-#: pysollib/ui/tktile/menubar.py:688
+#: pysollib/ui/tktile/menubar.py:692
 msgid "&Player options..."
 msgstr "&Préférences..."
 
-#: pysollib/ui/tktile/menubar.py:690
+#: pysollib/ui/tktile/menubar.py:694
 msgid "&Automatic play"
 msgstr "&Jouer auto"
 
-#: pysollib/ui/tktile/menubar.py:692
+#: pysollib/ui/tktile/menubar.py:696
 #, fuzzy
 msgid "Auto &face-up"
 msgstr "Retourner auto"
 
-#: pysollib/ui/tktile/menubar.py:695
+#: pysollib/ui/tktile/menubar.py:699
 msgid "A&uto drop"
 msgstr "Déplacer a&uto"
 
-#: pysollib/ui/tktile/menubar.py:698
+#: pysollib/ui/tktile/menubar.py:702
 msgid "Auto &deal"
 msgstr "&Distribuer auto"
 
-#: pysollib/ui/tktile/menubar.py:702
+#: pysollib/ui/tktile/menubar.py:706
 msgid "&Quick play"
 msgstr "&Jeu rapide"
 
-#: pysollib/ui/tktile/menubar.py:704
+#: pysollib/ui/tktile/menubar.py:708
 msgid "Assist &level"
 msgstr "&Niveau d'assistance"
 
-#: pysollib/ui/tktile/menubar.py:706
+#: pysollib/ui/tktile/menubar.py:710
 msgid "Enable &undo"
 msgstr "Activer &annulation"
 
-#: pysollib/ui/tktile/menubar.py:709
+#: pysollib/ui/tktile/menubar.py:713
 msgid "Enable &bookmarks"
 msgstr "Activer &signets"
 
-#: pysollib/ui/tktile/menubar.py:712
+#: pysollib/ui/tktile/menubar.py:716
 msgid "Enable &hint"
 msgstr "Activer &indice"
 
-#: pysollib/ui/tktile/menubar.py:715
+#: pysollib/ui/tktile/menubar.py:719
 msgid "Enable shu&ffle"
 msgstr "Activer &mélanger"
 
-#: pysollib/ui/tktile/menubar.py:718
+#: pysollib/ui/tktile/menubar.py:722
 msgid "Free hin&ts"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:721
+#: pysollib/ui/tktile/menubar.py:725
 msgid "Enable highlight p&iles"
 msgstr "Surbrillance des piles"
 
-#: pysollib/ui/tktile/menubar.py:725
+#: pysollib/ui/tktile/menubar.py:729
 msgid "Enable highlight &cards"
 msgstr "Surbrillance des &cartes"
 
-#: pysollib/ui/tktile/menubar.py:729
+#: pysollib/ui/tktile/menubar.py:733
 msgid "Enable highlight same &rank/suit"
 msgstr "Surbrillance des &équivalents/couleurs"
 
-#: pysollib/ui/tktile/menubar.py:733
+#: pysollib/ui/tktile/menubar.py:737
 msgid "Enable face-down &peek"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:737
+#: pysollib/ui/tktile/menubar.py:741
 msgid "Highlight &no matching"
 msgstr "Surbrilla&nce incorrectes"
 
-#: pysollib/ui/tktile/menubar.py:741
+#: pysollib/ui/tktile/menubar.py:745
 msgid "Stuc&k notification"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:745
+#: pysollib/ui/tktile/menubar.py:749
 msgid "&Game-specific options"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:747
+#: pysollib/ui/tktile/menubar.py:751
 msgid "&Show removed tiles (in Mahjongg games)"
 msgstr "Montrer tuiles retirées (Mahjongg)"
 
-#: pysollib/ui/tktile/menubar.py:751
+#: pysollib/ui/tktile/menubar.py:755
 msgid "Show hint &arrow (in Shisen-Sho games)"
 msgstr "Flèche d'indice (jeux de Shisen-Sho)"
 
-#: pysollib/ui/tktile/menubar.py:755
+#: pysollib/ui/tktile/menubar.py:759
 #, fuzzy
 #| msgid "Show hint arrow (in Shisen-Sho games)"
 msgid "Show free match c&ount (in Mahjongg/Shisen-Sho games)"
 msgstr "Flèche d'indice (jeux de Shisen-Sho)"
 
-#: pysollib/ui/tktile/menubar.py:759
+#: pysollib/ui/tktile/menubar.py:763
 #, fuzzy
 msgid "Show ca&scade (in Match Three games)"
 msgstr "Montrer tuiles retirées (Mahjongg)"
 
-#: pysollib/ui/tktile/menubar.py:763
+#: pysollib/ui/tktile/menubar.py:767
 msgid "&Deal all cards (in Accordion type games)"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:767
+#: pysollib/ui/tktile/menubar.py:771
 #, fuzzy
 #| msgid "&Show removed tiles (in Mahjongg games)"
 msgid "A&uto-remove first card (in Pegged games)"
 msgstr "Montrer tuiles retirées (Mahjongg)"
 
-#: pysollib/ui/tktile/menubar.py:771
+#: pysollib/ui/tktile/menubar.py:775
 #, fuzzy
 #| msgid "Language"
 msgid "Lan&guage"
 msgstr "Langue"
 
-#: pysollib/ui/tktile/menubar.py:775
+#: pysollib/ui/tktile/menubar.py:779
 msgid "&Sound..."
 msgstr "&Son..."
 
-#: pysollib/ui/tktile/menubar.py:780
+#: pysollib/ui/tktile/menubar.py:784
 msgid "Card si&ze"
 msgstr "Taille des ca&rtes"
 
-#: pysollib/ui/tktile/menubar.py:782
+#: pysollib/ui/tktile/menubar.py:786
 msgid "&Increase the card size"
 msgstr "Au&gmenter la taille"
 
-#: pysollib/ui/tktile/menubar.py:785
+#: pysollib/ui/tktile/menubar.py:789
 msgid "&Decrease the card size"
 msgstr "Ré&duire la taille"
 
-#: pysollib/ui/tktile/menubar.py:788
+#: pysollib/ui/tktile/menubar.py:792
 #, fuzzy
 msgid "&Reset the card size"
 msgstr "Au&gmenter la taille"
 
-#: pysollib/ui/tktile/menubar.py:792
+#: pysollib/ui/tktile/menubar.py:796
 msgid "&Auto scaling"
 msgstr "Échelle &automatique"
 
-#: pysollib/ui/tktile/menubar.py:795
+#: pysollib/ui/tktile/menubar.py:799
 #, fuzzy
 #| msgid "&Auto scaling"
 msgid "&Preview scaling"
 msgstr "Échelle &automatique"
 
-#: pysollib/ui/tktile/menubar.py:799
+#: pysollib/ui/tktile/menubar.py:803
 #, fuzzy
 msgid "Pr&eserve aspect ratio"
 msgstr "Conserver le ratio"
 
-#: pysollib/ui/tktile/menubar.py:804
+#: pysollib/ui/tktile/menubar.py:808
 #, fuzzy
 #| msgid "Game lost"
 msgid "Game la&yout"
 msgstr "Partie perdue"
 
-#: pysollib/ui/tktile/menubar.py:806
+#: pysollib/ui/tktile/menubar.py:810
 msgid "&Fullscreen"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:812
+#: pysollib/ui/tktile/menubar.py:816
 #, fuzzy
 #| msgid "Shade filled stacks"
 msgid "&Spread stacks"
 msgstr "Ombre des cellules pleines"
 
-#: pysollib/ui/tktile/menubar.py:815
+#: pysollib/ui/tktile/menubar.py:819
 msgid "&Center layout"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:818
+#: pysollib/ui/tktile/menubar.py:822
 msgid "Save games &geometry"
 msgstr "Enregistrer la &géométrie du jeu"
 
-#: pysollib/ui/tktile/menubar.py:822
+#: pysollib/ui/tktile/menubar.py:826
 msgid "&Keep dialogs on top"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:828
+#: pysollib/ui/tktile/menubar.py:832
 msgid "Cards&et..."
 msgstr "Styl&e de cartes..."
 
-#: pysollib/ui/tktile/menubar.py:831
+#: pysollib/ui/tktile/menubar.py:835
 msgid "Table t&ile..."
 msgstr "Fo&nd de table..."
 
-#: pysollib/ui/tktile/menubar.py:834
+#: pysollib/ui/tktile/menubar.py:838
 msgid "Card &background"
 msgstr "&Dos de cartes"
 
-#: pysollib/ui/tktile/menubar.py:835
+#: pysollib/ui/tktile/menubar.py:839
 msgid "Card &view"
 msgstr "E&ffets de cartes"
 
-#: pysollib/ui/tktile/menubar.py:837
+#: pysollib/ui/tktile/menubar.py:841
 msgid "Card shado&w"
 msgstr "Om&bre des cartes"
 
-#: pysollib/ui/tktile/menubar.py:840
+#: pysollib/ui/tktile/menubar.py:844
 msgid "Shade &legal moves"
 msgstr "Ombre dép&lacements autorisés"
 
-#: pysollib/ui/tktile/menubar.py:843
+#: pysollib/ui/tktile/menubar.py:847
 msgid "&Negative cards bottom"
 msgstr "&Dos de cartes négatif"
 
-#: pysollib/ui/tktile/menubar.py:851
+#: pysollib/ui/tktile/menubar.py:855
 msgid "Shade &filled stacks"
 msgstr "Ombre des cellules &pleines"
 
-#: pysollib/ui/tktile/menubar.py:855
+#: pysollib/ui/tktile/menubar.py:859
 msgid "&Compact long stacks"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:859
+#: pysollib/ui/tktile/menubar.py:863
 msgid "&Randomize card placement"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:862
+#: pysollib/ui/tktile/menubar.py:866
 msgid "A&nimations"
 msgstr "A&nimations"
 
-#: pysollib/ui/tktile/menubar.py:864
+#: pysollib/ui/tktile/menubar.py:868
 msgid "&None"
 msgstr "&Aucune"
 
-#: pysollib/ui/tktile/menubar.py:867
+#: pysollib/ui/tktile/menubar.py:871
 msgid "&Very fast"
 msgstr "&Très rapide"
 
-#: pysollib/ui/tktile/menubar.py:870
+#: pysollib/ui/tktile/menubar.py:874
 msgid "&Fast"
 msgstr "&Rapide"
 
-#: pysollib/ui/tktile/menubar.py:873
+#: pysollib/ui/tktile/menubar.py:877
 msgid "&Medium"
 msgstr "&Moyen"
 
-#: pysollib/ui/tktile/menubar.py:876
+#: pysollib/ui/tktile/menubar.py:880
 msgid "&Slow"
 msgstr "&Lent"
 
-#: pysollib/ui/tktile/menubar.py:879
+#: pysollib/ui/tktile/menubar.py:883
 msgid "V&ery slow"
 msgstr "Tr&ès lent"
 
-#: pysollib/ui/tktile/menubar.py:883
+#: pysollib/ui/tktile/menubar.py:887
 msgid "&Redeal animation"
 msgstr "Animation de la &donne"
 
-#: pysollib/ui/tktile/menubar.py:887
+#: pysollib/ui/tktile/menubar.py:891
 #, fuzzy
 #| msgid "&Redeal animation"
 msgid "F&lip animation"
 msgstr "Animation de la &donne"
 
-#: pysollib/ui/tktile/menubar.py:892
+#: pysollib/ui/tktile/menubar.py:896
 msgid "&Winning animation"
 msgstr "Animation de &victoire"
 
-#: pysollib/ui/tktile/menubar.py:895
+#: pysollib/ui/tktile/menubar.py:899
 msgid "&Mouse"
 msgstr "&Souris"
 
-#: pysollib/ui/tktile/menubar.py:897
+#: pysollib/ui/tktile/menubar.py:901
 msgid "&Drag-and-Drop"
 msgstr "Glisser/&Déposer"
 
-#: pysollib/ui/tktile/menubar.py:901
+#: pysollib/ui/tktile/menubar.py:905
 msgid "&Point-and-Click"
 msgstr "&Pointer/Cliquer"
 
-#: pysollib/ui/tktile/menubar.py:905
+#: pysollib/ui/tktile/menubar.py:909
 msgid "&Sticky mouse"
 msgstr "&Sélection"
 
-#: pysollib/ui/tktile/menubar.py:910
+#: pysollib/ui/tktile/menubar.py:914
 msgid "D&rag cards cursor"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:914
+#: pysollib/ui/tktile/menubar.py:918
 msgid "Use mouse for undo/redo"
 msgstr "Souris pour annuler/répéter"
 
-#: pysollib/ui/tktile/menubar.py:918
+#: pysollib/ui/tktile/menubar.py:922
 msgid "&Fonts..."
 msgstr "Polices..."
 
-#: pysollib/ui/tktile/menubar.py:919
+#: pysollib/ui/tktile/menubar.py:923
 msgid "&Colors..."
 msgstr "&Couleurs..."
 
-#: pysollib/ui/tktile/menubar.py:920
+#: pysollib/ui/tktile/menubar.py:924
 msgid "Time&outs..."
 msgstr "&Délais..."
 
-#: pysollib/ui/tktile/menubar.py:923
+#: pysollib/ui/tktile/menubar.py:927
 msgid "&Toolbar"
 msgstr "Barre d'ou&tils"
 
-#: pysollib/ui/tktile/menubar.py:925
+#: pysollib/ui/tktile/menubar.py:929
 msgid "Stat&usbar"
 msgstr "Barre de stat&ut"
 
-#: pysollib/ui/tktile/menubar.py:927
+#: pysollib/ui/tktile/menubar.py:931
 #, fuzzy
 #| msgid "Other Categories"
 msgid "Othe&r graphics"
 msgstr "Autres catégories"
 
-#: pysollib/ui/tktile/menubar.py:949
+#: pysollib/ui/tktile/menubar.py:953
 msgid "&Help"
 msgstr "&Aide"
 
-#: pysollib/ui/tktile/menubar.py:952
+#: pysollib/ui/tktile/menubar.py:956
 msgid "&Contents"
 msgstr "&Contenu"
 
-#: pysollib/ui/tktile/menubar.py:955
+#: pysollib/ui/tktile/menubar.py:959
 #, fuzzy
 msgid "&How to use PySol"
 msgstr "&Comment jouer"
 
-#: pysollib/ui/tktile/menubar.py:958
+#: pysollib/ui/tktile/menubar.py:962
 msgid "&Rules for this game"
 msgstr "&Règles de ce jeu"
 
-#: pysollib/ui/tktile/menubar.py:962
+#: pysollib/ui/tktile/menubar.py:966
 msgid "What's &new?"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:965
+#: pysollib/ui/tktile/menubar.py:969
 msgid "R&eport a bug"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:968
+#: pysollib/ui/tktile/menubar.py:972
 msgid "&License terms"
 msgstr "&Licence"
 
-#: pysollib/ui/tktile/menubar.py:973
+#: pysollib/ui/tktile/menubar.py:977
 #, python-format
 msgid "&About %s..."
 msgstr "&A-propos de %s..."
 
-#: pysollib/ui/tktile/menubar.py:1131
+#: pysollib/ui/tktile/menubar.py:1135
 msgid "All &games..."
 msgstr "Tous les &jeux..."
 
-#: pysollib/ui/tktile/menubar.py:1193
+#: pysollib/ui/tktile/menubar.py:1197
 msgid "&Mahjongg games"
 msgstr "Jeux de &Mahjongg"
 
-#: pysollib/ui/tktile/menubar.py:1218
+#: pysollib/ui/tktile/menubar.py:1222
 msgid "&Popular games"
 msgstr "Jeux &populaires"
 
-#: pysollib/ui/tktile/menubar.py:1226
+#: pysollib/ui/tktile/menubar.py:1230
 msgid "&French games"
 msgstr "Jeux &français"
 
-#: pysollib/ui/tktile/menubar.py:1233
+#: pysollib/ui/tktile/menubar.py:1237
 msgid "&Oriental games"
 msgstr "Jeux &orientaux"
 
-#: pysollib/ui/tktile/menubar.py:1241
+#: pysollib/ui/tktile/menubar.py:1245
 msgid "&Special games"
 msgstr "Jeux &spéciaux"
 
-#: pysollib/ui/tktile/menubar.py:1247
+#: pysollib/ui/tktile/menubar.py:1251
 msgid "&Custom games"
 msgstr "&Jeux persos"
 
-#: pysollib/ui/tktile/menubar.py:1256
+#: pysollib/ui/tktile/menubar.py:1260
 msgid "&All games by name"
 msgstr "Tous les jeu&x par nom"
 
-#: pysollib/ui/tktile/menubar.py:1421
+#: pysollib/ui/tktile/menubar.py:1425
 #, fuzzy
 #| msgid "R&ecent games"
 msgid "&Clear recent games"
 msgstr "Jeux r&écents"
 
-#: pysollib/ui/tktile/menubar.py:1529
+#: pysollib/ui/tktile/menubar.py:1533
 msgid "Clear recent games"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:1530
+#: pysollib/ui/tktile/menubar.py:1534
 msgid "Clear the recent games list?"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:1565
+#: pysollib/ui/tktile/menubar.py:1569
 msgid "Export game error"
 msgstr "Exporter l'erreur de jeu"
 
-#: pysollib/ui/tktile/menubar.py:1566
+#: pysollib/ui/tktile/menubar.py:1570
 msgid ""
 "\n"
 "Unsupported game for export.\n"
@@ -6474,11 +6474,11 @@ msgstr ""
 "\n"
 "Jeu non-supporté pour l'export.\n"
 
-#: pysollib/ui/tktile/menubar.py:1602 pysollib/ui/tktile/menubar.py:1636
+#: pysollib/ui/tktile/menubar.py:1606 pysollib/ui/tktile/menubar.py:1640
 msgid "Import game error"
 msgstr "Importer l'erreur de jeu"
 
-#: pysollib/ui/tktile/menubar.py:1603
+#: pysollib/ui/tktile/menubar.py:1607
 msgid ""
 "\n"
 "Unsupported game for import.\n"
@@ -6486,7 +6486,7 @@ msgstr ""
 "\n"
 "Jeu non-supporté pour l'import.\n"
 
-#: pysollib/ui/tktile/menubar.py:2328
+#: pysollib/ui/tktile/menubar.py:2334
 #, python-format
 msgid ""
 "\n"
@@ -6499,11 +6499,11 @@ msgstr ""
 "\n"
 "%s\n"
 
-#: pysollib/ui/tktile/menubar.py:2355
+#: pysollib/ui/tktile/menubar.py:2361
 msgid "Delete game"
 msgstr ""
 
-#: pysollib/ui/tktile/menubar.py:2356
+#: pysollib/ui/tktile/menubar.py:2362
 #, python-format
 msgid "Delete the game %s?"
 msgstr ""
