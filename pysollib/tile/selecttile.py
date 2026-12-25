@@ -260,18 +260,21 @@ class SelectTileDialogWithPreview(MfxDialog):
         self.loadedFile = tkinter.StringVar()
         self.nameFile = tkinter.StringVar()
         self.fileScaling = tkinter.StringVar()
-        self.loadFileButton = PysolButton(loadfile_frame,
+        file_picker_frame = ttk.Frame(loadfile_frame)
+        file_picker_frame.grid(row=1, column=0, columnspan=2, sticky='ew')
+        file_picker_frame.columnconfigure(1, weight=1)
+        self.loadFileButton = PysolButton(file_picker_frame,
                                           text=_('Select File...'),
                                           prefixtext=self.loadedFile.get(),
                                           command=self.loadFile)
         self.loadFileButton.grid(
-                row=1, column=0, sticky='ew', padx=padx, pady=pady)
+                row=0, column=0, sticky='w', padx=padx, pady=pady)
         self.fileLabelMaxLen = 26
-        self.filelabel = tkinter.Label(loadfile_frame, text='',
+        self.filelabel = tkinter.Label(file_picker_frame, text='',
                                        justify='left', anchor='w',
                                        width=self.fileLabelMaxLen)
         self.filelabel.grid(
-                row=1, column=1, sticky='ew', padx=padx, pady=pady)
+                row=0, column=1, sticky='ew', padx=padx, pady=pady)
 
         self.labelLoadScale = tkinter.Label(loadfile_frame,
                                             text=_("Name:"),
@@ -342,19 +345,20 @@ class SelectTileDialogWithPreview(MfxDialog):
         self.previewLoad.canvas.setTile(None)
         self.previewLoad.canvas.config(bg=self.app.opt.colors['table'])
 
-        self.useFileButton = PysolButton(loadfile_frame, text=_('Import'),
+        file_buttons_frame = ttk.Frame(loadfile_frame)
+        file_buttons_frame.grid(row=6, column=0, columnspan=2, sticky='w')
+        self.useFileButton = PysolButton(file_buttons_frame, text=_('Import'),
                                          command=self.useFile)
-        self.useFileButton.grid(row=6, column=0, sticky='w',
+        self.useFileButton.grid(row=0, column=0, sticky='w',
                                 padx=padx, pady=pady)
         self.useFileButton.state(['disabled'])
 
-        self.cncFileButton = PysolButton(loadfile_frame, text=_('Cancel'),
+        self.cncFileButton = PysolButton(file_buttons_frame, text=_('Cancel'),
                                          command=self.cncFile)
-        self.cncFileButton.grid(row=6, column=1, sticky='w',
+        self.cncFileButton.grid(row=0, column=1, sticky='w',
                                 padx=padx, pady=pady)
         self.cncFileButton.state(['disabled'])
 
-        loadfile_frame.columnconfigure(0, weight=1)
         loadfile_frame.columnconfigure(1, weight=1)
 
         left_frame.rowconfigure(0, weight=1)
