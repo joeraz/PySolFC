@@ -193,48 +193,48 @@ class HTMLParser(html_parser.HTMLParser):
         self.formatter.push_font(('h1', 0, 1, 0))
 
     def end_h1(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     def start_h2(self, attrs):
         self.formatter.end_paragraph(1)
         self.formatter.push_font(('h2', 0, 1, 0))
 
     def end_h2(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     def start_h3(self, attrs):
         self.formatter.end_paragraph(1)
         self.formatter.push_font(('h3', 0, 1, 0))
 
     def end_h3(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     def start_h4(self, attrs):
         self.formatter.end_paragraph(1)
         self.formatter.push_font(('h4', 0, 1, 0))
 
     def end_h4(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     def start_h5(self, attrs):
         self.formatter.end_paragraph(1)
         self.formatter.push_font(('h5', 0, 1, 0))
 
     def end_h5(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     def start_h6(self, attrs):
         self.formatter.end_paragraph(1)
         self.formatter.push_font(('h6', 0, 1, 0))
 
     def end_h6(self):
-        self.formatter.end_paragraph(1)
         self.formatter.pop_font()
+        self.formatter.end_paragraph(1)
 
     # --- Block Structuring Elements
 

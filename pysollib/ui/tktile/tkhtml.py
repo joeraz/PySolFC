@@ -174,8 +174,24 @@ class tkHTMLWriter(pysollib.formatter.NullWriter):
         self.write("\n")
 
     def send_hor_rule(self, *args):
-        width = int(int(self.text["width"]) * 0.9)
-        self.write("_" * width)
+        self.text.update_idletasks()
+        width = max(1, int(self.text.winfo_width() * 0.9))
+
+        rule = tkinter.Frame(
+            self.text,
+            height=1,
+            width=width,
+            background="#808080",
+            borderwidth=0,
+            highlightthickness=0,
+        )
+        self.text.window_create(
+            "insert",
+            window=rule,
+            align="center",
+            padx=0,
+            pady=2,
+        )
         self.write("\n")
 
     def send_literal_data(self, data):
@@ -203,6 +219,10 @@ class tkHTMLParser(htmllib.HTMLParser):
     def do_dt(self, attrs):
         self.formatter.end_paragraph(1)
         self.ddpop()
+
+    def do_br(self, attrs):
+        self.formatter.assert_line_data()
+        self.formatter.add_line_break()
 
     def handle_image(self, src, alt, ismap, align, width, height):
         self.formatter.writer.viewer.showImage(

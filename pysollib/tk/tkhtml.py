@@ -95,7 +95,7 @@ class HTMLViewer(Base_HTMLViewer):
                                  fg='black', bg='white',
                                  bd=1, relief='sunken',
                                  cursor=self.defcursor,
-                                 wrap='word', padx=10)
+                                 wrap='word', padx=10, pady=10)
         self.text.pack(side='left', fill='both', expand=True)
         self.text["yscrollcommand"] = vbar.set
         vbar["command"] = self.text.yview

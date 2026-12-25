@@ -107,8 +107,6 @@ alink="#FF0000">
 <br>
 '''
 main_footer = '''
-<p>
-<br>
 %(back_to_index_link)s
 <hr>
 <i>PySolFC Documentation - version ''' + VERSION + '''</i>
@@ -130,7 +128,6 @@ link="#FF0000">
 rules_footer = '''
 <p>
 %(footer)s
-<br>
 <a href="../glossary.html">Glossary</a>
 <br>
 <a href="../general_rules.html">General rules</a>
